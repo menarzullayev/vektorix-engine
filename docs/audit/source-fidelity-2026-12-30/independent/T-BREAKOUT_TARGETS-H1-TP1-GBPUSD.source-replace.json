@@ -1,0 +1,17 @@
+{
+ "trial": "T-BREAKOUT_TARGETS-H1-TP1-GBPUSD",
+ "reading": "source-replace",
+ "view": "base",
+ "trades": 115,
+ "pf": 1.0496,
+ "net": 161.51,
+ "exits": {
+  "SL": 30,
+  "TP": 75,
+  "REPLACED": 10
+ },
+ "skips": {
+  "WARMUP_DATA": 9
+ },
+ "stale_fills": 0
+}

@@ -1,0 +1,379 @@
+{
+ "registry_version": "4-TG-fragment",
+ "status": "DRAFT",
+ "window": [
+  "2019-04",
+  "2026-10"
+ ],
+ "dsr_n": 186,
+ "n_sharpes": 45,
+ "gate": {
+  "pf_min": 1.1,
+  "trades_min": 100,
+  "dsr_min": 0.9,
+  "cost_mult": 1.25,
+  "max_dd": 0.2
+ },
+ "trials": [
+  {
+   "id": "TG-rsi-EURUSD",
+   "strategy": "rsi",
+   "instrument": "EURUSD",
+   "timeframe_min": 5,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-rsi-GBPUSD",
+   "strategy": "rsi",
+   "instrument": "GBPUSD",
+   "timeframe_min": 5,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-rsi-XAUUSD",
+   "strategy": "rsi",
+   "instrument": "XAUUSD",
+   "timeframe_min": 5,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-pirate-EURUSD",
+   "strategy": "pirate",
+   "instrument": "EURUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-pirate-GBPUSD",
+   "strategy": "pirate",
+   "instrument": "GBPUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-pirate-XAUUSD",
+   "strategy": "pirate",
+   "instrument": "XAUUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-topbottom-EURUSD",
+   "strategy": "topbottom",
+   "instrument": "EURUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-topbottom-GBPUSD",
+   "strategy": "topbottom",
+   "instrument": "GBPUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-amd-EURUSD",
+   "strategy": "amd",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-amd-GBPUSD",
+   "strategy": "amd",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-amd-XAUUSD",
+   "strategy": "amd",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-gainz-EURUSD",
+   "strategy": "gainz",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-gainz-GBPUSD",
+   "strategy": "gainz",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-gainz-XAUUSD",
+   "strategy": "gainz",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-dtc-EURUSD",
+   "strategy": "dtc",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-dtc-GBPUSD",
+   "strategy": "dtc",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-dtc-XAUUSD",
+   "strategy": "dtc",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-alpha-EURUSD",
+   "strategy": "alpha",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-alpha-GBPUSD",
+   "strategy": "alpha",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-alpha-XAUUSD",
+   "strategy": "alpha",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-supertrend-EURUSD",
+   "strategy": "supertrend",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-supertrend-GBPUSD",
+   "strategy": "supertrend",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-supertrend-XAUUSD",
+   "strategy": "supertrend",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-shoh-EURUSD",
+   "strategy": "shoh",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-shoh-GBPUSD",
+   "strategy": "shoh",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-shoh-XAUUSD",
+   "strategy": "shoh",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-aziz-EURUSD",
+   "strategy": "aziz",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-aziz-GBPUSD",
+   "strategy": "aziz",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-aziz-XAUUSD",
+   "strategy": "aziz",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-yetim-EURUSD",
+   "strategy": "yetim",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-yetim-GBPUSD",
+   "strategy": "yetim",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-yetim-XAUUSD",
+   "strategy": "yetim",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-golden-EURUSD",
+   "strategy": "golden",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-golden-GBPUSD",
+   "strategy": "golden",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-golden-XAUUSD",
+   "strategy": "golden",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-trendfibo-EURUSD",
+   "strategy": "trendfibo",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-trendfibo-GBPUSD",
+   "strategy": "trendfibo",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-trendfibo-XAUUSD",
+   "strategy": "trendfibo",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-madrimov-EURUSD",
+   "strategy": "madrimov",
+   "instrument": "EURUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-madrimov-GBPUSD",
+   "strategy": "madrimov",
+   "instrument": "GBPUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-madrimov-XAUUSD",
+   "strategy": "madrimov",
+   "instrument": "XAUUSD",
+   "timeframe_min": 60,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-turtle20-EURUSD",
+   "strategy": "turtle20",
+   "instrument": "EURUSD",
+   "timeframe_min": 1440,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-turtle20-GBPUSD",
+   "strategy": "turtle20",
+   "instrument": "GBPUSD",
+   "timeframe_min": 1440,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-turtle20-XAUUSD",
+   "strategy": "turtle20",
+   "instrument": "XAUUSD",
+   "timeframe_min": 1440,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "TG-nr-XAUUSD",
+   "strategy": "nr",
+   "instrument": "XAUUSD",
+   "timeframe_min": 15,
+   "status": "DRAFT",
+   "runs": []
+  }
+ ]
+}

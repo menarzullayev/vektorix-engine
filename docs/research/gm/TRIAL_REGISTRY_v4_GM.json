@@ -1,0 +1,73 @@
+{
+ "registry_version": "4-GM-fragment",
+ "status": "DRAFT",
+ "window": [
+  "2016-10",
+  "2026-10"
+ ],
+ "dsr_n": 192,
+ "n_sharpes": 6,
+ "gate": {
+  "pf_min": 1.1,
+  "trades_min": 100,
+  "dsr_min": 0.9,
+  "cost_mult": 1.25,
+  "max_dd": 0.2
+ },
+ "trials": [
+  {
+   "id": "GM-momentum-1R",
+   "rule": "momentum",
+   "target_r": 1.0,
+   "instrument": "XAUUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "GM-momentum-2R",
+   "rule": "momentum",
+   "target_r": 2.0,
+   "instrument": "XAUUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "GM-bollinger-1R",
+   "rule": "bollinger",
+   "target_r": 1.0,
+   "instrument": "XAUUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "GM-bollinger-2R",
+   "rule": "bollinger",
+   "target_r": 2.0,
+   "instrument": "XAUUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "GM-ema-1R",
+   "rule": "ema",
+   "target_r": 1.0,
+   "instrument": "XAUUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "GM-ema-2R",
+   "rule": "ema",
+   "target_r": 2.0,
+   "instrument": "XAUUSD",
+   "timeframe_min": 1,
+   "status": "DRAFT",
+   "runs": []
+  }
+ ]
+}

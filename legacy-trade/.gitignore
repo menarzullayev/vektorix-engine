@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursorindexingignore
+
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Runtime data — gitignored
+data/cache/
+data/external/
+data/state.sqlite
+data/state.sqlite-journal
+data/state.sqlite-wal
+data/state.sqlite-shm
+data/setup_history.sqlite
+data/setup_history.sqlite-journal
+data/setup_history.sqlite-wal
+data/setup_history.sqlite-shm
+data/kill_switch.flag
+data/risk_state.json
+data/models/*.pkl
+data/models/*.onnx
+data/models/*.pt
+data/models/*.bin
+data/models/registry.json
+
+# Logs
+logs/
+
+# Reports
+reports/
+
+# Notebooks (jupyter)
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# uv
+uv.lock.bak

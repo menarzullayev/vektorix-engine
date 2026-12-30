@@ -13,7 +13,8 @@ azure.json
 credentials*.json
 
 # === Local agent/editor config ===
-.claude/
+.claude/*
+!.claude/skills/
 
 # === Trading state / data — runtime, not source ===
 data/

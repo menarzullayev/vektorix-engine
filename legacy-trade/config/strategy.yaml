@@ -1,0 +1,100 @@
+symbol: XAUUSD
+
+timeframes:
+  macro_bias: W1
+  daily_bias: D1
+  htf_bias: H4
+  intermediate: H1
+  poi: M15
+  confirmation: M5
+  entry: M1
+
+store_capacity:
+  W1: 200
+  D1: 500
+  H4: 1000
+  H1: 2000
+  M15: 3000
+  M5: 3000
+  M1: 5000
+
+swing_detection:
+  fractal_n_short: 2
+  fractal_n_medium: 3
+  fractal_n_long: 5
+  magnitude_atr_multiple: 0.3
+
+market_structure:
+  bos_confirmation: close
+  mss_displacement_atr_multiple: 1.5
+
+order_blocks:
+  displacement_body_multiple: 1.5
+  require_fvg_attached: true
+  require_volume_spike: true
+  volume_spike_multiple: 1.5
+
+fvg:
+  min_size_atr_multiple: 0.3
+  ifvg_enabled: true
+
+liquidity:
+  equal_high_tolerance_atr_multiple: 0.1
+  sweep_wick_atr_multiple: 0.15
+  sweep_retracement_pct: 0.6
+  trendline_min_points: 3
+  trendline_r_squared_min: 0.95
+  round_number_levels: [2000.0, 2050.0, 2100.0, 2150.0, 2200.0, 2250.0, 2300.0, 2350.0, 2400.0, 2450.0, 2500.0]
+
+premium_discount:
+  ote_low: 0.62
+  ote_high: 0.79
+  equilibrium: 0.50
+
+killzones:
+  asian_range: { start: "00:00", end: "06:00", tz: UTC, tradable: false }
+  london_open: { start: "07:00", end: "10:00", tz: UTC, tradable: true, priority: primary }
+  london_close: { start: "10:00", end: "12:00", tz: UTC, tradable: true, priority: secondary }
+  ny_open: { start: "12:30", end: "15:30", tz: UTC, tradable: true, priority: primary }
+  ln_ny_overlap: { start: "13:00", end: "16:00", tz: UTC, tradable: true, priority: highest }
+
+silver_bullet_windows:
+  - { start: "03:00", end: "04:00", tz: America/New_York }
+  - { start: "10:00", end: "11:00", tz: America/New_York }
+  - { start: "14:00", end: "15:00", tz: America/New_York }
+
+power_of_three:
+  enabled: true
+  asian_range_close_time: "06:00"
+  asian_range_tz: UTC
+
+adr:
+  short_lookback: 5
+  long_lookback: 20
+  max_consumed_for_entry: 0.80
+
+regime:
+  hmm_states: 4
+  hmm_retrain_schedule: weekly
+  tradable_states: [strong_trend_up, strong_trend_down, vol_expansion]
+  non_tradable_states: [choppy_low_vol]
+
+volatility:
+  use_garch: true
+  garch_p: 1
+  garch_q: 1
+  fallback_atr_period: 14
+
+confluence:
+  diamond_threshold: 20
+  gold_threshold: 15
+  silver_threshold: 11
+  layers:
+    htf_bias: 4
+    poi_quality: 4
+    liquidity: 5
+    structure: 3
+    stack: 4
+    killzone: 2
+    flow: 2
+    judas: 1

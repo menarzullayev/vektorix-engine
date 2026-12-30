@@ -1,0 +1,56 @@
+{
+ "BTCUSDT": {
+  "kline_rows_raw": 3680640,
+  "kline_rows": 3680640,
+  "duplicates_dropped": 0,
+  "first": "2019-12-31 00:00:00+00:00",
+  "last": "2026-12-29 23:59:00+00:00",
+  "files_with_header": 88,
+  "files_in_microseconds": 0,
+  "gap_count": 0,
+  "missing_minutes_total": 0,
+  "largest_gaps": [],
+  "bad_ohlc_rows": 0,
+  "non_minute_aligned": 0,
+  "zero_volume_rows": 369,
+  "funding_rows": 7578,
+  "funding_dups": 0,
+  "funding_first": "2020-01-01 00:00:00+00:00",
+  "funding_last": "2026-11-30 16:00:00+00:00",
+  "funding_interval_hours_values": [
+   8
+  ],
+  "funding_step_hours_counts": {
+   "8.0": 7577
+  },
+  "funding_rate_min": -0.003,
+  "funding_rate_max": 0.003
+ },
+ "ETHUSDT": {
+  "kline_rows_raw": 3680640,
+  "kline_rows": 3680640,
+  "duplicates_dropped": 0,
+  "first": "2019-12-31 00:00:00+00:00",
+  "last": "2026-12-29 23:59:00+00:00",
+  "files_with_header": 88,
+  "files_in_microseconds": 0,
+  "gap_count": 0,
+  "missing_minutes_total": 0,
+  "largest_gaps": [],
+  "bad_ohlc_rows": 0,
+  "non_minute_aligned": 0,
+  "zero_volume_rows": 302,
+  "funding_rows": 7578,
+  "funding_dups": 0,
+  "funding_first": "2020-01-01 00:00:00+00:00",
+  "funding_last": "2026-11-30 16:00:00+00:00",
+  "funding_interval_hours_values": [
+   8
+  ],
+  "funding_step_hours_counts": {
+   "8.0": 7577
+  },
+  "funding_rate_min": -0.00356332,
+  "funding_rate_max": 0.00375
+ }
+}

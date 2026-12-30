@@ -299,6 +299,13 @@ class RiskGuard:
         self._seq += 1
         heapq.heappush(self._pending, (ts_ms, self._seq, position_id, pnl_usd))
 
+    def track(self, position_id: str, symbol: str, side: int, entry_px: float, usd_per_px: float) -> None:
+        """Mark an admitted position on the attached quotes while its exit is not known yet (report it with ``close``)."""
+        if symbol not in self._quotes:
+            raise ValueError(f"no quotes attached for {symbol!r}")
+        p = self.positions[position_id]
+        p.symbol, p.side, p.entry_px, p.usd_per_px = symbol, side, entry_px, usd_per_px
+
     def finish(self) -> None:
         """Book every exit still scheduled and the last day (end of the run)."""
         if self._pending:

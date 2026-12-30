@@ -1,0 +1,1461 @@
+{
+ "registry_version": 1,
+ "created": "2026-11-15",
+ "rules": [
+  "Append-only: trials and run records are never deleted or edited; corrections are new records that reference the old one.",
+  "Every backtest run of any trial is recorded (date, data window, cost view, filter view, capital view, code commit, manifest SHA-256, metrics), including failed, aborted and rejected runs.",
+  "The trial count N used for DSR/PBO is the number of trials in this file at evaluation time, never fewer.",
+  "Any new parameter value, instrument, timeframe or rule variant is a NEW trial and must be registered before it is run.",
+  "OOS (2022-01..2024-12) may be opened once per strategy family after parameters are frozen; every opening is a run record with oos_opened=true.",
+  "Hold-out (2025-01..2026-10) is never used for selection.",
+  "Cost, capital and filter views are reporting views of one trial, not separate trials."
+ ],
+ "windows": {
+  "tier": "A (2017-04..2026-10)",
+  "is": "2017-04..2021-12",
+  "oos": "2022-01..2024-12",
+  "holdout": "2025-01..2026-10",
+  "tier_b_stress": "2016-01..2017-03 (separate table, never used for acceptance)"
+ },
+ "common": {
+  "bars_from": "bid",
+  "d1_boundary": "NY 17:00",
+  "risk_fraction": 0.01,
+  "equity_base": "realized balance",
+  "capital_views_usd": [
+   10000,
+   1000
+  ],
+  "decision_capital_usd": 10000,
+  "cost_views": {
+   "base": "real spread, 0 commission, 0 slippage",
+   "stress": "spread x1.5 + 7 USD/lot round-turn + 1 pip slippage"
+  },
+  "filter_views": [
+   "P0",
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "atr": "Wilder RMA"
+ },
+ "trial_count": 60,
+ "trials": [
+  {
+   "id": "T-TURTLE-D1-EURUSD",
+   "strategy": "TURTLE",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "D1"
+   },
+   "fixed_params": {
+    "signal": "V1 close-based",
+    "entry_len": 20,
+    "exit_len": 10,
+    "sl": "2 x ATR(20)",
+    "skip_rule": false,
+    "pyramiding": false,
+    "martingale": false
+   },
+   "param_hash": "d597cae45339",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TURTLE-D1-GBPUSD",
+   "strategy": "TURTLE",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "D1"
+   },
+   "fixed_params": {
+    "signal": "V1 close-based",
+    "entry_len": 20,
+    "exit_len": 10,
+    "sl": "2 x ATR(20)",
+    "skip_rule": false,
+    "pyramiding": false,
+    "martingale": false
+   },
+   "param_hash": "2b2d96109033",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TURTLE-D1-XAUUSD",
+   "strategy": "TURTLE",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "D1"
+   },
+   "fixed_params": {
+    "signal": "V1 close-based",
+    "entry_len": 20,
+    "exit_len": 10,
+    "sl": "2 x ATR(20)",
+    "skip_rule": false,
+    "pyramiding": false,
+    "martingale": false
+   },
+   "param_hash": "96f8d9f4f09b",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TURTLE-H4-EURUSD",
+   "strategy": "TURTLE",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H4"
+   },
+   "fixed_params": {
+    "signal": "V1 close-based",
+    "entry_len": 20,
+    "exit_len": 10,
+    "sl": "2 x ATR(20)",
+    "skip_rule": false,
+    "pyramiding": false,
+    "martingale": false
+   },
+   "param_hash": "f8552276cb7d",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TURTLE-H4-GBPUSD",
+   "strategy": "TURTLE",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H4"
+   },
+   "fixed_params": {
+    "signal": "V1 close-based",
+    "entry_len": 20,
+    "exit_len": 10,
+    "sl": "2 x ATR(20)",
+    "skip_rule": false,
+    "pyramiding": false,
+    "martingale": false
+   },
+   "param_hash": "51c03d4f33aa",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TURTLE-H4-XAUUSD",
+   "strategy": "TURTLE",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H4"
+   },
+   "fixed_params": {
+    "signal": "V1 close-based",
+    "entry_len": 20,
+    "exit_len": 10,
+    "sl": "2 x ATR(20)",
+    "skip_rule": false,
+    "pyramiding": false,
+    "martingale": false
+   },
+   "param_hash": "d36ce51a41c4",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-D1X8-TP1-EURUSD",
+   "strategy": "TROIKA",
+   "instrument": "EURUSD",
+   "variant": {
+    "adr": "D1x8",
+    "exit": "TP1 (1xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "881702a91442",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-D1X8-TP1-GBPUSD",
+   "strategy": "TROIKA",
+   "instrument": "GBPUSD",
+   "variant": {
+    "adr": "D1x8",
+    "exit": "TP1 (1xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "2e4bdc7e53ce",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-D1X8-TP1-XAUUSD",
+   "strategy": "TROIKA",
+   "instrument": "XAUUSD",
+   "variant": {
+    "adr": "D1x8",
+    "exit": "TP1 (1xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "fc85ab85d807",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-D1X8-TP3-EURUSD",
+   "strategy": "TROIKA",
+   "instrument": "EURUSD",
+   "variant": {
+    "adr": "D1x8",
+    "exit": "TP3 (3xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "be2b085e77a9",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-D1X8-TP3-GBPUSD",
+   "strategy": "TROIKA",
+   "instrument": "GBPUSD",
+   "variant": {
+    "adr": "D1x8",
+    "exit": "TP3 (3xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "99747f6d3dc7",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-D1X8-TP3-XAUUSD",
+   "strategy": "TROIKA",
+   "instrument": "XAUUSD",
+   "variant": {
+    "adr": "D1x8",
+    "exit": "TP3 (3xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "9197600d0ba5",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-H1X192X2-TP1-EURUSD",
+   "strategy": "TROIKA",
+   "instrument": "EURUSD",
+   "variant": {
+    "adr": "H1x192x24",
+    "exit": "TP1 (1xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "f6122dd061be",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-H1X192X2-TP1-GBPUSD",
+   "strategy": "TROIKA",
+   "instrument": "GBPUSD",
+   "variant": {
+    "adr": "H1x192x24",
+    "exit": "TP1 (1xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "2f430badd57b",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-H1X192X2-TP1-XAUUSD",
+   "strategy": "TROIKA",
+   "instrument": "XAUUSD",
+   "variant": {
+    "adr": "H1x192x24",
+    "exit": "TP1 (1xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "a706a4534804",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-H1X192X2-TP3-EURUSD",
+   "strategy": "TROIKA",
+   "instrument": "EURUSD",
+   "variant": {
+    "adr": "H1x192x24",
+    "exit": "TP3 (3xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "46434efe2b64",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-H1X192X2-TP3-GBPUSD",
+   "strategy": "TROIKA",
+   "instrument": "GBPUSD",
+   "variant": {
+    "adr": "H1x192x24",
+    "exit": "TP3 (3xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "705e87b01b3b",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-TROIKA-H1X192X2-TP3-XAUUSD",
+   "strategy": "TROIKA",
+   "instrument": "XAUUSD",
+   "variant": {
+    "adr": "H1x192x24",
+    "exit": "TP3 (3xADR)"
+   },
+   "fixed_params": {
+    "tf": "H1",
+    "n_candles": 3,
+    "only_first_troika": true,
+    "levels_from": "fill",
+    "sl": "3-candle extreme -/+ 2 pips",
+    "breakeven": "SL to fill at step = ADR/3",
+    "contiguity": "scheduled closures allowed, SOURCE_GAP/INSTRUMENT_GAP cancels"
+   },
+   "param_hash": "31cbdfd461b8",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP1-EURUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP1 (0.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "ddee63e062d2",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP1-GBPUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP1 (0.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "ffc5289015de",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP1-XAUUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP1 (0.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "4629e1c58e6c",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP2-EURUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP2 (1.0R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "e87b2693b590",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP2-GBPUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP2 (1.0R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "a4798127abfa",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP2-XAUUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP2 (1.0R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "21a32b0482ae",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP3-EURUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP3 (1.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "914b75c426e0",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP3-GBPUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP3 (1.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "c928df2b6e86",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-H1-TP3-XAUUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H1",
+    "exit": "TP3 (1.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "04c446468a6e",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP1-EURUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP1 (0.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "c036addb83e5",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP1-GBPUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP1 (0.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "10637c15125e",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP1-XAUUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP1 (0.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "5f3effb9c2c5",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP2-EURUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP2 (1.0R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "b98d0a90fcff",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP2-GBPUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP2 (1.0R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "028fac726cba",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP2-XAUUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP2 (1.0R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "10552f830437",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP3-EURUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP3 (1.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "41be9fd4bf5b",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP3-GBPUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP3 (1.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "907da17aa03f",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-BREAKOUT_TARGETS-M15-TP3-XAUUSD",
+   "strategy": "BREAKOUT_TARGETS",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "M15",
+    "exit": "TP3 (1.5R)"
+   },
+   "fixed_params": {
+    "len": 99,
+    "atr_period": 14,
+    "sl": "signal-bar L/H -/+ 5 x ATR(14)",
+    "tp_from": "fill",
+    "partial_close": false,
+    "breakeven": false,
+    "pivot_tie": "strict >",
+    "wede": "as read from source, golden-tested"
+   },
+   "param_hash": "cc4d8f1e836f",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-20-HARD-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": 20,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "aa45734c00bd",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-20-HARD-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": 20,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "0db8bcce4070",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-20-HARD-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": 20,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "10aff2e38cf0",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-20-CLOSEBAS-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": 20,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "3dfd80fa3ee7",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-20-CLOSEBAS-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": 20,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "95df2cf6e1da",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-20-CLOSEBAS-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": 20,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "b6f2b9059305",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-INF-HARD-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": null,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "567eb5c8611a",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-INF-HARD-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": null,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "8907321280ff",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-INF-HARD-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": null,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "318f648b0a87",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-INF-CLOSEBAS-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": null,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "5519656e5ca6",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-INF-CLOSEBAS-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": null,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "1c20f98dcfc4",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-H1-INF-CLOSEBAS-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "H1",
+    "pending_expiry_bars": null,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "b9f382c037d7",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-20-HARD-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": 20,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "5331ee879dc6",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-20-HARD-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": 20,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "4221b98a571d",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-20-HARD-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": 20,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "481476760cde",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-20-CLOSEBAS-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": 20,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "3857eff78e63",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-20-CLOSEBAS-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": 20,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "ef40133d9a1c",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-20-CLOSEBAS-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": 20,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "0563b544cc86",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-INF-HARD-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": null,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "dbc18811617b",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-INF-HARD-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": null,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "5ef7acef015c",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-INF-HARD-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": null,
+    "sl": "hard intrabar at box edge"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "ccc4197a83a2",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-INF-CLOSEBAS-EURUSD",
+   "strategy": "NR",
+   "instrument": "EURUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": null,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "843012bf8024",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-INF-CLOSEBAS-GBPUSD",
+   "strategy": "NR",
+   "instrument": "GBPUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": null,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "c013671b2b0e",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  },
+  {
+   "id": "T-NR-M15-INF-CLOSEBAS-XAUUSD",
+   "strategy": "NR",
+   "instrument": "XAUUSD",
+   "variant": {
+    "tf": "M15",
+    "pending_expiry_bars": null,
+    "sl": "close-based + emergency SL"
+   },
+   "fixed_params": {
+    "setup_rank": "rk as read, ties -> smaller n",
+    "trend_filter": "EMA200 frozen at setup bar close",
+    "inside_bar": false,
+    "overlap_block_bars": 50,
+    "stop_orders": "virtual",
+    "tp": "2 x box height from box level",
+    "emergency_sl_for_close_based": "opposite box edge -/+ 1 box height (hard, tick level); size computed from it"
+   },
+   "param_hash": "361b1938cff5",
+   "spec": "STRATEGY_SPECIFICATIONS.md v1.0 section 7",
+   "registered": "2026-11-15",
+   "status": "REGISTERED",
+   "runs": []
+  }
+ ]
+}

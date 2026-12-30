@@ -1,0 +1,82 @@
+enabled: true
+model_dir: data/models
+registry_file: data/models/registry.json
+
+models:
+  setup_classifier:
+    enabled: true
+    type: stacking_ensemble
+    base_models: [xgboost_seed1, xgboost_seed2, catboost, lightgbm]
+    meta_learner: logistic_regression
+    retrain_schedule: weekly
+    retrain_min_samples: 50
+    p_win_threshold: 0.65
+    diamond_threshold: 0.85
+    gold_threshold: 0.70
+    silver_threshold: 0.65
+
+  direction_forecaster:
+    enabled: true
+    type: lightgbm
+    horizon_hours: 4
+    retrain_schedule: daily
+    require_alignment_with_signal: true
+
+  target_probability:
+    enabled: true
+    type: quantile_regression
+    targets_usd: [5.0, 10.0, 15.0, 20.0, 25.0]
+    horizons_minutes: [60, 240, 1440]
+    abandon_threshold: 0.30
+
+  regime_hmm:
+    enabled: true
+    type: gaussian_hmm
+    n_states: 4
+    retrain_schedule: weekly
+
+  volatility_garch:
+    enabled: true
+    type: garch_1_1
+    retrain_schedule_hours: 4
+
+  ood_detector:
+    enabled: true
+    type: ensemble
+    methods: [isolation_forest, mahalanobis, deep_svdd]
+    contamination: 0.05
+
+conformal:
+  enabled: true
+  method: split_conformal
+  alpha: 0.10
+  recalibration_schedule: weekly
+
+drift_detection:
+  enabled: true
+  feature_drift_test: ks
+  feature_drift_p_threshold: 0.01
+  prediction_drift_pct_threshold: 0.05
+  realized_vs_predicted_wr_max_delta: 0.05
+  check_every_n_trades: 20
+
+ollama:
+  enabled: true
+  host_env: OLLAMA_HOST
+  model_env: OLLAMA_MODEL
+  timeout_seconds: 30
+  cache_size: 200
+  fallback_on_error: skip
+  use_cases:
+    news_sentiment: true
+    fomc_parsing: true
+    market_context: true
+    trade_post_mortem: false
+
+ensemble_disagreement:
+  std_max: 0.15
+
+adversarial_stress_test:
+  enabled: true
+  regimes: [covid_2020_03, snb_2015_01, gfc_2008_09]
+  min_pass: 2

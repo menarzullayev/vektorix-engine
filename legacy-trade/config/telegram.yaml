@@ -1,0 +1,42 @@
+enabled: true
+bot_token_env: TELEGRAM_BOT_TOKEN
+channel_id_env: TELEGRAM_CHANNEL_ID
+allowed_chat_ids_env: TELEGRAM_ALLOWED_CHAT_IDS
+
+throttle:
+  max_messages_per_second: 1
+  low_priority_batch_seconds: 60
+
+commands:
+  enabled:
+    - help
+    - today
+    - equity
+    - positions
+    - last
+    - stats
+    - halt
+    - resume
+    - ml
+    - status
+
+  admin_only: [halt, resume, ml]
+
+  default_last_n: 10
+  default_stats_period: month
+
+channel_alerts:
+  order_opened: true
+  order_partial_close: true
+  order_full_close: true
+  order_error: true
+  daily_summary: true
+  daily_summary_utc: "21:00"
+  kill_switch_toggle: true
+  drift_detected: true
+  consecutive_loss_alert: true
+  consecutive_loss_threshold: 3
+
+heartbeat:
+  send_hourly_to_chat: true
+  send_hourly_to_channel: false

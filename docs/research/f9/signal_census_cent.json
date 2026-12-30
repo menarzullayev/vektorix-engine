@@ -1,0 +1,2572 @@
+{
+ "window": [
+  "2016-10",
+  "2026-10"
+ ],
+ "census": {
+  "EURUSD tier1 T1 k1.0": {
+   "events": 314,
+   "status": {
+    "WARMUP": 24,
+    "SKIPPED_SPREAD": 33,
+    "NO_MOVE": 157,
+    "ENTRY": 100
+   },
+   "entries": 100,
+   "entries_by_class": {
+    "NFP": 43,
+    "ECB": 23,
+    "FOMC": 25,
+    "GDP_ADV": 9
+   },
+   "entries_by_year": {
+    "2018": 6,
+    "2019": 14,
+    "2020": 8,
+    "2021": 17,
+    "2022": 11,
+    "2023": 7,
+    "2024": 13,
+    "2025": 13,
+    "2026": 11
+   },
+   "truncated_hold": 48,
+   "contaminated": 3,
+   "stop_points_p10_p50_p90": [
+    119,
+    262,
+    521
+   ],
+   "view_b_50": 100,
+   "view_b_50_by_year": {
+    "2018": 6,
+    "2019": 14,
+    "2020": 8,
+    "2021": 17,
+    "2022": 11,
+    "2023": 7,
+    "2024": 13,
+    "2025": 13,
+    "2026": 11
+   },
+   "view_b_50_by_class": {
+    "NFP": 43,
+    "ECB": 23,
+    "FOMC": 25,
+    "GDP_ADV": 9
+   },
+   "view_b_80": 100,
+   "view_b_90": 100,
+   "view_b_100": 100,
+   "view_b_100_by_year": {
+    "2018": 6,
+    "2019": 14,
+    "2020": 8,
+    "2021": 17,
+    "2022": 11,
+    "2023": 7,
+    "2024": 13,
+    "2025": 13,
+    "2026": 11
+   },
+   "view_b_100_by_class": {
+    "NFP": 43,
+    "ECB": 23,
+    "FOMC": 25,
+    "GDP_ADV": 9
+   },
+   "view_b_110": 100,
+   "cost_share_spread_p50_p90": [
+    0.059,
+    0.11
+   ],
+   "cost_share_s2_p50_p90": [
+    0.253,
+    0.492
+   ],
+   "leverage_at_1pct_p50_max": [
+    4.1,
+    16.3
+   ],
+   "leverage_over_10": 9
+  },
+  "EURUSD tier1 T1 k1.5": {
+   "events": 314,
+   "status": {
+    "WARMUP": 24,
+    "SKIPPED_SPREAD": 22,
+    "NO_MOVE": 203,
+    "ENTRY": 65
+   },
+   "entries": 65,
+   "entries_by_class": {
+    "ECB": 15,
+    "NFP": 27,
+    "FOMC": 17,
+    "GDP_ADV": 6
+   },
+   "entries_by_year": {
+    "2018": 3,
+    "2019": 8,
+    "2020": 6,
+    "2021": 11,
+    "2022": 8,
+    "2023": 6,
+    "2024": 10,
+    "2025": 7,
+    "2026": 6
+   },
+   "truncated_hold": 32,
+   "contaminated": 1,
+   "stop_points_p10_p50_p90": [
+    160,
+    333,
+    539
+   ],
+   "view_b_50": 65,
+   "view_b_50_by_year": {
+    "2018": 3,
+    "2019": 8,
+    "2020": 6,
+    "2021": 11,
+    "2022": 8,
+    "2023": 6,
+    "2024": 10,
+    "2025": 7,
+    "2026": 6
+   },
+   "view_b_50_by_class": {
+    "ECB": 15,
+    "NFP": 27,
+    "FOMC": 17,
+    "GDP_ADV": 6
+   },
+   "view_b_80": 65,
+   "view_b_90": 65,
+   "view_b_100": 65,
+   "view_b_100_by_year": {
+    "2018": 3,
+    "2019": 8,
+    "2020": 6,
+    "2021": 11,
+    "2022": 8,
+    "2023": 6,
+    "2024": 10,
+    "2025": 7,
+    "2026": 6
+   },
+   "view_b_100_by_class": {
+    "ECB": 15,
+    "NFP": 27,
+    "FOMC": 17,
+    "GDP_ADV": 6
+   },
+   "view_b_110": 65,
+   "cost_share_spread_p50_p90": [
+    0.048,
+    0.09
+   ],
+   "cost_share_s2_p50_p90": [
+    0.214,
+    0.381
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.4,
+    10.3
+   ],
+   "leverage_over_10": 1
+  },
+  "EURUSD tier1 T5 k1.0": {
+   "events": 314,
+   "status": {
+    "WARMUP": 24,
+    "SKIPPED_SPREAD": 8,
+    "NO_MOVE": 148,
+    "ENTRY": 134
+   },
+   "entries": 134,
+   "entries_by_class": {
+    "NFP": 56,
+    "ECB": 32,
+    "FOMC": 34,
+    "GDP_ADV": 12
+   },
+   "entries_by_year": {
+    "2017": 5,
+    "2018": 7,
+    "2019": 13,
+    "2020": 10,
+    "2021": 23,
+    "2022": 21,
+    "2023": 17,
+    "2024": 12,
+    "2025": 12,
+    "2026": 14
+   },
+   "truncated_hold": 65,
+   "contaminated": 6,
+   "stop_points_p10_p50_p90": [
+    157,
+    351,
+    619
+   ],
+   "view_b_50": 134,
+   "view_b_50_by_year": {
+    "2017": 5,
+    "2018": 7,
+    "2019": 13,
+    "2020": 10,
+    "2021": 23,
+    "2022": 21,
+    "2023": 17,
+    "2024": 12,
+    "2025": 12,
+    "2026": 14
+   },
+   "view_b_50_by_class": {
+    "NFP": 56,
+    "ECB": 32,
+    "FOMC": 34,
+    "GDP_ADV": 12
+   },
+   "view_b_80": 134,
+   "view_b_90": 134,
+   "view_b_100": 134,
+   "view_b_100_by_year": {
+    "2017": 5,
+    "2018": 7,
+    "2019": 13,
+    "2020": 10,
+    "2021": 23,
+    "2022": 21,
+    "2023": 17,
+    "2024": 12,
+    "2025": 12,
+    "2026": 14
+   },
+   "view_b_100_by_class": {
+    "NFP": 56,
+    "ECB": 32,
+    "FOMC": 34,
+    "GDP_ADV": 12
+   },
+   "view_b_110": 134,
+   "cost_share_spread_p50_p90": [
+    0.039,
+    0.087
+   ],
+   "cost_share_s2_p50_p90": [
+    0.179,
+    0.382
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.2,
+    13.9
+   ],
+   "leverage_over_10": 3
+  },
+  "EURUSD tier1 T5 k1.5": {
+   "events": 314,
+   "status": {
+    "WARMUP": 24,
+    "NO_MOVE": 197,
+    "SKIPPED_SPREAD": 6,
+    "ENTRY": 87
+   },
+   "entries": 87,
+   "entries_by_class": {
+    "NFP": 30,
+    "ECB": 22,
+    "FOMC": 28,
+    "GDP_ADV": 7
+   },
+   "entries_by_year": {
+    "2017": 2,
+    "2018": 6,
+    "2019": 9,
+    "2020": 5,
+    "2021": 18,
+    "2022": 16,
+    "2023": 9,
+    "2024": 6,
+    "2025": 8,
+    "2026": 8
+   },
+   "truncated_hold": 49,
+   "contaminated": 3,
+   "stop_points_p10_p50_p90": [
+    183,
+    402,
+    658
+   ],
+   "view_b_50": 87,
+   "view_b_50_by_year": {
+    "2017": 2,
+    "2018": 6,
+    "2019": 9,
+    "2020": 5,
+    "2021": 18,
+    "2022": 16,
+    "2023": 9,
+    "2024": 6,
+    "2025": 8,
+    "2026": 8
+   },
+   "view_b_50_by_class": {
+    "NFP": 30,
+    "ECB": 22,
+    "FOMC": 28,
+    "GDP_ADV": 7
+   },
+   "view_b_80": 87,
+   "view_b_90": 87,
+   "view_b_100": 87,
+   "view_b_100_by_year": {
+    "2017": 2,
+    "2018": 6,
+    "2019": 9,
+    "2020": 5,
+    "2021": 18,
+    "2022": 16,
+    "2023": 9,
+    "2024": 6,
+    "2025": 8,
+    "2026": 8
+   },
+   "view_b_100_by_class": {
+    "NFP": 30,
+    "ECB": 22,
+    "FOMC": 28,
+    "GDP_ADV": 7
+   },
+   "view_b_110": 87,
+   "cost_share_spread_p50_p90": [
+    0.034,
+    0.082
+   ],
+   "cost_share_s2_p50_p90": [
+    0.155,
+    0.331
+   ],
+   "leverage_at_1pct_p50_max": [
+    2.8,
+    11.6
+   ],
+   "leverage_over_10": 2
+  },
+  "EURUSD tier1+2 T1 k1.0": {
+   "events": 537,
+   "status": {
+    "WARMUP": 36,
+    "SKIPPED_SPREAD": 52,
+    "NO_MOVE": 261,
+    "ENTRY": 186,
+    "NO_QUOTE": 2
+   },
+   "entries": 186,
+   "entries_by_class": {
+    "PCE": 43,
+    "CPI": 43,
+    "NFP": 43,
+    "ECB": 23,
+    "FOMC": 25,
+    "GDP_ADV": 9
+   },
+   "entries_by_year": {
+    "2017": 5,
+    "2018": 14,
+    "2019": 21,
+    "2020": 16,
+    "2021": 33,
+    "2022": 22,
+    "2023": 12,
+    "2024": 24,
+    "2025": 21,
+    "2026": 18
+   },
+   "truncated_hold": 48,
+   "contaminated": 7,
+   "stop_points_p10_p50_p90": [
+    72,
+    215,
+    501
+   ],
+   "view_b_50": 186,
+   "view_b_50_by_year": {
+    "2017": 5,
+    "2018": 14,
+    "2019": 21,
+    "2020": 16,
+    "2021": 33,
+    "2022": 22,
+    "2023": 12,
+    "2024": 24,
+    "2025": 21,
+    "2026": 18
+   },
+   "view_b_50_by_class": {
+    "PCE": 43,
+    "CPI": 43,
+    "NFP": 43,
+    "ECB": 23,
+    "FOMC": 25,
+    "GDP_ADV": 9
+   },
+   "view_b_80": 186,
+   "view_b_90": 186,
+   "view_b_100": 186,
+   "view_b_100_by_year": {
+    "2017": 5,
+    "2018": 14,
+    "2019": 21,
+    "2020": 16,
+    "2021": 33,
+    "2022": 22,
+    "2023": 12,
+    "2024": 24,
+    "2025": 21,
+    "2026": 18
+   },
+   "view_b_100_by_class": {
+    "PCE": 43,
+    "CPI": 43,
+    "NFP": 43,
+    "ECB": 23,
+    "FOMC": 25,
+    "GDP_ADV": 9
+   },
+   "view_b_110": 186,
+   "cost_share_spread_p50_p90": [
+    0.07,
+    0.171
+   ],
+   "cost_share_s2_p50_p90": [
+    0.305,
+    0.783
+   ],
+   "leverage_at_1pct_p50_max": [
+    5.3,
+    29.1
+   ],
+   "leverage_over_10": 44
+  },
+  "EURUSD tier1+2 T1 k1.5": {
+   "events": 537,
+   "status": {
+    "WARMUP": 36,
+    "SKIPPED_SPREAD": 38,
+    "NO_MOVE": 342,
+    "ENTRY": 119,
+    "NO_QUOTE": 2
+   },
+   "entries": 119,
+   "entries_by_class": {
+    "PCE": 27,
+    "CPI": 27,
+    "ECB": 15,
+    "NFP": 27,
+    "FOMC": 17,
+    "GDP_ADV": 6
+   },
+   "entries_by_year": {
+    "2017": 3,
+    "2018": 7,
+    "2019": 11,
+    "2020": 10,
+    "2021": 25,
+    "2022": 16,
+    "2023": 9,
+    "2024": 16,
+    "2025": 10,
+    "2026": 12
+   },
+   "truncated_hold": 32,
+   "contaminated": 5,
+   "stop_points_p10_p50_p90": [
+    86,
+    245,
+    547
+   ],
+   "view_b_50": 119,
+   "view_b_50_by_year": {
+    "2017": 3,
+    "2018": 7,
+    "2019": 11,
+    "2020": 10,
+    "2021": 25,
+    "2022": 16,
+    "2023": 9,
+    "2024": 16,
+    "2025": 10,
+    "2026": 12
+   },
+   "view_b_50_by_class": {
+    "PCE": 27,
+    "CPI": 27,
+    "ECB": 15,
+    "NFP": 27,
+    "FOMC": 17,
+    "GDP_ADV": 6
+   },
+   "view_b_80": 119,
+   "view_b_90": 119,
+   "view_b_100": 119,
+   "view_b_100_by_year": {
+    "2017": 3,
+    "2018": 7,
+    "2019": 11,
+    "2020": 10,
+    "2021": 25,
+    "2022": 16,
+    "2023": 9,
+    "2024": 16,
+    "2025": 10,
+    "2026": 12
+   },
+   "view_b_100_by_class": {
+    "PCE": 27,
+    "CPI": 27,
+    "ECB": 15,
+    "NFP": 27,
+    "FOMC": 17,
+    "GDP_ADV": 6
+   },
+   "view_b_110": 119,
+   "cost_share_spread_p50_p90": [
+    0.062,
+    0.163
+   ],
+   "cost_share_s2_p50_p90": [
+    0.275,
+    0.678
+   ],
+   "leverage_at_1pct_p50_max": [
+    4.7,
+    24.0
+   ],
+   "leverage_over_10": 22
+  },
+  "EURUSD tier1+2 T5 k1.0": {
+   "events": 537,
+   "status": {
+    "WARMUP": 36,
+    "SKIPPED_SPREAD": 9,
+    "NO_MOVE": 250,
+    "ENTRY": 240,
+    "NO_QUOTE": 2
+   },
+   "entries": 240,
+   "entries_by_class": {
+    "CPI": 57,
+    "PCE": 49,
+    "NFP": 56,
+    "ECB": 32,
+    "FOMC": 34,
+    "GDP_ADV": 12
+   },
+   "entries_by_year": {
+    "2017": 17,
+    "2018": 16,
+    "2019": 22,
+    "2020": 20,
+    "2021": 41,
+    "2022": 38,
+    "2023": 24,
+    "2024": 20,
+    "2025": 22,
+    "2026": 20
+   },
+   "truncated_hold": 65,
+   "contaminated": 9,
+   "stop_points_p10_p50_p90": [
+    105,
+    279,
+    611
+   ],
+   "view_b_50": 240,
+   "view_b_50_by_year": {
+    "2017": 17,
+    "2018": 16,
+    "2019": 22,
+    "2020": 20,
+    "2021": 41,
+    "2022": 38,
+    "2023": 24,
+    "2024": 20,
+    "2025": 22,
+    "2026": 20
+   },
+   "view_b_50_by_class": {
+    "CPI": 57,
+    "PCE": 49,
+    "NFP": 56,
+    "ECB": 32,
+    "FOMC": 34,
+    "GDP_ADV": 12
+   },
+   "view_b_80": 240,
+   "view_b_90": 240,
+   "view_b_100": 240,
+   "view_b_100_by_year": {
+    "2017": 17,
+    "2018": 16,
+    "2019": 22,
+    "2020": 20,
+    "2021": 41,
+    "2022": 38,
+    "2023": 24,
+    "2024": 20,
+    "2025": 22,
+    "2026": 20
+   },
+   "view_b_100_by_class": {
+    "CPI": 57,
+    "PCE": 49,
+    "NFP": 56,
+    "ECB": 32,
+    "FOMC": 34,
+    "GDP_ADV": 12
+   },
+   "view_b_110": 240,
+   "cost_share_spread_p50_p90": [
+    0.049,
+    0.131
+   ],
+   "cost_share_s2_p50_p90": [
+    0.22,
+    0.591
+   ],
+   "leverage_at_1pct_p50_max": [
+    4.0,
+    18.3
+   ],
+   "leverage_over_10": 32
+  },
+  "EURUSD tier1+2 T5 k1.5": {
+   "events": 537,
+   "status": {
+    "WARMUP": 36,
+    "NO_MOVE": 341,
+    "ENTRY": 152,
+    "SKIPPED_SPREAD": 6,
+    "NO_QUOTE": 2
+   },
+   "entries": 152,
+   "entries_by_class": {
+    "PCE": 27,
+    "CPI": 38,
+    "NFP": 30,
+    "ECB": 22,
+    "FOMC": 28,
+    "GDP_ADV": 7
+   },
+   "entries_by_year": {
+    "2017": 11,
+    "2018": 9,
+    "2019": 15,
+    "2020": 11,
+    "2021": 31,
+    "2022": 29,
+    "2023": 10,
+    "2024": 11,
+    "2025": 13,
+    "2026": 12
+   },
+   "truncated_hold": 49,
+   "contaminated": 5,
+   "stop_points_p10_p50_p90": [
+    120,
+    367,
+    660
+   ],
+   "view_b_50": 152,
+   "view_b_50_by_year": {
+    "2017": 11,
+    "2018": 9,
+    "2019": 15,
+    "2020": 11,
+    "2021": 31,
+    "2022": 29,
+    "2023": 10,
+    "2024": 11,
+    "2025": 13,
+    "2026": 12
+   },
+   "view_b_50_by_class": {
+    "PCE": 27,
+    "CPI": 38,
+    "NFP": 30,
+    "ECB": 22,
+    "FOMC": 28,
+    "GDP_ADV": 7
+   },
+   "view_b_80": 152,
+   "view_b_90": 152,
+   "view_b_100": 152,
+   "view_b_100_by_year": {
+    "2017": 11,
+    "2018": 9,
+    "2019": 15,
+    "2020": 11,
+    "2021": 31,
+    "2022": 29,
+    "2023": 10,
+    "2024": 11,
+    "2025": 13,
+    "2026": 12
+   },
+   "view_b_100_by_class": {
+    "PCE": 27,
+    "CPI": 38,
+    "NFP": 30,
+    "ECB": 22,
+    "FOMC": 28,
+    "GDP_ADV": 7
+   },
+   "view_b_110": 152,
+   "cost_share_spread_p50_p90": [
+    0.039,
+    0.116
+   ],
+   "cost_share_s2_p50_p90": [
+    0.174,
+    0.527
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.0,
+    15.6
+   ],
+   "leverage_over_10": 16
+  },
+  "GBPUSD tier1 T1 k1.0": {
+   "events": 320,
+   "status": {
+    "WARMUP": 24,
+    "SKIPPED_SPREAD": 51,
+    "NO_MOVE": 156,
+    "ENTRY": 89
+   },
+   "entries": 89,
+   "entries_by_class": {
+    "NFP": 40,
+    "FOMC": 24,
+    "BOE": 14,
+    "GDP_ADV": 11
+   },
+   "entries_by_year": {
+    "2018": 9,
+    "2019": 9,
+    "2020": 7,
+    "2021": 14,
+    "2022": 10,
+    "2023": 8,
+    "2024": 10,
+    "2025": 11,
+    "2026": 11
+   },
+   "truncated_hold": 29,
+   "contaminated": 2,
+   "stop_points_p10_p50_p90": [
+    134,
+    334,
+    591
+   ],
+   "view_b_50": 89,
+   "view_b_50_by_year": {
+    "2018": 9,
+    "2019": 9,
+    "2020": 7,
+    "2021": 14,
+    "2022": 10,
+    "2023": 8,
+    "2024": 10,
+    "2025": 11,
+    "2026": 11
+   },
+   "view_b_50_by_class": {
+    "NFP": 40,
+    "FOMC": 24,
+    "BOE": 14,
+    "GDP_ADV": 11
+   },
+   "view_b_80": 89,
+   "view_b_90": 89,
+   "view_b_100": 89,
+   "view_b_100_by_year": {
+    "2018": 9,
+    "2019": 9,
+    "2020": 7,
+    "2021": 14,
+    "2022": 10,
+    "2023": 8,
+    "2024": 10,
+    "2025": 11,
+    "2026": 11
+   },
+   "view_b_100_by_class": {
+    "NFP": 40,
+    "FOMC": 24,
+    "BOE": 14,
+    "GDP_ADV": 11
+   },
+   "view_b_110": 89,
+   "cost_share_spread_p50_p90": [
+    0.061,
+    0.129
+   ],
+   "cost_share_s2_p50_p90": [
+    0.234,
+    0.541
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.8,
+    18.1
+   ],
+   "leverage_over_10": 9
+  },
+  "GBPUSD tier1 T1 k1.5": {
+   "events": 320,
+   "status": {
+    "WARMUP": 24,
+    "SKIPPED_SPREAD": 38,
+    "NO_MOVE": 204,
+    "ENTRY": 54
+   },
+   "entries": 54,
+   "entries_by_class": {
+    "FOMC": 17,
+    "BOE": 8,
+    "NFP": 24,
+    "GDP_ADV": 5
+   },
+   "entries_by_year": {
+    "2018": 3,
+    "2019": 6,
+    "2020": 3,
+    "2021": 9,
+    "2022": 6,
+    "2023": 5,
+    "2024": 7,
+    "2025": 7,
+    "2026": 8
+   },
+   "truncated_hold": 22,
+   "contaminated": 0,
+   "stop_points_p10_p50_p90": [
+    193,
+    420,
+    611
+   ],
+   "view_b_50": 54,
+   "view_b_50_by_year": {
+    "2018": 3,
+    "2019": 6,
+    "2020": 3,
+    "2021": 9,
+    "2022": 6,
+    "2023": 5,
+    "2024": 7,
+    "2025": 7,
+    "2026": 8
+   },
+   "view_b_50_by_class": {
+    "FOMC": 17,
+    "BOE": 8,
+    "NFP": 24,
+    "GDP_ADV": 5
+   },
+   "view_b_80": 54,
+   "view_b_90": 54,
+   "view_b_100": 54,
+   "view_b_100_by_year": {
+    "2018": 3,
+    "2019": 6,
+    "2020": 3,
+    "2021": 9,
+    "2022": 6,
+    "2023": 5,
+    "2024": 7,
+    "2025": 7,
+    "2026": 8
+   },
+   "view_b_100_by_class": {
+    "FOMC": 17,
+    "BOE": 8,
+    "NFP": 24,
+    "GDP_ADV": 5
+   },
+   "view_b_110": 54,
+   "cost_share_spread_p50_p90": [
+    0.044,
+    0.112
+   ],
+   "cost_share_s2_p50_p90": [
+    0.179,
+    0.425
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.1,
+    12.9
+   ],
+   "leverage_over_10": 1
+  },
+  "GBPUSD tier1 T5 k1.0": {
+   "events": 320,
+   "status": {
+    "WARMUP": 24,
+    "SKIPPED_SPREAD": 14,
+    "NO_MOVE": 150,
+    "ENTRY": 132
+   },
+   "entries": 132,
+   "entries_by_class": {
+    "NFP": 54,
+    "BOE": 28,
+    "GDP_ADV": 18,
+    "FOMC": 32
+   },
+   "entries_by_year": {
+    "2017": 3,
+    "2018": 11,
+    "2019": 12,
+    "2020": 10,
+    "2021": 19,
+    "2022": 22,
+    "2023": 17,
+    "2024": 13,
+    "2025": 11,
+    "2026": 14
+   },
+   "truncated_hold": 45,
+   "contaminated": 2,
+   "stop_points_p10_p50_p90": [
+    191,
+    399,
+    726
+   ],
+   "view_b_50": 132,
+   "view_b_50_by_year": {
+    "2017": 3,
+    "2018": 11,
+    "2019": 12,
+    "2020": 10,
+    "2021": 19,
+    "2022": 22,
+    "2023": 17,
+    "2024": 13,
+    "2025": 11,
+    "2026": 14
+   },
+   "view_b_50_by_class": {
+    "NFP": 54,
+    "BOE": 28,
+    "GDP_ADV": 18,
+    "FOMC": 32
+   },
+   "view_b_80": 132,
+   "view_b_90": 132,
+   "view_b_100": 132,
+   "view_b_100_by_year": {
+    "2017": 3,
+    "2018": 11,
+    "2019": 12,
+    "2020": 10,
+    "2021": 19,
+    "2022": 22,
+    "2023": 17,
+    "2024": 13,
+    "2025": 11,
+    "2026": 14
+   },
+   "view_b_100_by_class": {
+    "NFP": 54,
+    "BOE": 28,
+    "GDP_ADV": 18,
+    "FOMC": 32
+   },
+   "view_b_110": 132,
+   "cost_share_spread_p50_p90": [
+    0.038,
+    0.085
+   ],
+   "cost_share_s2_p50_p90": [
+    0.164,
+    0.361
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.3,
+    10.8
+   ],
+   "leverage_over_10": 2
+  },
+  "GBPUSD tier1 T5 k1.5": {
+   "events": 320,
+   "status": {
+    "WARMUP": 24,
+    "NO_MOVE": 191,
+    "SKIPPED_SPREAD": 10,
+    "ENTRY": 95
+   },
+   "entries": 95,
+   "entries_by_class": {
+    "NFP": 40,
+    "BOE": 19,
+    "GDP_ADV": 11,
+    "FOMC": 25
+   },
+   "entries_by_year": {
+    "2017": 1,
+    "2018": 7,
+    "2019": 8,
+    "2020": 8,
+    "2021": 16,
+    "2022": 17,
+    "2023": 13,
+    "2024": 10,
+    "2025": 7,
+    "2026": 8
+   },
+   "truncated_hold": 32,
+   "contaminated": 1,
+   "stop_points_p10_p50_p90": [
+    221,
+    430,
+    757
+   ],
+   "view_b_50": 95,
+   "view_b_50_by_year": {
+    "2017": 1,
+    "2018": 7,
+    "2019": 8,
+    "2020": 8,
+    "2021": 16,
+    "2022": 17,
+    "2023": 13,
+    "2024": 10,
+    "2025": 7,
+    "2026": 8
+   },
+   "view_b_50_by_class": {
+    "NFP": 40,
+    "BOE": 19,
+    "GDP_ADV": 11,
+    "FOMC": 25
+   },
+   "view_b_80": 95,
+   "view_b_90": 95,
+   "view_b_100": 95,
+   "view_b_100_by_year": {
+    "2017": 1,
+    "2018": 7,
+    "2019": 8,
+    "2020": 8,
+    "2021": 16,
+    "2022": 17,
+    "2023": 13,
+    "2024": 10,
+    "2025": 7,
+    "2026": 8
+   },
+   "view_b_100_by_class": {
+    "NFP": 40,
+    "BOE": 19,
+    "GDP_ADV": 11,
+    "FOMC": 25
+   },
+   "view_b_110": 95,
+   "cost_share_spread_p50_p90": [
+    0.033,
+    0.074
+   ],
+   "cost_share_s2_p50_p90": [
+    0.147,
+    0.306
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.0,
+    9.4
+   ],
+   "leverage_over_10": 0
+  },
+  "GBPUSD tier1+2 T1 k1.0": {
+   "events": 545,
+   "status": {
+    "WARMUP": 36,
+    "SKIPPED_SPREAD": 73,
+    "NO_MOVE": 261,
+    "ENTRY": 173,
+    "NO_QUOTE": 2
+   },
+   "entries": 173,
+   "entries_by_class": {
+    "PCE": 50,
+    "NFP": 40,
+    "CPI": 34,
+    "FOMC": 24,
+    "BOE": 14,
+    "GDP_ADV": 11
+   },
+   "entries_by_year": {
+    "2017": 5,
+    "2018": 17,
+    "2019": 15,
+    "2020": 16,
+    "2021": 28,
+    "2022": 21,
+    "2023": 15,
+    "2024": 20,
+    "2025": 16,
+    "2026": 20
+   },
+   "truncated_hold": 29,
+   "contaminated": 7,
+   "stop_points_p10_p50_p90": [
+    83,
+    227,
+    568
+   ],
+   "view_b_50": 173,
+   "view_b_50_by_year": {
+    "2017": 5,
+    "2018": 17,
+    "2019": 15,
+    "2020": 16,
+    "2021": 28,
+    "2022": 21,
+    "2023": 15,
+    "2024": 20,
+    "2025": 16,
+    "2026": 20
+   },
+   "view_b_50_by_class": {
+    "PCE": 50,
+    "NFP": 40,
+    "CPI": 34,
+    "FOMC": 24,
+    "BOE": 14,
+    "GDP_ADV": 11
+   },
+   "view_b_80": 173,
+   "view_b_90": 173,
+   "view_b_100": 173,
+   "view_b_100_by_year": {
+    "2017": 5,
+    "2018": 17,
+    "2019": 15,
+    "2020": 16,
+    "2021": 28,
+    "2022": 21,
+    "2023": 15,
+    "2024": 20,
+    "2025": 16,
+    "2026": 20
+   },
+   "view_b_100_by_class": {
+    "PCE": 50,
+    "NFP": 40,
+    "CPI": 34,
+    "FOMC": 24,
+    "BOE": 14,
+    "GDP_ADV": 11
+   },
+   "view_b_110": 173,
+   "cost_share_spread_p50_p90": [
+    0.078,
+    0.207
+   ],
+   "cost_share_s2_p50_p90": [
+    0.311,
+    0.842
+   ],
+   "leverage_at_1pct_p50_max": [
+    5.9,
+    30.6
+   ],
+   "leverage_over_10": 46
+  },
+  "GBPUSD tier1+2 T1 k1.5": {
+   "events": 545,
+   "status": {
+    "WARMUP": 36,
+    "SKIPPED_SPREAD": 59,
+    "NO_MOVE": 340,
+    "ENTRY": 108,
+    "NO_QUOTE": 2
+   },
+   "entries": 108,
+   "entries_by_class": {
+    "PCE": 31,
+    "FOMC": 17,
+    "BOE": 8,
+    "CPI": 23,
+    "NFP": 24,
+    "GDP_ADV": 5
+   },
+   "entries_by_year": {
+    "2017": 4,
+    "2018": 6,
+    "2019": 8,
+    "2020": 8,
+    "2021": 22,
+    "2022": 14,
+    "2023": 8,
+    "2024": 11,
+    "2025": 11,
+    "2026": 16
+   },
+   "truncated_hold": 22,
+   "contaminated": 5,
+   "stop_points_p10_p50_p90": [
+    93,
+    278,
+    602
+   ],
+   "view_b_50": 108,
+   "view_b_50_by_year": {
+    "2017": 4,
+    "2018": 6,
+    "2019": 8,
+    "2020": 8,
+    "2021": 22,
+    "2022": 14,
+    "2023": 8,
+    "2024": 11,
+    "2025": 11,
+    "2026": 16
+   },
+   "view_b_50_by_class": {
+    "PCE": 31,
+    "FOMC": 17,
+    "BOE": 8,
+    "CPI": 23,
+    "NFP": 24,
+    "GDP_ADV": 5
+   },
+   "view_b_80": 108,
+   "view_b_90": 108,
+   "view_b_100": 108,
+   "view_b_100_by_year": {
+    "2017": 4,
+    "2018": 6,
+    "2019": 8,
+    "2020": 8,
+    "2021": 22,
+    "2022": 14,
+    "2023": 8,
+    "2024": 11,
+    "2025": 11,
+    "2026": 16
+   },
+   "view_b_100_by_class": {
+    "PCE": 31,
+    "FOMC": 17,
+    "BOE": 8,
+    "CPI": 23,
+    "NFP": 24,
+    "GDP_ADV": 5
+   },
+   "view_b_110": 108,
+   "cost_share_spread_p50_p90": [
+    0.063,
+    0.189
+   ],
+   "cost_share_s2_p50_p90": [
+    0.28,
+    0.808
+   ],
+   "leverage_at_1pct_p50_max": [
+    4.7,
+    22.8
+   ],
+   "leverage_over_10": 25
+  },
+  "GBPUSD tier1+2 T5 k1.0": {
+   "events": 545,
+   "status": {
+    "WARMUP": 36,
+    "SKIPPED_SPREAD": 19,
+    "NO_MOVE": 249,
+    "ENTRY": 240,
+    "NO_QUOTE": 1
+   },
+   "entries": 240,
+   "entries_by_class": {
+    "CPI": 59,
+    "NFP": 54,
+    "BOE": 28,
+    "PCE": 49,
+    "GDP_ADV": 18,
+    "FOMC": 32
+   },
+   "entries_by_year": {
+    "2017": 9,
+    "2018": 21,
+    "2019": 18,
+    "2020": 26,
+    "2021": 35,
+    "2022": 42,
+    "2023": 24,
+    "2024": 22,
+    "2025": 20,
+    "2026": 23
+   },
+   "truncated_hold": 45,
+   "contaminated": 7,
+   "stop_points_p10_p50_p90": [
+    133,
+    322,
+    741
+   ],
+   "view_b_50": 240,
+   "view_b_50_by_year": {
+    "2017": 9,
+    "2018": 21,
+    "2019": 18,
+    "2020": 26,
+    "2021": 35,
+    "2022": 42,
+    "2023": 24,
+    "2024": 22,
+    "2025": 20,
+    "2026": 23
+   },
+   "view_b_50_by_class": {
+    "CPI": 59,
+    "NFP": 54,
+    "BOE": 28,
+    "PCE": 49,
+    "GDP_ADV": 18,
+    "FOMC": 32
+   },
+   "view_b_80": 240,
+   "view_b_90": 240,
+   "view_b_100": 240,
+   "view_b_100_by_year": {
+    "2017": 9,
+    "2018": 21,
+    "2019": 18,
+    "2020": 26,
+    "2021": 35,
+    "2022": 42,
+    "2023": 24,
+    "2024": 22,
+    "2025": 20,
+    "2026": 23
+   },
+   "view_b_100_by_class": {
+    "CPI": 59,
+    "NFP": 54,
+    "BOE": 28,
+    "PCE": 49,
+    "GDP_ADV": 18,
+    "FOMC": 32
+   },
+   "view_b_110": 240,
+   "cost_share_spread_p50_p90": [
+    0.049,
+    0.142
+   ],
+   "cost_share_s2_p50_p90": [
+    0.213,
+    0.565
+   ],
+   "leverage_at_1pct_p50_max": [
+    4.1,
+    21.6
+   ],
+   "leverage_over_10": 23
+  },
+  "GBPUSD tier1+2 T5 k1.5": {
+   "events": 545,
+   "status": {
+    "WARMUP": 36,
+    "NO_MOVE": 326,
+    "SKIPPED_SPREAD": 13,
+    "ENTRY": 169,
+    "NO_QUOTE": 1
+   },
+   "entries": 169,
+   "entries_by_class": {
+    "CPI": 45,
+    "NFP": 40,
+    "PCE": 29,
+    "BOE": 19,
+    "GDP_ADV": 11,
+    "FOMC": 25
+   },
+   "entries_by_year": {
+    "2017": 5,
+    "2018": 12,
+    "2019": 12,
+    "2020": 19,
+    "2021": 29,
+    "2022": 33,
+    "2023": 16,
+    "2024": 16,
+    "2025": 14,
+    "2026": 13
+   },
+   "truncated_hold": 32,
+   "contaminated": 4,
+   "stop_points_p10_p50_p90": [
+    155,
+    385,
+    811
+   ],
+   "view_b_50": 169,
+   "view_b_50_by_year": {
+    "2017": 5,
+    "2018": 12,
+    "2019": 12,
+    "2020": 19,
+    "2021": 29,
+    "2022": 33,
+    "2023": 16,
+    "2024": 16,
+    "2025": 14,
+    "2026": 13
+   },
+   "view_b_50_by_class": {
+    "CPI": 45,
+    "NFP": 40,
+    "PCE": 29,
+    "BOE": 19,
+    "GDP_ADV": 11,
+    "FOMC": 25
+   },
+   "view_b_80": 169,
+   "view_b_90": 169,
+   "view_b_100": 169,
+   "view_b_100_by_year": {
+    "2017": 5,
+    "2018": 12,
+    "2019": 12,
+    "2020": 19,
+    "2021": 29,
+    "2022": 33,
+    "2023": 16,
+    "2024": 16,
+    "2025": 14,
+    "2026": 13
+   },
+   "view_b_100_by_class": {
+    "CPI": 45,
+    "NFP": 40,
+    "PCE": 29,
+    "BOE": 19,
+    "GDP_ADV": 11,
+    "FOMC": 25
+   },
+   "view_b_110": 169,
+   "cost_share_spread_p50_p90": [
+    0.038,
+    0.105
+   ],
+   "cost_share_s2_p50_p90": [
+    0.174,
+    0.449
+   ],
+   "leverage_at_1pct_p50_max": [
+    3.5,
+    15.9
+   ],
+   "leverage_over_10": 7
+  },
+  "XAUUSD tier1 T1 k1.0": {
+   "events": 241,
+   "status": {
+    "WARMUP": 18,
+    "SKIPPED_SPREAD": 28,
+    "NO_MOVE": 99,
+    "ENTRY": 93,
+    "NO_QUOTE": 3
+   },
+   "entries": 93,
+   "entries_by_class": {
+    "NFP": 42,
+    "FOMC": 39,
+    "GDP_ADV": 12
+   },
+   "entries_by_year": {
+    "2017": 3,
+    "2018": 12,
+    "2019": 13,
+    "2020": 3,
+    "2021": 9,
+    "2022": 9,
+    "2023": 7,
+    "2024": 12,
+    "2025": 9,
+    "2026": 16
+   },
+   "truncated_hold": 38,
+   "contaminated": 3,
+   "stop_points_p10_p50_p90": [
+    3854,
+    8498,
+    23023
+   ],
+   "view_b_50": 93,
+   "view_b_50_by_year": {
+    "2017": 3,
+    "2018": 12,
+    "2019": 13,
+    "2020": 3,
+    "2021": 9,
+    "2022": 9,
+    "2023": 7,
+    "2024": 12,
+    "2025": 9,
+    "2026": 16
+   },
+   "view_b_50_by_class": {
+    "NFP": 42,
+    "FOMC": 39,
+    "GDP_ADV": 12
+   },
+   "view_b_80": 93,
+   "view_b_90": 93,
+   "view_b_100": 93,
+   "view_b_100_by_year": {
+    "2017": 3,
+    "2018": 12,
+    "2019": 13,
+    "2020": 3,
+    "2021": 9,
+    "2022": 9,
+    "2023": 7,
+    "2024": 12,
+    "2025": 9,
+    "2026": 16
+   },
+   "view_b_100_by_class": {
+    "NFP": 42,
+    "FOMC": 39,
+    "GDP_ADV": 12
+   },
+   "view_b_110": 93,
+   "cost_share_spread_p50_p90": [
+    0.038,
+    0.104
+   ],
+   "cost_share_s2_p50_p90": [
+    0.227,
+    0.624
+   ],
+   "leverage_at_1pct_p50_max": [
+    2.3,
+    12.0
+   ],
+   "leverage_over_10": 1
+  },
+  "XAUUSD tier1 T1 k1.5": {
+   "events": 241,
+   "status": {
+    "WARMUP": 18,
+    "SKIPPED_SPREAD": 21,
+    "NO_MOVE": 136,
+    "ENTRY": 63,
+    "NO_QUOTE": 3
+   },
+   "entries": 63,
+   "entries_by_class": {
+    "NFP": 27,
+    "FOMC": 28,
+    "GDP_ADV": 8
+   },
+   "entries_by_year": {
+    "2017": 2,
+    "2018": 5,
+    "2019": 10,
+    "2020": 1,
+    "2021": 7,
+    "2022": 8,
+    "2023": 5,
+    "2024": 10,
+    "2025": 3,
+    "2026": 12
+   },
+   "truncated_hold": 27,
+   "contaminated": 2,
+   "stop_points_p10_p50_p90": [
+    4789,
+    10852,
+    35629
+   ],
+   "view_b_50": 63,
+   "view_b_50_by_year": {
+    "2017": 2,
+    "2018": 5,
+    "2019": 10,
+    "2020": 1,
+    "2021": 7,
+    "2022": 8,
+    "2023": 5,
+    "2024": 10,
+    "2025": 3,
+    "2026": 12
+   },
+   "view_b_50_by_class": {
+    "NFP": 27,
+    "FOMC": 28,
+    "GDP_ADV": 8
+   },
+   "view_b_80": 63,
+   "view_b_90": 63,
+   "view_b_100": 63,
+   "view_b_100_by_year": {
+    "2017": 2,
+    "2018": 5,
+    "2019": 10,
+    "2020": 1,
+    "2021": 7,
+    "2022": 8,
+    "2023": 5,
+    "2024": 10,
+    "2025": 3,
+    "2026": 12
+   },
+   "view_b_100_by_class": {
+    "NFP": 27,
+    "FOMC": 28,
+    "GDP_ADV": 8
+   },
+   "view_b_110": 63,
+   "cost_share_spread_p50_p90": [
+    0.033,
+    0.099
+   ],
+   "cost_share_s2_p50_p90": [
+    0.199,
+    0.593
+   ],
+   "leverage_at_1pct_p50_max": [
+    1.8,
+    12.0
+   ],
+   "leverage_over_10": 1
+  },
+  "XAUUSD tier1 T5 k1.0": {
+   "events": 241,
+   "status": {
+    "WARMUP": 18,
+    "ENTRY": 119,
+    "NO_MOVE": 95,
+    "SKIPPED_SPREAD": 6,
+    "NO_QUOTE": 3
+   },
+   "entries": 119,
+   "entries_by_class": {
+    "NFP": 60,
+    "FOMC": 39,
+    "GDP_ADV": 20
+   },
+   "entries_by_year": {
+    "2017": 5,
+    "2018": 11,
+    "2019": 16,
+    "2020": 6,
+    "2021": 17,
+    "2022": 14,
+    "2023": 12,
+    "2024": 12,
+    "2025": 9,
+    "2026": 17
+   },
+   "truncated_hold": 38,
+   "contaminated": 4,
+   "stop_points_p10_p50_p90": [
+    4415,
+    10194,
+    22528
+   ],
+   "view_b_50": 119,
+   "view_b_50_by_year": {
+    "2017": 5,
+    "2018": 11,
+    "2019": 16,
+    "2020": 6,
+    "2021": 17,
+    "2022": 14,
+    "2023": 12,
+    "2024": 12,
+    "2025": 9,
+    "2026": 17
+   },
+   "view_b_50_by_class": {
+    "NFP": 60,
+    "FOMC": 39,
+    "GDP_ADV": 20
+   },
+   "view_b_80": 119,
+   "view_b_90": 119,
+   "view_b_100": 119,
+   "view_b_100_by_year": {
+    "2017": 5,
+    "2018": 11,
+    "2019": 16,
+    "2020": 6,
+    "2021": 17,
+    "2022": 14,
+    "2023": 12,
+    "2024": 12,
+    "2025": 9,
+    "2026": 17
+   },
+   "view_b_100_by_class": {
+    "NFP": 60,
+    "FOMC": 39,
+    "GDP_ADV": 20
+   },
+   "view_b_110": 119,
+   "cost_share_spread_p50_p90": [
+    0.031,
+    0.08
+   ],
+   "cost_share_s2_p50_p90": [
+    0.187,
+    0.48
+   ],
+   "leverage_at_1pct_p50_max": [
+    1.9,
+    7.2
+   ],
+   "leverage_over_10": 0
+  },
+  "XAUUSD tier1 T5 k1.5": {
+   "events": 241,
+   "status": {
+    "WARMUP": 18,
+    "ENTRY": 80,
+    "NO_MOVE": 134,
+    "SKIPPED_SPREAD": 6,
+    "NO_QUOTE": 3
+   },
+   "entries": 80,
+   "entries_by_class": {
+    "NFP": 41,
+    "FOMC": 28,
+    "GDP_ADV": 11
+   },
+   "entries_by_year": {
+    "2017": 3,
+    "2018": 7,
+    "2019": 14,
+    "2020": 4,
+    "2021": 11,
+    "2022": 11,
+    "2023": 7,
+    "2024": 6,
+    "2025": 6,
+    "2026": 11
+   },
+   "truncated_hold": 27,
+   "contaminated": 1,
+   "stop_points_p10_p50_p90": [
+    5323,
+    10602,
+    29137
+   ],
+   "view_b_50": 80,
+   "view_b_50_by_year": {
+    "2017": 3,
+    "2018": 7,
+    "2019": 14,
+    "2020": 4,
+    "2021": 11,
+    "2022": 11,
+    "2023": 7,
+    "2024": 6,
+    "2025": 6,
+    "2026": 11
+   },
+   "view_b_50_by_class": {
+    "NFP": 41,
+    "FOMC": 28,
+    "GDP_ADV": 11
+   },
+   "view_b_80": 80,
+   "view_b_90": 80,
+   "view_b_100": 80,
+   "view_b_100_by_year": {
+    "2017": 3,
+    "2018": 7,
+    "2019": 14,
+    "2020": 4,
+    "2021": 11,
+    "2022": 11,
+    "2023": 7,
+    "2024": 6,
+    "2025": 6,
+    "2026": 11
+   },
+   "view_b_100_by_class": {
+    "NFP": 41,
+    "FOMC": 28,
+    "GDP_ADV": 11
+   },
+   "view_b_110": 80,
+   "cost_share_spread_p50_p90": [
+    0.028,
+    0.068
+   ],
+   "cost_share_s2_p50_p90": [
+    0.171,
+    0.406
+   ],
+   "leverage_at_1pct_p50_max": [
+    1.7,
+    6.2
+   ],
+   "leverage_over_10": 0
+  },
+  "XAUUSD tier1+2 T1 k1.0": {
+   "events": 466,
+   "status": {
+    "WARMUP": 30,
+    "SKIPPED_SPREAD": 49,
+    "NO_QUOTE": 7,
+    "NO_MOVE": 194,
+    "ENTRY": 186
+   },
+   "entries": 186,
+   "entries_by_class": {
+    "CPI": 49,
+    "PCE": 44,
+    "NFP": 42,
+    "FOMC": 39,
+    "GDP_ADV": 12
+   },
+   "entries_by_year": {
+    "2017": 12,
+    "2018": 19,
+    "2019": 22,
+    "2020": 15,
+    "2021": 20,
+    "2022": 14,
+    "2023": 13,
+    "2024": 23,
+    "2025": 19,
+    "2026": 29
+   },
+   "truncated_hold": 38,
+   "contaminated": 9,
+   "stop_points_p10_p50_p90": [
+    2600,
+    6349,
+    20304
+   ],
+   "view_b_50": 186,
+   "view_b_50_by_year": {
+    "2017": 12,
+    "2018": 19,
+    "2019": 22,
+    "2020": 15,
+    "2021": 20,
+    "2022": 14,
+    "2023": 13,
+    "2024": 23,
+    "2025": 19,
+    "2026": 29
+   },
+   "view_b_50_by_class": {
+    "CPI": 49,
+    "PCE": 44,
+    "NFP": 42,
+    "FOMC": 39,
+    "GDP_ADV": 12
+   },
+   "view_b_80": 186,
+   "view_b_90": 186,
+   "view_b_100": 186,
+   "view_b_100_by_year": {
+    "2017": 12,
+    "2018": 19,
+    "2019": 22,
+    "2020": 15,
+    "2021": 20,
+    "2022": 14,
+    "2023": 13,
+    "2024": 23,
+    "2025": 19,
+    "2026": 29
+   },
+   "view_b_100_by_class": {
+    "CPI": 49,
+    "PCE": 44,
+    "NFP": 42,
+    "FOMC": 39,
+    "GDP_ADV": 12
+   },
+   "view_b_110": 186,
+   "cost_share_spread_p50_p90": [
+    0.056,
+    0.176
+   ],
+   "cost_share_s2_p50_p90": [
+    0.334,
+    1.055
+   ],
+   "leverage_at_1pct_p50_max": [
+    2.8,
+    16.4
+   ],
+   "leverage_over_10": 8
+  },
+  "XAUUSD tier1+2 T1 k1.5": {
+   "events": 466,
+   "status": {
+    "WARMUP": 30,
+    "SKIPPED_SPREAD": 38,
+    "NO_QUOTE": 7,
+    "NO_MOVE": 263,
+    "ENTRY": 128
+   },
+   "entries": 128,
+   "entries_by_class": {
+    "CPI": 35,
+    "PCE": 30,
+    "NFP": 27,
+    "FOMC": 28,
+    "GDP_ADV": 8
+   },
+   "entries_by_year": {
+    "2017": 10,
+    "2018": 9,
+    "2019": 16,
+    "2020": 7,
+    "2021": 18,
+    "2022": 13,
+    "2023": 7,
+    "2024": 17,
+    "2025": 9,
+    "2026": 22
+   },
+   "truncated_hold": 27,
+   "contaminated": 7,
+   "stop_points_p10_p50_p90": [
+    3159,
+    7362,
+    26284
+   ],
+   "view_b_50": 128,
+   "view_b_50_by_year": {
+    "2017": 10,
+    "2018": 9,
+    "2019": 16,
+    "2020": 7,
+    "2021": 18,
+    "2022": 13,
+    "2023": 7,
+    "2024": 17,
+    "2025": 9,
+    "2026": 22
+   },
+   "view_b_50_by_class": {
+    "CPI": 35,
+    "PCE": 30,
+    "NFP": 27,
+    "FOMC": 28,
+    "GDP_ADV": 8
+   },
+   "view_b_80": 128,
+   "view_b_90": 128,
+   "view_b_100": 128,
+   "view_b_100_by_year": {
+    "2017": 10,
+    "2018": 9,
+    "2019": 16,
+    "2020": 7,
+    "2021": 18,
+    "2022": 13,
+    "2023": 7,
+    "2024": 17,
+    "2025": 9,
+    "2026": 22
+   },
+   "view_b_100_by_class": {
+    "CPI": 35,
+    "PCE": 30,
+    "NFP": 27,
+    "FOMC": 28,
+    "GDP_ADV": 8
+   },
+   "view_b_110": 128,
+   "cost_share_spread_p50_p90": [
+    0.048,
+    0.126
+   ],
+   "cost_share_s2_p50_p90": [
+    0.287,
+    0.757
+   ],
+   "leverage_at_1pct_p50_max": [
+    2.4,
+    12.0
+   ],
+   "leverage_over_10": 1
+  },
+  "XAUUSD tier1+2 T5 k1.0": {
+   "events": 466,
+   "status": {
+    "WARMUP": 30,
+    "ENTRY": 231,
+    "NO_QUOTE": 6,
+    "NO_MOVE": 189,
+    "SKIPPED_SPREAD": 10
+   },
+   "entries": 231,
+   "entries_by_class": {
+    "NFP": 60,
+    "CPI": 55,
+    "PCE": 57,
+    "FOMC": 39,
+    "GDP_ADV": 20
+   },
+   "entries_by_year": {
+    "2017": 17,
+    "2018": 17,
+    "2019": 28,
+    "2020": 16,
+    "2021": 31,
+    "2022": 29,
+    "2023": 19,
+    "2024": 27,
+    "2025": 19,
+    "2026": 28
+   },
+   "truncated_hold": 38,
+   "contaminated": 9,
+   "stop_points_p10_p50_p90": [
+    3517,
+    7910,
+    21447
+   ],
+   "view_b_50": 231,
+   "view_b_50_by_year": {
+    "2017": 17,
+    "2018": 17,
+    "2019": 28,
+    "2020": 16,
+    "2021": 31,
+    "2022": 29,
+    "2023": 19,
+    "2024": 27,
+    "2025": 19,
+    "2026": 28
+   },
+   "view_b_50_by_class": {
+    "NFP": 60,
+    "CPI": 55,
+    "PCE": 57,
+    "FOMC": 39,
+    "GDP_ADV": 20
+   },
+   "view_b_80": 231,
+   "view_b_90": 231,
+   "view_b_100": 231,
+   "view_b_100_by_year": {
+    "2017": 17,
+    "2018": 17,
+    "2019": 28,
+    "2020": 16,
+    "2021": 31,
+    "2022": 29,
+    "2023": 19,
+    "2024": 27,
+    "2025": 19,
+    "2026": 28
+   },
+   "view_b_100_by_class": {
+    "NFP": 60,
+    "CPI": 55,
+    "PCE": 57,
+    "FOMC": 39,
+    "GDP_ADV": 20
+   },
+   "view_b_110": 231,
+   "cost_share_spread_p50_p90": [
+    0.04,
+    0.106
+   ],
+   "cost_share_s2_p50_p90": [
+    0.242,
+    0.636
+   ],
+   "leverage_at_1pct_p50_max": [
+    2.4,
+    8.4
+   ],
+   "leverage_over_10": 0
+  },
+  "XAUUSD tier1+2 T5 k1.5": {
+   "events": 466,
+   "status": {
+    "WARMUP": 30,
+    "ENTRY": 162,
+    "NO_QUOTE": 6,
+    "NO_MOVE": 259,
+    "SKIPPED_SPREAD": 9
+   },
+   "entries": 162,
+   "entries_by_class": {
+    "NFP": 41,
+    "CPI": 45,
+    "PCE": 37,
+    "FOMC": 28,
+    "GDP_ADV": 11
+   },
+   "entries_by_year": {
+    "2017": 13,
+    "2018": 11,
+    "2019": 22,
+    "2020": 12,
+    "2021": 22,
+    "2022": 22,
+    "2023": 12,
+    "2024": 16,
+    "2025": 10,
+    "2026": 22
+   },
+   "truncated_hold": 27,
+   "contaminated": 6,
+   "stop_points_p10_p50_p90": [
+    3906,
+    8918,
+    24273
+   ],
+   "view_b_50": 162,
+   "view_b_50_by_year": {
+    "2017": 13,
+    "2018": 11,
+    "2019": 22,
+    "2020": 12,
+    "2021": 22,
+    "2022": 22,
+    "2023": 12,
+    "2024": 16,
+    "2025": 10,
+    "2026": 22
+   },
+   "view_b_50_by_class": {
+    "NFP": 41,
+    "CPI": 45,
+    "PCE": 37,
+    "FOMC": 28,
+    "GDP_ADV": 11
+   },
+   "view_b_80": 162,
+   "view_b_90": 162,
+   "view_b_100": 162,
+   "view_b_100_by_year": {
+    "2017": 13,
+    "2018": 11,
+    "2019": 22,
+    "2020": 12,
+    "2021": 22,
+    "2022": 22,
+    "2023": 12,
+    "2024": 16,
+    "2025": 10,
+    "2026": 22
+   },
+   "view_b_100_by_class": {
+    "NFP": 41,
+    "CPI": 45,
+    "PCE": 37,
+    "FOMC": 28,
+    "GDP_ADV": 11
+   },
+   "view_b_110": 162,
+   "cost_share_spread_p50_p90": [
+    0.038,
+    0.1
+   ],
+   "cost_share_s2_p50_p90": [
+    0.228,
+    0.599
+   ],
+   "leverage_at_1pct_p50_max": [
+    2.0,
+    6.4
+   ],
+   "leverage_over_10": 0
+  }
+ },
+ "alignment": {
+  "EURUSD": {
+   "CPI 2017-04..2021-12": {
+    "n": 57,
+    "median_ticks_50s_before_after": [
+     46.0,
+     151.0
+    ],
+    "share_faster_after": 0.98
+   },
+   "CPI new": {
+    "n": 63,
+    "median_ticks_50s_before_after": [
+     69.0,
+     329.0
+    ],
+    "share_faster_after": 0.98
+   },
+   "ECB 2017-04..2021-12": {
+    "n": 38,
+    "median_ticks_50s_before_after": [
+     58.0,
+     142.0
+    ],
+    "share_faster_after": 0.95
+   },
+   "ECB new": {
+    "n": 43,
+    "median_ticks_50s_before_after": [
+     72.0,
+     128.0
+    ],
+    "share_faster_after": 0.77
+   },
+   "FOMC 2017-04..2021-12": {
+    "n": 37,
+    "median_ticks_50s_before_after": [
+     58.0,
+     252.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "FOMC new": {
+    "n": 43,
+    "median_ticks_50s_before_after": [
+     58.0,
+     287.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_ADV 2017-04..2021-12": {
+    "n": 19,
+    "median_ticks_50s_before_after": [
+     50.0,
+     143.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_ADV new": {
+    "n": 22,
+    "median_ticks_50s_before_after": [
+     57.5,
+     235.5
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_REV 2017-04..2021-12": {
+    "n": 37,
+    "median_ticks_50s_before_after": [
+     37.0,
+     85.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_REV new": {
+    "n": 41,
+    "median_ticks_50s_before_after": [
+     53.0,
+     160.0
+    ],
+    "share_faster_after": 0.9
+   },
+   "NFP 2017-04..2021-12": {
+    "n": 57,
+    "median_ticks_50s_before_after": [
+     73.0,
+     242.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "NFP new": {
+    "n": 63,
+    "median_ticks_50s_before_after": [
+     64.0,
+     328.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "PCE 2017-04..2021-12": {
+    "n": 51,
+    "median_ticks_50s_before_after": [
+     37.0,
+     76.0
+    ],
+    "share_faster_after": 0.98
+   },
+   "PCE new": {
+    "n": 59,
+    "median_ticks_50s_before_after": [
+     51.0,
+     168.0
+    ],
+    "share_faster_after": 0.97
+   },
+   "PCE_10 2017-04..2021-12": {
+    "n": 4,
+    "median_ticks_50s_before_after": [
+     25.0,
+     46.5
+    ],
+    "share_faster_after": 0.75
+   },
+   "PCE_10 new": {
+    "n": 5,
+    "median_ticks_50s_before_after": [
+     44.0,
+     97.0
+    ],
+    "share_faster_after": 1.0
+   }
+  },
+  "GBPUSD": {
+   "BOE 2017-04..2021-12": {
+    "n": 37,
+    "median_ticks_50s_before_after": [
+     70.0,
+     272.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "BOE new": {
+    "n": 42,
+    "median_ticks_50s_before_after": [
+     100.0,
+     283.0
+    ],
+    "share_faster_after": 0.98
+   },
+   "CPI 2017-04..2021-12": {
+    "n": 57,
+    "median_ticks_50s_before_after": [
+     50.0,
+     114.0
+    ],
+    "share_faster_after": 0.95
+   },
+   "CPI new": {
+    "n": 63,
+    "median_ticks_50s_before_after": [
+     71.0,
+     299.0
+    ],
+    "share_faster_after": 0.98
+   },
+   "FOMC 2017-04..2021-12": {
+    "n": 37,
+    "median_ticks_50s_before_after": [
+     60.0,
+     152.0
+    ],
+    "share_faster_after": 0.97
+   },
+   "FOMC new": {
+    "n": 43,
+    "median_ticks_50s_before_after": [
+     58.0,
+     253.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_ADV 2017-04..2021-12": {
+    "n": 19,
+    "median_ticks_50s_before_after": [
+     57.0,
+     96.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_ADV new": {
+    "n": 22,
+    "median_ticks_50s_before_after": [
+     71.5,
+     179.5
+    ],
+    "share_faster_after": 0.95
+   },
+   "GDP_REV 2017-04..2021-12": {
+    "n": 37,
+    "median_ticks_50s_before_after": [
+     52.0,
+     83.0
+    ],
+    "share_faster_after": 0.92
+   },
+   "GDP_REV new": {
+    "n": 41,
+    "median_ticks_50s_before_after": [
+     55.0,
+     143.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "NFP 2017-04..2021-12": {
+    "n": 57,
+    "median_ticks_50s_before_after": [
+     78.0,
+     162.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "NFP new": {
+    "n": 63,
+    "median_ticks_50s_before_after": [
+     79.0,
+     302.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "PCE 2017-04..2021-12": {
+    "n": 51,
+    "median_ticks_50s_before_after": [
+     40.0,
+     68.0
+    ],
+    "share_faster_after": 0.9
+   },
+   "PCE new": {
+    "n": 59,
+    "median_ticks_50s_before_after": [
+     55.0,
+     149.0
+    ],
+    "share_faster_after": 0.97
+   },
+   "PCE_10 2017-04..2021-12": {
+    "n": 4,
+    "median_ticks_50s_before_after": [
+     43.0,
+     49.5
+    ],
+    "share_faster_after": 0.75
+   },
+   "PCE_10 new": {
+    "n": 5,
+    "median_ticks_50s_before_after": [
+     66.0,
+     100.0
+    ],
+    "share_faster_after": 0.8
+   }
+  },
+  "XAUUSD": {
+   "CPI 2017-04..2021-12": {
+    "n": 57,
+    "median_ticks_50s_before_after": [
+     60.0,
+     149.0
+    ],
+    "share_faster_after": 0.96
+   },
+   "CPI new": {
+    "n": 63,
+    "median_ticks_50s_before_after": [
+     132.0,
+     378.0
+    ],
+    "share_faster_after": 0.94
+   },
+   "FOMC 2017-04..2021-12": {
+    "n": 37,
+    "median_ticks_50s_before_after": [
+     69.0,
+     172.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "FOMC new": {
+    "n": 43,
+    "median_ticks_50s_before_after": [
+     112.0,
+     322.0
+    ],
+    "share_faster_after": 0.95
+   },
+   "GDP_ADV 2017-04..2021-12": {
+    "n": 19,
+    "median_ticks_50s_before_after": [
+     62.0,
+     151.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_ADV new": {
+    "n": 22,
+    "median_ticks_50s_before_after": [
+     111.0,
+     308.0
+    ],
+    "share_faster_after": 0.95
+   },
+   "GDP_REV 2017-04..2021-12": {
+    "n": 37,
+    "median_ticks_50s_before_after": [
+     62.0,
+     104.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "GDP_REV new": {
+    "n": 41,
+    "median_ticks_50s_before_after": [
+     103.0,
+     227.0
+    ],
+    "share_faster_after": 1.0
+   },
+   "NFP 2017-04..2021-12": {
+    "n": 57,
+    "median_ticks_50s_before_after": [
+     84.0,
+     286.0
+    ],
+    "share_faster_after": 0.96
+   },
+   "NFP new": {
+    "n": 63,
+    "median_ticks_50s_before_after": [
+     124.0,
+     382.0
+    ],
+    "share_faster_after": 0.94
+   },
+   "PCE 2017-04..2021-12": {
+    "n": 51,
+    "median_ticks_50s_before_after": [
+     56.0,
+     94.0
+    ],
+    "share_faster_after": 0.98
+   },
+   "PCE new": {
+    "n": 59,
+    "median_ticks_50s_before_after": [
+     100.0,
+     239.0
+    ],
+    "share_faster_after": 0.93
+   },
+   "PCE_10 2017-04..2021-12": {
+    "n": 4,
+    "median_ticks_50s_before_after": [
+     48.0,
+     73.0
+    ],
+    "share_faster_after": 0.75
+   },
+   "PCE_10 new": {
+    "n": 5,
+    "median_ticks_50s_before_after": [
+     177.0,
+     255.0
+    ],
+    "share_faster_after": 1.0
+   }
+  }
+ }
+}

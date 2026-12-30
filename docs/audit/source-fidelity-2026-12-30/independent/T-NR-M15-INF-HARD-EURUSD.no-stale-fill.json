@@ -1,0 +1,24 @@
+{
+ "trial": "T-NR-M15-INF-HARD-EURUSD",
+ "reading": "no-stale-fill",
+ "view": "base",
+ "trades": 1478,
+ "pf": 0.7088,
+ "net": -9379.52,
+ "exits": {
+  "SL": 1054,
+  "TP": 423,
+  "END": 1
+ },
+ "skips": {
+  "WARMUP_DATA": 481,
+  "BEYOND_LEVEL": 19,
+  "OVERLAP": 2841,
+  "USED_WHILE_OPEN": 589,
+  "MARGIN": 8,
+  "GAP": 1
+ },
+ "stale_fills": 0,
+ "setup_bars": 59106,
+ "new_setups": 7275
+}

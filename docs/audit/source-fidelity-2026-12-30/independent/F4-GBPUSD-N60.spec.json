@@ -1,0 +1,19 @@
+{
+ "trial": "F4-GBPUSD-N60",
+ "reading": "spec",
+ "view": "spread x1.5",
+ "trades": 252,
+ "pf": 1.0961,
+ "net": 558.82,
+ "exits": {
+  "TIME": 206,
+  "SL": 21,
+  "SIGNAL": 25
+ },
+ "skips": {
+  "WARMUP_DATA": 40,
+  "HOLIDAY_WEEK": 18,
+  "LATE": 1
+ },
+ "stale_fills": 0
+}

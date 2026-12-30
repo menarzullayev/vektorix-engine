@@ -264,7 +264,52 @@ def load_dayends(path: Path) -> DayEnds:
                    file_sha256(path))
 
 
-# build_dayends (curated-parquet reader) is kept in the private repository.
+def build_dayends(curated: Path, symbol: str, mult: float, months: Sequence[str], window: tuple[str, str]) -> DayEnds:
+    """Day-end quotes of ``symbol`` over ``months``; reads ONLY ``curated/<symbol>/<month>.parquet`` of those months.
+
+    ``window`` = (first month, last month) the caller is allowed to read, both inclusive. Every month must be inside it
+    and the list must be the contiguous range from its first to its last month; otherwise ``PermissionError`` /
+    ``ValueError`` before any file is opened. The spread is widened with ``costs.stress_ticks`` (as the run does) and
+    the day ends are taken month by month; a day that spans two month files keeps the quote of the later file.
+    """
+    from vektorix.backtest import mt5_ticks as mt
+    from vektorix.backtest import trials
+
+    months = list(months)
+    if not months:
+        raise ValueError("no months")
+    lo, hi = window
+    for m in (*months, lo, hi):
+        if not _MONTH.fullmatch(m):
+            raise ValueError(f"month must be YYYY-MM, got {m!r}")
+    outside = [m for m in months if not lo <= m <= hi]
+    if outside:
+        raise PermissionError(f"REFUSED: months {outside[:3]} are outside the window {lo}..{hi}")
+    if months != month_range(months[0], months[-1]):
+        raise ValueError("months must be a contiguous ascending range")
+    ts_parts: list[NDArray[np.int64]] = []
+    bid_parts: list[NDArray[np.int64]] = []
+    ask_parts: list[NDArray[np.int64]] = []
+    day_parts: list[NDArray[np.int64]] = []
+    for m in months:
+        ts, bid, ask, _ = trials.load_ticks(curated, symbol, [m])
+        bid, ask = cost_model.stress_ticks(bid, ask, mult)
+        e_ts, e_bid, e_ask = mx.day_ends_from_ticks(ts, bid, ask, "ny17")
+        e_day = np.asarray(mt.ny_close_server_ms_np(e_ts) // mx.DAY_MS, dtype=np.int64)
+        if day_parts and len(e_day) and day_parts[-1][-1] == e_day[0]:  # the day continues in this month: later quote wins
+            for part in (ts_parts, bid_parts, ask_parts, day_parts):
+                part[-1] = part[-1][:-1]
+        ts_parts.append(e_ts)
+        bid_parts.append(e_bid)
+        ask_parts.append(e_ask)
+        day_parts.append(e_day)
+    return DayEnds(symbol, float(mult), months[0], months[-1], np.concatenate(ts_parts).astype(np.int64),
+                   np.concatenate(bid_parts).astype(np.int64), np.concatenate(ask_parts).astype(np.int64),
+                   np.concatenate(day_parts).astype(np.int64))
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# loading and integrity of one result file (gate G0)
 
 
 @dataclass

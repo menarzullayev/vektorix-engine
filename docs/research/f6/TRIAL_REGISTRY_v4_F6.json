@@ -1,0 +1,675 @@
+{
+ "registry_version": "4-F6-fragment",
+ "status": "RUN 2026-12-30: all six active trials rejected at the demo gate",
+ "created": "2026-12-30",
+ "rules": [
+  "DRAFT: not frozen, no tag. Nothing here is a result.",
+  "A new parameter value, instrument or rule variant is a NEW trial and must be registered before it runs.",
+  "Cost, swap and capital views ($50 / $100) are reporting views of one trial, not separate trials.",
+  "Selection between the two exit variants inside a walk-forward fold is part of the walk-forward procedure, not a trial."
+ ],
+ "windows": {
+  "trading": "2017-04..2026-10",
+  "warmup_first_month": "2016-10",
+  "walk_forward": {
+   "train_months": 24,
+   "test_months": 6,
+   "folds": 15
+  }
+ },
+ "dsr_n_prior": 141,
+ "f6_trials": 9,
+ "v4_budget": 36,
+ "dsr_n_note": "N = 141 = 96 prior + 36 Exness (incl. F6) + 9 crypto (decided 2026-12-30)",
+ "gate": {
+  "wf_pf_min": 1.1,
+  "trades_min": 100,
+  "dsr_min": 0.9,
+  "cost_mult": 1.25,
+  "max_dd": 0.2
+ },
+ "trials": [
+  {
+   "id": "F6-EURUSD-tp1R",
+   "strategy": "F6",
+   "instrument": "EURUSD",
+   "variant": {
+    "param": "target_R",
+    "value": "1.0"
+   },
+   "param_hash": "7e8c4d03d477",
+   "status": "RUN_REJECTED",
+   "runs": [
+    {
+     "date": "2026-12-30",
+     "code_commit": "5d39bd5e03dccbad0f782fbff5db6bddaa032b6a",
+     "freeze_tag": "prereg-v4-f6-a4",
+     "verdict": "REJECTED: demo gate failed in every view",
+     "views": {
+      "50-a": {
+       "trades": 4,
+       "net_usd": -8.88,
+       "net_pct": -17.77,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 22.55,
+       "halted_20pct": true,
+       "dsr": 1.414958504713148e-07,
+       "net_cost_x1.25": -9.25,
+       "gate_ok": false
+      },
+      "50-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "100-a": {
+       "trades": 11,
+       "net_usd": -17.49,
+       "net_pct": -17.49,
+       "pf": 0.1501596024537396,
+       "max_dd_mtm_pct": 21.48,
+       "halted_20pct": true,
+       "dsr": 1.1475751707705454e-06,
+       "net_cost_x1.25": -17.88,
+       "gate_ok": false
+      },
+      "100-b": {
+       "trades": 3,
+       "net_usd": -8.39,
+       "net_pct": -8.39,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 9.72,
+       "halted_20pct": false,
+       "dsr": 3.113819303154385e-12,
+       "net_cost_x1.25": -8.53,
+       "gate_ok": false
+      },
+      "10000-a (reporting view, signal level)": {
+       "trades": 65,
+       "net_usd": -1329.06,
+       "pf": 0.38279047936842325,
+       "max_dd_mtm_pct": 13.72,
+       "halted_20pct": false,
+       "dsr": 4.291598115763262e-11,
+       "gate_ok": false,
+       "R": {
+        "precost": {
+         "mean": -0.191,
+         "ci95": [
+          -0.374,
+          -0.001
+         ]
+        },
+        "gross": {
+         "mean": -0.217,
+         "ci95": [
+          -0.402,
+          -0.022
+         ]
+        },
+        "net_noswap": {
+         "mean": -0.25,
+         "ci95": [
+          -0.437,
+          -0.052
+         ]
+        },
+        "net": {
+         "mean": -0.254,
+         "ci95": [
+          -0.444,
+          -0.059
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "F6-EURUSD-time",
+   "strategy": "F6",
+   "instrument": "EURUSD",
+   "variant": {
+    "param": "target_R",
+    "value": "none"
+   },
+   "param_hash": "f825dd5ba1f4",
+   "status": "RUN_REJECTED",
+   "runs": [
+    {
+     "date": "2026-12-30",
+     "code_commit": "5d39bd5e03dccbad0f782fbff5db6bddaa032b6a",
+     "freeze_tag": "prereg-v4-f6-a4",
+     "verdict": "REJECTED: demo gate failed in every view",
+     "views": {
+      "50-a": {
+       "trades": 4,
+       "net_usd": -8.88,
+       "net_pct": -17.77,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 22.55,
+       "halted_20pct": true,
+       "dsr": 1.414958504713148e-07,
+       "net_cost_x1.25": -9.25,
+       "gate_ok": false
+      },
+      "50-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "100-a": {
+       "trades": 9,
+       "net_usd": -17.57,
+       "net_pct": -17.57,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 20.04,
+       "halted_20pct": true,
+       "dsr": 7.820023841133893e-08,
+       "net_cost_x1.25": -18.73,
+       "gate_ok": false
+      },
+      "100-b": {
+       "trades": 3,
+       "net_usd": -8.39,
+       "net_pct": -8.39,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 9.72,
+       "halted_20pct": false,
+       "dsr": 3.113819303154385e-12,
+       "net_cost_x1.25": -8.53,
+       "gate_ok": false
+      },
+      "10000-a (reporting view, signal level)": {
+       "trades": 64,
+       "net_usd": -1430.19,
+       "pf": 0.2526878792116882,
+       "max_dd_mtm_pct": 14.72,
+       "halted_20pct": false,
+       "dsr": 6.10412793598145e-14,
+       "gate_ok": false,
+       "R": {
+        "precost": {
+         "mean": -0.27,
+         "ci95": [
+          -0.433,
+          -0.096
+         ]
+        },
+        "gross": {
+         "mean": -0.296,
+         "ci95": [
+          -0.461,
+          -0.117
+         ]
+        },
+        "net_noswap": {
+         "mean": -0.334,
+         "ci95": [
+          -0.501,
+          -0.159
+         ]
+        },
+        "net": {
+         "mean": -0.342,
+         "ci95": [
+          -0.508,
+          -0.167
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "F6-GBPUSD-tp1R",
+   "strategy": "F6",
+   "instrument": "GBPUSD",
+   "variant": {
+    "param": "target_R",
+    "value": "1.0"
+   },
+   "param_hash": "0d92318d34c0",
+   "status": "RUN_REJECTED",
+   "runs": [
+    {
+     "date": "2026-12-30",
+     "code_commit": "5d39bd5e03dccbad0f782fbff5db6bddaa032b6a",
+     "freeze_tag": "prereg-v4-f6-a4",
+     "verdict": "REJECTED: demo gate failed in every view",
+     "views": {
+      "50-a": {
+       "trades": 15,
+       "net_usd": 16.31,
+       "net_pct": 32.61,
+       "pf": 1.3702822909864643,
+       "max_dd_mtm_pct": 21.72,
+       "halted_20pct": true,
+       "dsr": 0.0258234748387214,
+       "net_cost_x1.25": 15.61,
+       "gate_ok": false
+      },
+      "50-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "100-a": {
+       "trades": 17,
+       "net_usd": 3.61,
+       "net_pct": 3.61,
+       "pf": 1.063689545919041,
+       "max_dd_mtm_pct": 23.08,
+       "halted_20pct": true,
+       "dsr": 0.007587312751119191,
+       "net_cost_x1.25": 2.59,
+       "gate_ok": false
+      },
+      "100-b": {
+       "trades": 1,
+       "net_usd": -2.74,
+       "net_pct": -2.74,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 2.93,
+       "halted_20pct": false,
+       "dsr": 1.5375729536668328e-13,
+       "net_cost_x1.25": -2.78,
+       "gate_ok": false
+      },
+      "10000-a (reporting view, signal level)": {
+       "trades": 54,
+       "net_usd": -671.26,
+       "pf": 0.6767169985815025,
+       "max_dd_mtm_pct": 11.2,
+       "halted_20pct": false,
+       "dsr": 3.393497053507712e-05,
+       "gate_ok": false,
+       "R": {
+        "precost": {
+         "mean": -0.089,
+         "ci95": [
+          -0.305,
+          0.134
+         ]
+        },
+        "gross": {
+         "mean": -0.11,
+         "ci95": [
+          -0.329,
+          0.109
+         ]
+        },
+        "net_noswap": {
+         "mean": -0.133,
+         "ci95": [
+          -0.353,
+          0.09
+         ]
+        },
+        "net": {
+         "mean": -0.134,
+         "ci95": [
+          -0.355,
+          0.088
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "F6-GBPUSD-time",
+   "strategy": "F6",
+   "instrument": "GBPUSD",
+   "variant": {
+    "param": "target_R",
+    "value": "none"
+   },
+   "param_hash": "0d57bdc31b95",
+   "status": "RUN_REJECTED",
+   "runs": [
+    {
+     "date": "2026-12-30",
+     "code_commit": "5d39bd5e03dccbad0f782fbff5db6bddaa032b6a",
+     "freeze_tag": "prereg-v4-f6-a4",
+     "verdict": "REJECTED: demo gate failed in every view",
+     "views": {
+      "50-a": {
+       "trades": 2,
+       "net_usd": -9.21,
+       "net_pct": -18.42,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 25.87,
+       "halted_20pct": true,
+       "dsr": 2.993045973163675e-07,
+       "net_cost_x1.25": -9.29,
+       "gate_ok": false
+      },
+      "50-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "100-a": {
+       "trades": 4,
+       "net_usd": -6.81,
+       "net_pct": -6.81,
+       "pf": 0.4238595289078642,
+       "max_dd_mtm_pct": 21.9,
+       "halted_20pct": true,
+       "dsr": 0.0008113465021218424,
+       "net_cost_x1.25": -7.09,
+       "gate_ok": false
+      },
+      "100-b": {
+       "trades": 1,
+       "net_usd": -2.74,
+       "net_pct": -2.74,
+       "pf": 0.0,
+       "max_dd_mtm_pct": 2.93,
+       "halted_20pct": false,
+       "dsr": 1.5375729536668328e-13,
+       "net_cost_x1.25": -2.78,
+       "gate_ok": false
+      },
+      "10000-a (reporting view, signal level)": {
+       "trades": 52,
+       "net_usd": -1130.11,
+       "pf": 0.44378169656696204,
+       "max_dd_mtm_pct": 13.36,
+       "halted_20pct": false,
+       "dsr": 7.269320749626948e-07,
+       "gate_ok": false,
+       "R": {
+        "precost": {
+         "mean": -0.217,
+         "ci95": [
+          -0.457,
+          0.059
+         ]
+        },
+        "gross": {
+         "mean": -0.238,
+         "ci95": [
+          -0.48,
+          0.043
+         ]
+        },
+        "net_noswap": {
+         "mean": -0.266,
+         "ci95": [
+          -0.507,
+          0.009
+         ]
+        },
+        "net": {
+         "mean": -0.268,
+         "ci95": [
+          -0.508,
+          0.007
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "F6-XAUUSD-tp1R",
+   "strategy": "F6",
+   "instrument": "XAUUSD",
+   "variant": {
+    "param": "target_R",
+    "value": "1.0"
+   },
+   "param_hash": "0dc5c891c009",
+   "status": "RUN_REJECTED",
+   "runs": [
+    {
+     "date": "2026-12-30",
+     "code_commit": "5d39bd5e03dccbad0f782fbff5db6bddaa032b6a",
+     "freeze_tag": "prereg-v4-f6-a4",
+     "verdict": "REJECTED: demo gate failed in every view",
+     "views": {
+      "50-a": {
+       "trades": 1,
+       "net_usd": 1.66,
+       "net_pct": 3.33,
+       "pf": Infinity,
+       "max_dd_mtm_pct": 20.31,
+       "halted_20pct": true,
+       "dsr": 0.008515964147709802,
+       "net_cost_x1.25": 1.19,
+       "gate_ok": false
+      },
+      "50-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "100-a": {
+       "trades": 2,
+       "net_usd": -17.37,
+       "net_pct": -17.37,
+       "pf": 0.08741221656546305,
+       "max_dd_mtm_pct": 23.8,
+       "halted_20pct": true,
+       "dsr": 5.902883108134108e-09,
+       "net_cost_x1.25": -18.26,
+       "gate_ok": false
+      },
+      "100-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "10000-a (reporting view, signal level)": {
+       "trades": 59,
+       "net_usd": -1471.46,
+       "pf": 0.3495394159488779,
+       "max_dd_mtm_pct": 15.18,
+       "halted_20pct": false,
+       "dsr": 2.8561766335324518e-12,
+       "gate_ok": false,
+       "R": {
+        "precost": {
+         "mean": -0.078,
+         "ci95": [
+          -0.283,
+          0.132
+         ]
+        },
+        "gross": {
+         "mean": -0.089,
+         "ci95": [
+          -0.293,
+          0.119
+         ]
+        },
+        "net_noswap": {
+         "mean": -0.392,
+         "ci95": [
+          -0.641,
+          -0.141
+         ]
+        },
+        "net": {
+         "mean": -0.404,
+         "ci95": [
+          -0.653,
+          -0.156
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "F6-XAUUSD-time",
+   "strategy": "F6",
+   "instrument": "XAUUSD",
+   "variant": {
+    "param": "target_R",
+    "value": "none"
+   },
+   "param_hash": "59cfaf165d46",
+   "status": "RUN_REJECTED",
+   "runs": [
+    {
+     "date": "2026-12-30",
+     "code_commit": "5d39bd5e03dccbad0f782fbff5db6bddaa032b6a",
+     "freeze_tag": "prereg-v4-f6-a4",
+     "verdict": "REJECTED: demo gate failed in every view",
+     "views": {
+      "50-a": {
+       "trades": 1,
+       "net_usd": 1.66,
+       "net_pct": 3.33,
+       "pf": Infinity,
+       "max_dd_mtm_pct": 20.31,
+       "halted_20pct": true,
+       "dsr": 0.008515964147709802,
+       "net_cost_x1.25": 1.19,
+       "gate_ok": false
+      },
+      "50-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "100-a": {
+       "trades": 2,
+       "net_usd": -17.37,
+       "net_pct": -17.37,
+       "pf": 0.08741221656546305,
+       "max_dd_mtm_pct": 23.8,
+       "halted_20pct": true,
+       "dsr": 5.902883108134108e-09,
+       "net_cost_x1.25": -18.26,
+       "gate_ok": false
+      },
+      "100-b": {
+       "trades": 0,
+       "net_usd": 0.0,
+       "net_pct": 0.0,
+       "pf": null,
+       "max_dd_mtm_pct": 0.0,
+       "halted_20pct": false,
+       "dsr": null,
+       "net_cost_x1.25": 0.0,
+       "gate_ok": false
+      },
+      "10000-a (reporting view, signal level)": {
+       "trades": 58,
+       "net_usd": -1690.07,
+       "pf": 0.21685109824985754,
+       "max_dd_mtm_pct": 17.36,
+       "halted_20pct": false,
+       "dsr": 1.1180692785709832e-09,
+       "gate_ok": false,
+       "R": {
+        "precost": {
+         "mean": -0.129,
+         "ci95": [
+          -0.321,
+          0.061
+         ]
+        },
+        "gross": {
+         "mean": -0.14,
+         "ci95": [
+          -0.33,
+          0.051
+         ]
+        },
+        "net_noswap": {
+         "mean": -0.522,
+         "ci95": [
+          -0.735,
+          -0.312
+         ]
+        },
+        "net": {
+         "mean": -0.538,
+         "ci95": [
+          -0.746,
+          -0.328
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "F6-RESERVE-1",
+   "strategy": "F6",
+   "status": "RESERVED",
+   "use": "FFF-decider substitution for one instrument (only if A1-A3 fail on the primary), nothing else"
+  },
+  {
+   "id": "F6-RESERVE-2",
+   "strategy": "F6",
+   "status": "RESERVED",
+   "use": "FFF-decider substitution for one instrument (only if A1-A3 fail on the primary), nothing else"
+  },
+  {
+   "id": "F6-RESERVE-3",
+   "strategy": "F6",
+   "status": "RESERVED",
+   "use": "FFF-decider substitution for one instrument (only if A1-A3 fail on the primary), nothing else"
+  }
+ ]
+}

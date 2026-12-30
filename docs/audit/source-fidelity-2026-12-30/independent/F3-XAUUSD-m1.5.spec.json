@@ -1,0 +1,18 @@
+{
+ "trial": "F3-XAUUSD-m1.5",
+ "reading": "spec",
+ "view": "spread x1.5",
+ "trades": 133,
+ "pf": 0.857,
+ "net": -939.05,
+ "exits": {
+  "TIME": 41,
+  "SL": 70,
+  "TP": 22
+ },
+ "skips": {
+  "WARMUP_DATA": 8,
+  "LATE": 6
+ },
+ "stale_fills": 0
+}

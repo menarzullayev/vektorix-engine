@@ -1,0 +1,95 @@
+position:
+  max_concurrent: 1
+  total_exposure_cap_pct: 0.20
+  per_poi_cooldown_minutes: 30
+
+adaptive_risk_table:
+  rolling_window_trades: 20
+  bayesian_smoothing_prior_alpha: 4.0
+  bayesian_smoothing_prior_beta: 4.0
+  tiers:
+    - { wr_min: 0.80, wr_max: 1.01, risk_pct: 0.20 }
+    - { wr_min: 0.70, wr_max: 0.80, risk_pct: 0.15 }
+    - { wr_min: 0.60, wr_max: 0.70, risk_pct: 0.10 }
+    - { wr_min: 0.50, wr_max: 0.60, risk_pct: 0.05 }
+    - { wr_min: 0.40, wr_max: 0.50, risk_pct: 0.02 }
+    - { wr_min: 0.00, wr_max: 0.40, risk_pct: 0.005 }
+  ml_confidence_scaling:
+    enabled: true
+    formula: "base_risk * max(0.1, (p_win - 0.5) * 2.0)"
+  max_risk_cap: 0.20
+  cold_start:
+    demo_min_trades: 100
+    demo_min_wr: 0.60
+
+stop_loss:
+  target_price_move_usd: 5.0
+  floor_price_move_usd: 5.0
+  ceiling_price_move_usd: 5.0
+  buffer_quantile: 0.95
+  buffer_min_points: 50
+
+take_profit:
+  tier_targets_usd: [10.0]
+  tier_close_pcts: [1.0]
+  breakeven_offset_points: 1
+  sl_ladder_after_tier_hit: false
+
+time_exit:
+  max_hold_minutes: 30
+  abandon_if_no_progress_minutes: 5
+  abandon_progress_threshold_r: 0.3
+  enforce_friday_cutoff: false
+  friday_flatten_utc: "20:30"
+  friday_no_new_after_utc: "19:00"
+  weekend_gap_protection: true
+  weekend_flatten_utc: "21:00"
+
+adaptive_exit:
+  enabled: true
+  hold_minutes_by_tf:
+    M1: 15
+    M5: 45
+    M15: 120
+  be_move_at_r_multiple: 0.5
+  profit_lock_ladder:
+    - { mfe_r: 0.5, lock_r: 0.0 }
+    - { mfe_r: 1.0, lock_r: 0.3 }
+    - { mfe_r: 1.5, lock_r: 0.7 }
+    - { mfe_r: 2.0, lock_r: 1.2 }
+    - { mfe_r: 2.5, lock_r: 1.7 }
+  trail_after_mfe_r: 2.5
+  trail_distance_atr_multiple: 1.5
+
+filters:
+  spread:
+    typical_max_points: 30
+    hard_cap_points: 50
+  news:
+    pre_event_minutes: 30
+    post_event_minutes: 30
+    impact_levels_blocked: [high]
+  session:
+    require_killzone: true
+    rollover_skip_start_utc: "22:00"
+    rollover_skip_end_utc: "23:00"
+  margin:
+    min_level_pct: 500.0
+  ml_gates:
+    setup_classifier_p_win_min: 0.65
+    conformal_lower_ci_min: 0.60
+    ensemble_disagreement_max: 0.15
+
+safety:
+  kill_switch_file: data/kill_switch.flag
+
+anti_loss:
+  adversarial_stress_test_enabled: true
+  stress_test_regimes: [covid_2020_03, snb_2015_01, gfc_2008_09]
+  stress_test_min_pass: 2
+  black_swan_sigma_threshold: 3.0
+  black_swan_halt_minutes: 60
+  pattern_saturation_lookback: 5
+  pattern_saturation_pause_hours: 24
+  drawdown_circuit_threshold_pct: 0.05
+  drawdown_circuit_risk_override_pct: 0.005

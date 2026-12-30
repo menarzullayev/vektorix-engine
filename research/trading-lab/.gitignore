@@ -1,0 +1,30 @@
+feed_log.csv
+lags.csv
+*.png
+__pycache__/
+
+# === Secrets — hech qachon commit qilinmaydi ===
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.pem
+*.key
+
+# === Python ===
+*.py[cod]
+.venv/
+venv/
+
+# === Claude Code lokal sozlamalari ===
+.claude/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Workspace credentials and raw material never belong here ===
+*creds*
+*password*
+*passwd*
