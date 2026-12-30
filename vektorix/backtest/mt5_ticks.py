@@ -65,7 +65,7 @@ def write_tk(path: Path, ts_ms: np.ndarray, bid_i: np.ndarray, ask_i: np.ndarray
     rec.tofile(path)
     ties = np.diff(np.flatnonzero(np.concatenate(([True], np.diff(ts_ms) != 0, [True]))))
     return {"file": path.name, "bytes": path.stat().st_size, "ticks": len(ts_ms), "digits": digits,
-            "first_ms": int(ts_ms[0]), "last_ms": int(ts_ms[-1]), "max_ticks_per_timestamp": int(ties.max()),
+            "first_ms": int(ts_ms[0]), "last_ms": int(ts_ms[-1]), "max_ticks_per_timestamp": int(np.max(ties)),
             "tick_digest": digest_arrays(ts_ms, bid_i, ask_i), "file_sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
 
 

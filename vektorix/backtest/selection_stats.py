@@ -732,14 +732,14 @@ def pbo_cscv(
     def half_metric(block_idx: IntArray, sel: NDArray[np.bool_]) -> FloatArray:
         s1 = sel.astype(np.float64) @ blk_sum  # (C, K)
         if metric == "mean":
-            return s1 / n_half + col_mean
+            return np.asarray(s1 / n_half + col_mean, dtype=np.float64)
         s2 = sel.astype(np.float64) @ blk_sq
         var = (s2 - s1 * s1 / n_half) / (n_half - 1.0)
         const = blk_max[block_idx].max(axis=1) == blk_min[block_idx].min(axis=1)
         ok = (~const) & (var > 0.0)
         mean = s1 / n_half + col_mean
         sr = np.where(ok, mean / np.sqrt(np.where(ok, var, 1.0)), 0.0)
-        return sr.astype(np.float64)
+        return np.asarray(sr, dtype=np.float64)
 
     is_m = half_metric(combos, mask)
     oos_m = half_metric(comp, ~mask)
