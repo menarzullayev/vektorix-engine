@@ -127,3 +127,8 @@ warn_unused_ignores = false
 [[tool.mypy.overrides]]
 module = ["vektorix.backtest.runner", "vektorix.backtest.f4_reference", "tests.unit.test_turtle_reference", "tests.unit.test_breakout_reference", "tests.unit.test_troika_reference", "tests.integration.test_breakout_nautilus", "tests.integration.test_troika_nautilus", "tests.integration.test_multi_replay"]
 ignore_errors = true
+
+# Windows-only code path (ctypes.WinDLL) in a helper script; mypy on Linux has no such attribute.
+[[tool.mypy.overrides]]
+module = ["trial_run", "scripts.trial_run"]
+disable_error_code = ["attr-defined"]
