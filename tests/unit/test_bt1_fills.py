@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import ast
 from collections.abc import Mapping
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal as D
@@ -140,3 +141,19 @@ def test_an_entry_is_rejected_when_the_margin_is_not_covered_at_the_stop(tmp_pat
 def test_costs_must_not_be_negative() -> None:
     with pytest.raises(ValueError):
         BarFills(spread=D("-1"), slippage=D(0))
+
+
+def test_every_old_script_names_the_legacy_fills() -> None:
+    """The bt* scripts published numbers under the old fills; each must bind them by name, also through a class argument."""
+    calls = 0
+    for path in sorted((Path(__file__).parents[2] / "scripts").glob("bt*.py")):
+        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+            if not isinstance(node, ast.Call):
+                continue
+            kw = {k.arg: k.value for k in node.keywords}
+            if not {"db_path", "strategy", "bars"} <= kw.keys():
+                continue
+            calls += 1
+            fills = kw.get("fills")
+            assert isinstance(fills, ast.Name) and fills.id == "LEGACY_BT1_FILLS", f"{path.name}:{node.lineno}"
+    assert calls >= 12

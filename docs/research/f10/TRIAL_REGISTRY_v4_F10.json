@@ -1,0 +1,51 @@
+{
+ "registry_version": "4-F10-fragment",
+ "status": "DRAFT",
+ "window": [
+  "2019-04",
+  "2026-10"
+ ],
+ "dsr_n": 141,
+ "n_sharpes": 4,
+ "gate": {
+  "pf_min": 1.1,
+  "trades_min": 100,
+  "dsr_min": 0.9,
+  "cost_mult": 1.25,
+  "max_dd": 0.2
+ },
+ "trials": [
+  {
+   "id": "F10-XAUUSD-all-s1",
+   "instrument": "XAUUSD",
+   "dollar_must_agree": false,
+   "stop_atr20": 1.0,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "F10-XAUUSD-all-s2",
+   "instrument": "XAUUSD",
+   "dollar_must_agree": false,
+   "stop_atr20": 2.0,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "F10-XAUUSD-usd-s1",
+   "instrument": "XAUUSD",
+   "dollar_must_agree": true,
+   "stop_atr20": 1.0,
+   "status": "DRAFT",
+   "runs": []
+  },
+  {
+   "id": "F10-XAUUSD-usd-s2",
+   "instrument": "XAUUSD",
+   "dollar_must_agree": true,
+   "stop_atr20": 2.0,
+   "status": "DRAFT",
+   "runs": []
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# Fake secrets used as test fixtures for the redaction tests.
+[allowlist]
+paths = ['''legacy-trade/tests/unit/test_secrets\.py''']

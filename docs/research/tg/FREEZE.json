@@ -1,0 +1,35 @@
+{
+ "audit": {
+  "decision": "APPROVED",
+  "commit": "ada65898afdadf19f1e5948cbc97bc20cbca5c50"
+ },
+ "files": {
+  "docs/research/tg/PREREG_V4_TG_SPEC.md": "f0da8cf60866f961ef342be3c8faec82f92117b814f643832e40a4718fe04991",
+  "docs/research/tg/TRIAL_REGISTRY_v4_TG.json": "f9a9d18fc3984f15d48f1c4a38070a32b9ddfbd79df202e0d634ee4ba7d9d8a7",
+  "docs/research/tg/TG_INPUTS.json": "cc0da7c60aea17f601c2a9ce012edc6d59b44dbdc67f256302317e7b49188abe",
+  "scripts/tg_run.py": "9113f02da551ed86e27ace4f9578d02339b419560b012251df1b33896480cbc4",
+  "scripts/f10_run.py": "f31058cba8a4e09d8ef6d4e7c4ab02c2820acf51ef2c03c89b721a14f6615a3c",
+  "vektorix/adapters/market_data/exness_ingest.py": "ccc898ed3d9b5f4e6df0a9cbfa51d0083fe61366d659c0c65bb690349c9aba11",
+  "vektorix/backtest/tg_runner.py": "17f40c07cae836ec73e530c9af9652a09a2a8b3ad26cd533676b930a2c4f2ce4",
+  "vektorix/backtest/tg_signals.py": "fb3c1c5fb010d6bbce8d775a25c3b61a09b17602f9e31a52922ab01819d682f3",
+  "vektorix/backtest/f6_data.py": "c95258695bcaacdec1fd135e390df6beaa970c326c84f131c7897f58975e3ddd",
+  "vektorix/backtest/f6_replay.py": "09238e411fc1ad7a585b446b80d2e67bdf5ec3b796beef80651c9c8a4bbcd839",
+  "vektorix/backtest/f6_report.py": "c6dc04f5ea58cf12cd11d7137b8301b7cb0eea8b85ca35adbe321fbf7c4fded0",
+  "vektorix/backtest/f6_runner.py": "b30d9adfaa6fa0d8307fde7693dcbeb1b379aac64089384f2ae0a7d29a987cd9",
+  "vektorix/backtest/f6_seasonality.py": "d768610c233e72f9157ddc9499b9d8b2fa640d42a0637d543807daef2af6ddc5",
+  "vektorix/backtest/f6_signals.py": "d9fd8b33a83a198eae3e87e46920b3156abb6be38de97ddf014ff25a9cb6b940",
+  "vektorix/backtest/f6_walkforward.py": "dfc8a7f459ccd14c7cfa29b790afe06307971cddf8e6c3d7b9a1da409eccdd6b",
+  "vektorix/backtest/costs.py": "d62233fcac5dbd1431213caf7b5daa486b668ba0bb97603a4f989289b041da07",
+  "vektorix/backtest/data_policy.py": "d284313e7e222f769db5658e86d7700ec7ecaf938f2955f0f8e4f73c0ea27c39",
+  "vektorix/backtest/f1_reference.py": "c4c742529c16748f3fa113cd4d9f0e80e43ed1986b74ad8018a1b08e5e239c37",
+  "vektorix/backtest/f2_reference.py": "b671053dbb883241d6b20005d79dddfae5f54393d4d0bc7500587014445027a7",
+  "vektorix/backtest/gap_stress.py": "6adaa71511a2f6893dc94f8f0801faf2f1dd7ae86172b0205a374ad76b210d0d",
+  "vektorix/backtest/mt5_ticks.py": "8ba4c456137c3523e481b1aad5d0e8cd783619865537c84625786a2cb73d507c",
+  "vektorix/backtest/risk_guard.py": "7b212fb722ca83ef2fe9b5725e15f8b2a510c75612ab4de65d2c621c008d7021",
+  "vektorix/backtest/selection_stats.py": "3e79ce5b020c7f9d85252b31780a897c2444a85b853b7e5a43eb56227f6fc599",
+  "vektorix/backtest/tick_bars.py": "627d08cbe33fe9b2fb16bcb73b9e9fb1f75c870409975c9298f505227537b42e",
+  "vektorix/backtest/trials.py": "91b71295536f583b740a268a0e63de84602300b71244440fa044d44ba1ab627c",
+  "vektorix/backtest/w1_swap.py": "cf2317cea007f35bc57b5f0bc04d72934f47dbf4dc211528367031607392a4d2",
+  "vektorix/backtest/walk_forward.py": "ab591d92c020082bd3219bb7c0d1c26db7ccc369f0a848c69e2b58d8160d9a5b"
+ }
+}

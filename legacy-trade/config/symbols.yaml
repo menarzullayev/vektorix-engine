@@ -1,0 +1,40 @@
+brokers:
+  exness_demo:
+    xauusd:
+      broker_symbol: XAUUSD
+      digits: 2
+      point: 0.01
+      contract_size: 100
+      min_lot: 0.01
+      max_lot: 100.0
+      lot_step: 0.01
+      tick_value_usd: 1.00
+      typical_spread_points: 25
+      commission_per_lot_rt_usd: 7.0
+    dxy:
+      broker_symbol: USDX
+      digits: 3
+      available: true
+    us10y:
+      broker_symbol: US10Y
+      digits: 3
+      available: false
+
+  xm_demo:
+    xauusd:
+      broker_symbol: GOLD
+      digits: 2
+      point: 0.01
+      contract_size: 100
+      min_lot: 0.01
+      max_lot: 50.0
+      lot_step: 0.01
+      tick_value_usd: 1.00
+      typical_spread_points: 35
+      commission_per_lot_rt_usd: 0.0
+    dxy:
+      broker_symbol: ""
+      available: false
+    us10y:
+      broker_symbol: ""
+      available: false

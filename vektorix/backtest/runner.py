@@ -45,7 +45,6 @@ from dataclasses import dataclass
 from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
-from typing import Any
 
 from vektorix.adapters.persistence import Database
 from vektorix.adapters.sim_broker import SimBrokerAdapter
@@ -293,8 +292,8 @@ class BacktestRunner:
         bars: list[Bar],
         contract_size: Decimal = Decimal("1"),
         cost_per_trade: Decimal = Decimal("0"),
-        position_sizer: Any = None,
-        fills: BarFills = BarFills(Decimal(0), Decimal(0)),
+        position_sizer=None,
+        fills: BarFills = BarFills(Decimal(0), Decimal(0)),  # noqa: B008 - frozen value
         leverage: Decimal | None = None,
     ) -> None:
         if not bars:

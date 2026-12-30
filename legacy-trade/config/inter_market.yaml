@@ -1,0 +1,30 @@
+enabled: true
+
+dxy:
+  source: yfinance
+  yahoo_symbol: "DX-Y.NYB"
+  fallback_mt5_symbol_resolver_key: dxy
+  refresh_minutes: 60
+  timeframes: [M15, H1, H4, D1]
+  confluence_weight: 3
+
+us10y:
+  source: fred
+  fred_series_id: DGS10
+  fallback_yahoo_symbol: "^TNX"
+  refresh_minutes: 60
+  timeframes: [H1, H4, D1]
+  confluence_weight: 2
+
+gold_silver_ratio:
+  source: computed
+  numerator_symbol: XAUUSD
+  denominator_symbol: XAGUSD
+  extreme_high_percentile: 0.90
+  extreme_low_percentile: 0.10
+  confluence_weight: 1
+
+cot_report:
+  enabled: false
+  url: https://www.cftc.gov/dea/futures/deacmesf.htm
+  refresh_schedule: weekly_friday

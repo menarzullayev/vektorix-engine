@@ -1,0 +1,46 @@
+{
+ "rank": {
+  "CRY1-h1-base-l20": {
+   "mean_net_pct": -3.6619132937974643,
+   "pooled_pf": 0.9336354911800774
+  },
+  "CRY2-m30-l20": {
+   "mean_net_pct": -14.803302591324904,
+   "pooled_pf": 0.7289819869586137
+  },
+  "CRY3-m15-l20": {
+   "mean_net_pct": -14.53923595943635,
+   "pooled_pf": 0.7188305432765539
+  },
+  "CRY4-h1-l40": {
+   "mean_net_pct": 2.0162015580077703,
+   "pooled_pf": 1.011729317439945
+  },
+  "CRY5-h1-wide-stop": {
+   "mean_net_pct": -3.8592435118785167,
+   "pooled_pf": 0.983413908193909
+  },
+  "CRY6-h1-chandelier": {
+   "mean_net_pct": -0.7600306611087536,
+   "pooled_pf": 0.9865817148231645
+  },
+  "CRY7-h1-vol-filter": {
+   "mean_net_pct": -8.014148603458375,
+   "pooled_pf": 0.9241789516045477
+  },
+  "CRY8-h1-aggressive": {
+   "mean_net_pct": 4.807613297517993,
+   "pooled_pf": 1.0707769652960286
+  },
+  "CRY9-h1-us-session": {
+   "mean_net_pct": -8.711022982837516,
+   "pooled_pf": 0.9077784337783875
+  }
+ },
+ "finalists": [
+  "CRY8-h1-aggressive",
+  "CRY4-h1-l40"
+ ],
+ "is_sharpes_sha256": "720fbbc67557254ae4e24c6baa4533d3921fd5e8831f8ac92da262b29073cbe4",
+ "commit": "cf12173a5191f24af99c5842956f86bbefe608a0"
+}

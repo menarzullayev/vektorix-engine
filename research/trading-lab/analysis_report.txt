@@ -1,0 +1,32 @@
+================================================================
+TUNGI LATENCY DATA — TO'LIQ TAHLIL
+================================================================
+
+[1] QAMROV
+  Davomiylik: 11.1 soat | feed namunalar: 194,747
+  BTC: $62,835 – $63,864  (diapazon 1.62%)
+  BTC 200ms |return| std: 0.18 bps  (tinch tun ko'rsatkichi)
+
+[2] MUSTAQIL IMPULS KECHIKISHI (PM 'keyingi reprice'gacha)
+  Jami hodisa: 49,176 | mustaqil: 1,695
+  Kechikish: median=2ms  p75=10  p90=34  p95=70  p99=2164
+  Kuchli (>=2bps, n=25): median=1ms  p90=22
+  → Eslatma: bu 'keyingi har qanday reprice'ni o'lchaydi; PM doim churn
+    qilgani uchun past chiqadi. Asl test — pastdagi cross-correlation.
+
+[3] LEAD-LAG CROSS-CORRELATION  (amaliy jihatdan HAL QILUVCHI)
+    Savol: BTC harakati YES'ni necha ms OLDIN bashorat qiladi?
+  Eng yuqori korrelyatsiya: lag=+400ms  (r=0.260)
+  Bir vaqtdagi (lag=0) korrelyatsiya: r=0.067
+  BTC-yetakchi tomonda (lag>0): 200ms:0.17, 400ms:0.26, 600ms:0.16, 800ms:0.08, 1000ms:0.04
+  ⚠ BTC 400ms oldinda — nazariy oyna bor, lekin r=0.26.
+
+[4] PAPER-TRADE: NEGA ZARAR?
+  Savdolar: 48,031 | yutuq: 0.2%
+  O'rtacha gross (komissiyasiz): -0.0059
+  O'rtacha net (komissiyadan keyin): -0.0106
+  O'rtacha entry narx: 0.471  →  fee@100bps ≈ 0.0047/savdo
+  → Gross edge (-0.0059) ~0 atrofida; spread+fee uni yutadi.
+    Taker (likvidlik oluvchi) sifatida bu bozorda matematik yutqaziq.
+
+Grafiklar saqlandi: analysis.png

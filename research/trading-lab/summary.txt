@@ -1,0 +1,17 @@
+==================== YAKUNIY NATIJA ====================
+Tugatildi: 2026-06-12 13:04:39   |   bozor turi: 5m
+O'lchangan kechikish hodisalari: 49176
+  median = 2ms   p25 = 1ms   p75 = 5ms
+  min = 0ms   max = 4970ms
+
+Paper-trade: 48031 ta nazariy savdo
+  yutuq darajasi = 0.2%
+  jami PnL (komissiyadan keyin, YES birligida) = -509.222
+  o'rtacha/savdo = -0.0106
+
+  Eslatma: PnL musbat bo'lsa ham — bu spread, slippage va REAL
+  execution kechikishini HISOBGA OLMAGAN ideal stsenariy. Haqiqiy
+  natija har doim yomonroq. fee-bps=100.0 bilan sinaldi.
+
+Fayllar: feed_log.csv | lags.csv | trades.csv
+=======================================================

@@ -1,0 +1,25 @@
+{
+ "status": "FROZEN 2026-12-30, AMENDMENT-4",
+ "depends_on": "PR #9 83d5ba7 (risk_guard, walk_forward)",
+ "sha256": {
+  "vektorix/backtest/f6_seasonality.py": "d768610c233e72f9157ddc9499b9d8b2fa640d42a0637d543807daef2af6ddc5",
+  "vektorix/backtest/f6_signals.py": "e0c75917f91f4107e40cc1162dcc96374c5b8aa5ad9f75b39bfe74ce0445d981",
+  "vektorix/backtest/f6_overlap.py": "c1c39e084e96ea30059d2a401f6016436b378dac0412415e398dd76a1fbac56a",
+  "vektorix/backtest/f6_sizing.py": "3befaca02dcda7ed7623bfcf2ba8b11328c0cc18d052b58a6dea653176359c31",
+  "vektorix/backtest/f6_walkforward.py": "65eb82a16e181feed2aae7a69453c0476c6ca54e58f7c6c1a86cc5c2358da965",
+  "vektorix/backtest/f6_trials.py": "8ac87e60602ab56572b20828abbc41d20b951f86d5260525db5d98271b4c8621",
+  "vektorix/backtest/f6_replay.py": "5cd18d4efa810e5da95620b67cc7d5c6adca6ec27662cb77dece3323231a151c",
+  "vektorix/backtest/f6_data.py": "9c6daa25d3aa210a86503bd5727530fdeb41d327feb3014a85be0bd96e269077",
+  "vektorix/backtest/f6_runner.py": "17769008b6f1f909ab41f2fe2cd65784f377998aa8f2f463658523335792c173",
+  "vektorix/backtest/f6_report.py": "c6dc04f5ea58cf12cd11d7137b8301b7cb0eea8b85ca35adbe321fbf7c4fded0",
+  "scripts/f6_run.py": "7506a8855c40d7e8f942d716e15321d2ed91b999c955b0d3188c5caa7ce1fd6f",
+  "tests/unit/test_f6.py": "9faafcb39ebf8ebeb46033d928631fd04526aff36d3684bf7ccdfb4c9dd44e9d",
+  "tests/unit/test_f6_replay.py": "d01c3cf8a88bbd2c014996fa03aa63e49b2a01769dae7d6272b3cd47a13ffa29",
+  "tests/unit/test_f6_data.py": "f8032292566fe762d55e4faa52a5925f3b4e58bc8eda47ecd43b375f8a77cd72",
+  "tests/unit/test_f6_runner.py": "2868ed50c1bbecc54aad20cd8f6c86725899fc79bce8d62db020a0026cfe6134",
+  "PR9 vektorix/backtest/risk_guard.py": "fe8d1393d1b5f36d29560cd8848768865d7f7b1454a2a4223388fbc899fe75a3",
+  "PR9 vektorix/backtest/walk_forward.py": "7c8d148f00f5657f2bcc3b545122375ced8aed76cd35f781ddb236bbf18f4211",
+  "research/phase4/PREREG_V4_F6_SPEC.md": "42ca491ba1489ebfe8210146dc0e4aff946cb4a730f7f19e8cd8bbd8833f2072",
+  "research/phase4/TRIAL_REGISTRY_v4_F6.json": "8540c741076f045fee46e18d8d68c5ec7b99d44e795c63b9627e6226487738f6"
+ }
+}

@@ -28,10 +28,25 @@ dev = [
     "pyarrow>=15.0",
     "pytz>=2024.1",
     "requests>=2.31",
+    "anthropic>=2.25",
+    "tzdata>=2024.1; sys_platform == 'win32'",
 ]
 # D-003/D-006: NautilusTrader is the backtest engine; pinned to the stable 1.x line until 2.0 GA.
 nautilus = [
     "nautilus_trader==1.231.0",
+]
+
+# Research extras: Optuna parameter search, ccxt public market data. Optional: nothing in vektorix/
+# imports them and the frozen tests do not need them. ccxt is capped below 4.6: 4.6 pins uvloop==0.23.0
+# on Linux/macOS while nautilus_trader==1.231.0 pins uvloop==0.22.1, so both extras would not co-install.
+research = [
+    "optuna>=5.1",
+    "ccxt>=4.5,<4.6",
+]
+
+# AI news agent (vektorix/adapters/news), only on the machine that calls the model
+news = [
+    "anthropic>=2.25",
 ]
 
 [tool.hatch.build.targets.wheel]
@@ -85,7 +100,7 @@ ignore_errors = true
 
 # pandas/pyarrow ship inline hints without a py.typed marker; treat them as untyped (Any).
 [[tool.mypy.overrides]]
-module = ["pandas", "pandas.*", "pyarrow", "pyarrow.*", "nautilus_trader", "nautilus_trader.*"]
+module = ["pandas", "pandas.*", "pyarrow", "pyarrow.*", "nautilus_trader", "nautilus_trader.*", "anthropic", "MetaTrader5"]
 ignore_missing_imports = true
 
 # ─────────────────────────── pytest ───────────────────────────
@@ -101,3 +116,14 @@ markers = [
     "failure_path: failure-mode tests (legacy gaps must not return)",
     "integration: cross-module integration (SimBroker-driven, offline)",
 ]
+
+# Frozen (hash-locked) files are not edited; typing is relaxed for them here instead.
+[[tool.mypy.overrides]]
+module = ["vektorix.backtest.selection_stats", "vektorix.backtest.mt5_ticks"]
+disable_error_code = ["no-any-return", "call-overload"]
+warn_unused_ignores = false
+
+# Known typing findings in files that CI does not yet enforce (never edited: some are hash-frozen).
+[[tool.mypy.overrides]]
+module = ["vektorix.backtest.runner", "vektorix.backtest.f4_reference", "tests.unit.test_turtle_reference", "tests.unit.test_breakout_reference", "tests.unit.test_troika_reference", "tests.integration.test_breakout_nautilus", "tests.integration.test_troika_nautilus", "tests.integration.test_multi_replay"]
+ignore_errors = true

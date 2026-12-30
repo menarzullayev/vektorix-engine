@@ -1,0 +1,812 @@
+{
+ "trials": {
+  "F10-XAUUSD-all-s1 $50 a": {
+   "all": {
+    "trades": 174,
+    "net_usd": -9.84,
+    "swap_usd": -1.23,
+    "win_rate_pct": 34.5,
+    "before_cost_R": [
+     -0.002,
+     -0.172,
+     0.18
+    ],
+    "after_cost_R": [
+     -0.157,
+     -0.326,
+     0.023
+    ]
+   },
+   "long": {
+    "trades": 99,
+    "net_usd": -3.17,
+    "swap_usd": -1.01,
+    "win_rate_pct": 37.4,
+    "before_cost_R": [
+     0.074,
+     -0.152,
+     0.304
+    ],
+    "after_cost_R": [
+     -0.102,
+     -0.332,
+     0.131
+    ]
+   },
+   "short": {
+    "trades": 75,
+    "net_usd": -6.67,
+    "swap_usd": -0.21,
+    "win_rate_pct": 30.7,
+    "before_cost_R": [
+     -0.102,
+     -0.353,
+     0.159
+    ],
+    "after_cost_R": [
+     -0.229,
+     -0.473,
+     0.03
+    ]
+   }
+  },
+  "F10-XAUUSD-all-s1 $50 b": {
+   "all": {
+    "trades": 174,
+    "net_usd": -9.84,
+    "swap_usd": -1.23,
+    "win_rate_pct": 34.5,
+    "before_cost_R": [
+     -0.002,
+     -0.172,
+     0.18
+    ],
+    "after_cost_R": [
+     -0.157,
+     -0.326,
+     0.023
+    ]
+   },
+   "long": {
+    "trades": 99,
+    "net_usd": -3.17,
+    "swap_usd": -1.01,
+    "win_rate_pct": 37.4,
+    "before_cost_R": [
+     0.074,
+     -0.152,
+     0.304
+    ],
+    "after_cost_R": [
+     -0.102,
+     -0.332,
+     0.131
+    ]
+   },
+   "short": {
+    "trades": 75,
+    "net_usd": -6.67,
+    "swap_usd": -0.21,
+    "win_rate_pct": 30.7,
+    "before_cost_R": [
+     -0.102,
+     -0.353,
+     0.159
+    ],
+    "after_cost_R": [
+     -0.229,
+     -0.473,
+     0.03
+    ]
+   }
+  },
+  "F10-XAUUSD-all-s1 $100 a": {
+   "all": {
+    "trades": 287,
+    "net_usd": -19.78,
+    "swap_usd": -3.31,
+    "win_rate_pct": 36.9,
+    "before_cost_R": [
+     0.02,
+     -0.117,
+     0.162
+    ],
+    "after_cost_R": [
+     -0.128,
+     -0.265,
+     0.013
+    ]
+   },
+   "long": {
+    "trades": 158,
+    "net_usd": -2.44,
+    "swap_usd": -3.06,
+    "win_rate_pct": 39.9,
+    "before_cost_R": [
+     0.138,
+     -0.056,
+     0.342
+    ],
+    "after_cost_R": [
+     -0.024,
+     -0.217,
+     0.179
+    ]
+   },
+   "short": {
+    "trades": 129,
+    "net_usd": -17.34,
+    "swap_usd": -0.25,
+    "win_rate_pct": 33.3,
+    "before_cost_R": [
+     -0.125,
+     -0.314,
+     0.087
+    ],
+    "after_cost_R": [
+     -0.255,
+     -0.445,
+     -0.044
+    ]
+   }
+  },
+  "F10-XAUUSD-all-s1 $100 b": {
+   "all": {
+    "trades": 287,
+    "net_usd": -19.78,
+    "swap_usd": -3.31,
+    "win_rate_pct": 36.9,
+    "before_cost_R": [
+     0.02,
+     -0.117,
+     0.162
+    ],
+    "after_cost_R": [
+     -0.128,
+     -0.265,
+     0.013
+    ]
+   },
+   "long": {
+    "trades": 158,
+    "net_usd": -2.44,
+    "swap_usd": -3.06,
+    "win_rate_pct": 39.9,
+    "before_cost_R": [
+     0.138,
+     -0.056,
+     0.342
+    ],
+    "after_cost_R": [
+     -0.024,
+     -0.217,
+     0.179
+    ]
+   },
+   "short": {
+    "trades": 129,
+    "net_usd": -17.34,
+    "swap_usd": -0.25,
+    "win_rate_pct": 33.3,
+    "before_cost_R": [
+     -0.125,
+     -0.314,
+     0.087
+    ],
+    "after_cost_R": [
+     -0.255,
+     -0.445,
+     -0.044
+    ]
+   }
+  },
+  "F10-XAUUSD-all-s2 $50 a": {
+   "all": {
+    "trades": 233,
+    "net_usd": -9.14,
+    "swap_usd": -1.72,
+    "win_rate_pct": 43.3,
+    "before_cost_R": [
+     0.025,
+     -0.066,
+     0.117
+    ],
+    "after_cost_R": [
+     -0.063,
+     -0.154,
+     0.03
+    ]
+   },
+   "long": {
+    "trades": 124,
+    "net_usd": -0.6,
+    "swap_usd": -1.45,
+    "win_rate_pct": 48.4,
+    "before_cost_R": [
+     0.11,
+     -0.021,
+     0.243
+    ],
+    "after_cost_R": [
+     0.009,
+     -0.12,
+     0.142
+    ]
+   },
+   "short": {
+    "trades": 109,
+    "net_usd": -8.54,
+    "swap_usd": -0.26,
+    "win_rate_pct": 37.6,
+    "before_cost_R": [
+     -0.071,
+     -0.184,
+     0.051
+    ],
+    "after_cost_R": [
+     -0.145,
+     -0.262,
+     -0.022
+    ]
+   }
+  },
+  "F10-XAUUSD-all-s2 $50 b": {
+   "all": {
+    "trades": 233,
+    "net_usd": -9.14,
+    "swap_usd": -1.72,
+    "win_rate_pct": 43.3,
+    "before_cost_R": [
+     0.025,
+     -0.066,
+     0.117
+    ],
+    "after_cost_R": [
+     -0.063,
+     -0.154,
+     0.03
+    ]
+   },
+   "long": {
+    "trades": 124,
+    "net_usd": -0.6,
+    "swap_usd": -1.45,
+    "win_rate_pct": 48.4,
+    "before_cost_R": [
+     0.11,
+     -0.021,
+     0.243
+    ],
+    "after_cost_R": [
+     0.009,
+     -0.12,
+     0.142
+    ]
+   },
+   "short": {
+    "trades": 109,
+    "net_usd": -8.54,
+    "swap_usd": -0.26,
+    "win_rate_pct": 37.6,
+    "before_cost_R": [
+     -0.071,
+     -0.184,
+     0.051
+    ],
+    "after_cost_R": [
+     -0.145,
+     -0.262,
+     -0.022
+    ]
+   }
+  },
+  "F10-XAUUSD-all-s2 $100 a": {
+   "all": {
+    "trades": 291,
+    "net_usd": -18.62,
+    "swap_usd": -3.15,
+    "win_rate_pct": 43.3,
+    "before_cost_R": [
+     0.014,
+     -0.066,
+     0.095
+    ],
+    "after_cost_R": [
+     -0.065,
+     -0.146,
+     0.017
+    ]
+   },
+   "long": {
+    "trades": 158,
+    "net_usd": -1.23,
+    "swap_usd": -2.82,
+    "win_rate_pct": 47.5,
+    "before_cost_R": [
+     0.103,
+     -0.009,
+     0.221
+    ],
+    "after_cost_R": [
+     0.012,
+     -0.1,
+     0.13
+    ]
+   },
+   "short": {
+    "trades": 133,
+    "net_usd": -17.39,
+    "swap_usd": -0.32,
+    "win_rate_pct": 38.3,
+    "before_cost_R": [
+     -0.092,
+     -0.198,
+     0.019
+    ],
+    "after_cost_R": [
+     -0.156,
+     -0.266,
+     -0.044
+    ]
+   }
+  },
+  "F10-XAUUSD-all-s2 $100 b": {
+   "all": {
+    "trades": 291,
+    "net_usd": -18.62,
+    "swap_usd": -3.15,
+    "win_rate_pct": 43.3,
+    "before_cost_R": [
+     0.014,
+     -0.066,
+     0.095
+    ],
+    "after_cost_R": [
+     -0.065,
+     -0.146,
+     0.017
+    ]
+   },
+   "long": {
+    "trades": 158,
+    "net_usd": -1.23,
+    "swap_usd": -2.82,
+    "win_rate_pct": 47.5,
+    "before_cost_R": [
+     0.103,
+     -0.009,
+     0.221
+    ],
+    "after_cost_R": [
+     0.012,
+     -0.1,
+     0.13
+    ]
+   },
+   "short": {
+    "trades": 133,
+    "net_usd": -17.39,
+    "swap_usd": -0.32,
+    "win_rate_pct": 38.3,
+    "before_cost_R": [
+     -0.092,
+     -0.198,
+     0.019
+    ],
+    "after_cost_R": [
+     -0.156,
+     -0.266,
+     -0.044
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s1 $50 a": {
+   "all": {
+    "trades": 160,
+    "net_usd": -9.97,
+    "swap_usd": -1.22,
+    "win_rate_pct": 36.9,
+    "before_cost_R": [
+     -0.036,
+     -0.21,
+     0.149
+    ],
+    "after_cost_R": [
+     -0.156,
+     -0.33,
+     0.029
+    ]
+   },
+   "long": {
+    "trades": 83,
+    "net_usd": -3.5,
+    "swap_usd": -1.08,
+    "win_rate_pct": 37.3,
+    "before_cost_R": [
+     0.018,
+     -0.226,
+     0.277
+    ],
+    "after_cost_R": [
+     -0.121,
+     -0.363,
+     0.133
+    ]
+   },
+   "short": {
+    "trades": 77,
+    "net_usd": -6.46,
+    "swap_usd": -0.14,
+    "win_rate_pct": 36.4,
+    "before_cost_R": [
+     -0.094,
+     -0.339,
+     0.185
+    ],
+    "after_cost_R": [
+     -0.193,
+     -0.437,
+     0.084
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s1 $50 b": {
+   "all": {
+    "trades": 160,
+    "net_usd": -9.97,
+    "swap_usd": -1.22,
+    "win_rate_pct": 36.9,
+    "before_cost_R": [
+     -0.036,
+     -0.21,
+     0.149
+    ],
+    "after_cost_R": [
+     -0.156,
+     -0.33,
+     0.029
+    ]
+   },
+   "long": {
+    "trades": 83,
+    "net_usd": -3.5,
+    "swap_usd": -1.08,
+    "win_rate_pct": 37.3,
+    "before_cost_R": [
+     0.018,
+     -0.226,
+     0.277
+    ],
+    "after_cost_R": [
+     -0.121,
+     -0.363,
+     0.133
+    ]
+   },
+   "short": {
+    "trades": 77,
+    "net_usd": -6.46,
+    "swap_usd": -0.14,
+    "win_rate_pct": 36.4,
+    "before_cost_R": [
+     -0.094,
+     -0.339,
+     0.185
+    ],
+    "after_cost_R": [
+     -0.193,
+     -0.437,
+     0.084
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s1 $100 a": {
+   "all": {
+    "trades": 204,
+    "net_usd": -13.98,
+    "swap_usd": -2.42,
+    "win_rate_pct": 38.2,
+    "before_cost_R": [
+     -0.043,
+     -0.204,
+     0.122
+    ],
+    "after_cost_R": [
+     -0.148,
+     -0.309,
+     0.015
+    ]
+   },
+   "long": {
+    "trades": 103,
+    "net_usd": -4.11,
+    "swap_usd": -2.22,
+    "win_rate_pct": 38.8,
+    "before_cost_R": [
+     0.024,
+     -0.204,
+     0.271
+    ],
+    "after_cost_R": [
+     -0.103,
+     -0.327,
+     0.139
+    ]
+   },
+   "short": {
+    "trades": 101,
+    "net_usd": -9.87,
+    "swap_usd": -0.2,
+    "win_rate_pct": 37.6,
+    "before_cost_R": [
+     -0.112,
+     -0.328,
+     0.133
+    ],
+    "after_cost_R": [
+     -0.194,
+     -0.411,
+     0.05
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s1 $100 b": {
+   "all": {
+    "trades": 204,
+    "net_usd": -13.98,
+    "swap_usd": -2.42,
+    "win_rate_pct": 38.2,
+    "before_cost_R": [
+     -0.043,
+     -0.204,
+     0.122
+    ],
+    "after_cost_R": [
+     -0.148,
+     -0.309,
+     0.015
+    ]
+   },
+   "long": {
+    "trades": 103,
+    "net_usd": -4.11,
+    "swap_usd": -2.22,
+    "win_rate_pct": 38.8,
+    "before_cost_R": [
+     0.024,
+     -0.204,
+     0.271
+    ],
+    "after_cost_R": [
+     -0.103,
+     -0.327,
+     0.139
+    ]
+   },
+   "short": {
+    "trades": 101,
+    "net_usd": -9.87,
+    "swap_usd": -0.2,
+    "win_rate_pct": 37.6,
+    "before_cost_R": [
+     -0.112,
+     -0.328,
+     0.133
+    ],
+    "after_cost_R": [
+     -0.194,
+     -0.411,
+     0.05
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s2 $50 a": {
+   "all": {
+    "trades": 163,
+    "net_usd": -6.87,
+    "swap_usd": -1.34,
+    "win_rate_pct": 44.8,
+    "before_cost_R": [
+     0.003,
+     -0.102,
+     0.115
+    ],
+    "after_cost_R": [
+     -0.063,
+     -0.17,
+     0.049
+    ]
+   },
+   "long": {
+    "trades": 82,
+    "net_usd": -0.27,
+    "swap_usd": -1.18,
+    "win_rate_pct": 48.8,
+    "before_cost_R": [
+     0.072,
+     -0.094,
+     0.234
+    ],
+    "after_cost_R": [
+     -0.01,
+     -0.174,
+     0.155
+    ]
+   },
+   "short": {
+    "trades": 81,
+    "net_usd": -6.6,
+    "swap_usd": -0.16,
+    "win_rate_pct": 40.7,
+    "before_cost_R": [
+     -0.067,
+     -0.205,
+     0.082
+    ],
+    "after_cost_R": [
+     -0.118,
+     -0.258,
+     0.031
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s2 $50 b": {
+   "all": {
+    "trades": 163,
+    "net_usd": -6.87,
+    "swap_usd": -1.34,
+    "win_rate_pct": 44.8,
+    "before_cost_R": [
+     0.003,
+     -0.102,
+     0.115
+    ],
+    "after_cost_R": [
+     -0.063,
+     -0.17,
+     0.049
+    ]
+   },
+   "long": {
+    "trades": 82,
+    "net_usd": -0.27,
+    "swap_usd": -1.18,
+    "win_rate_pct": 48.8,
+    "before_cost_R": [
+     0.072,
+     -0.094,
+     0.234
+    ],
+    "after_cost_R": [
+     -0.01,
+     -0.174,
+     0.155
+    ]
+   },
+   "short": {
+    "trades": 81,
+    "net_usd": -6.6,
+    "swap_usd": -0.16,
+    "win_rate_pct": 40.7,
+    "before_cost_R": [
+     -0.067,
+     -0.205,
+     0.082
+    ],
+    "after_cost_R": [
+     -0.118,
+     -0.258,
+     0.031
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s2 $100 a": {
+   "all": {
+    "trades": 211,
+    "net_usd": -13.91,
+    "swap_usd": -2.65,
+    "win_rate_pct": 46.0,
+    "before_cost_R": [
+     -0.02,
+     -0.114,
+     0.078
+    ],
+    "after_cost_R": [
+     -0.077,
+     -0.172,
+     0.019
+    ]
+   },
+   "long": {
+    "trades": 106,
+    "net_usd": -6.31,
+    "swap_usd": -2.42,
+    "win_rate_pct": 48.1,
+    "before_cost_R": [
+     0.03,
+     -0.112,
+     0.175
+    ],
+    "after_cost_R": [
+     -0.043,
+     -0.184,
+     0.103
+    ]
+   },
+   "short": {
+    "trades": 105,
+    "net_usd": -7.59,
+    "swap_usd": -0.22,
+    "win_rate_pct": 43.8,
+    "before_cost_R": [
+     -0.07,
+     -0.19,
+     0.06
+    ],
+    "after_cost_R": [
+     -0.112,
+     -0.233,
+     0.018
+    ]
+   }
+  },
+  "F10-XAUUSD-usd-s2 $100 b": {
+   "all": {
+    "trades": 194,
+    "net_usd": -18.7,
+    "swap_usd": -2.34,
+    "win_rate_pct": 44.3,
+    "before_cost_R": [
+     -0.03,
+     -0.13,
+     0.071
+    ],
+    "after_cost_R": [
+     -0.091,
+     -0.191,
+     0.009
+    ]
+   },
+   "long": {
+    "trades": 98,
+    "net_usd": -6.31,
+    "swap_usd": -2.12,
+    "win_rate_pct": 46.9,
+    "before_cost_R": [
+     0.038,
+     -0.11,
+     0.189
+    ],
+    "after_cost_R": [
+     -0.04,
+     -0.187,
+     0.114
+    ]
+   },
+   "short": {
+    "trades": 96,
+    "net_usd": -12.4,
+    "swap_usd": -0.22,
+    "win_rate_pct": 41.7,
+    "before_cost_R": [
+     -0.099,
+     -0.225,
+     0.035
+    ],
+    "after_cost_R": [
+     -0.144,
+     -0.27,
+     -0.01
+    ]
+   }
+  }
+ },
+ "gold_held": {
+  "first_close": 1287.596,
+  "last_close": 3875.566,
+  "return_pct": 201.0,
+  "return_pct_after_swap": 162.4,
+  "max_dd_pct_daily_closes": 28.5,
+  "sharpe_annual": 0.9
+ }
+}

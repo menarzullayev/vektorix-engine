@@ -1,0 +1,16 @@
+{
+ "trial": "T-TURTLE-D1-XAUUSD",
+ "reading": "spec",
+ "view": "base",
+ "trades": 39,
+ "pf": 0.607,
+ "net": -755.94,
+ "exits": {
+  "CHANNEL": 24,
+  "SL": 15
+ },
+ "skips": {
+  "WARMUP_DATA": 5
+ },
+ "stale_fills": 0
+}

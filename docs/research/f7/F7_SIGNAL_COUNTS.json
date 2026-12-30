@@ -1,0 +1,833 @@
+{
+ "window": [
+  "2016-10",
+  "2026-10"
+ ],
+ "cleaning": {
+  "XAUUSD": {
+   "saturday": 0,
+   "sunday_early_kept": 0,
+   "sunday_other": 0
+  },
+  "EURUSD": {
+   "saturday": 3,
+   "sunday_early_kept": 17325,
+   "sunday_other": 0
+  },
+  "GBPUSD": {
+   "saturday": 7,
+   "sunday_early_kept": 17645,
+   "sunday_other": 0
+  }
+ },
+ "pairs": {
+  "EURUSD/GBPUSD": {
+   "h1_bars": 62614,
+   "days": 2614,
+   "days_per_week_check": 4.97,
+   "source_continued": {
+    "entries": 20,
+    "six_staggered_starts": [
+     20,
+     22,
+     19,
+     23,
+     20,
+     20
+    ],
+    "sigma_median": 0.0132
+   },
+   "source_renormalised": {
+    "entries": 15,
+    "six_staggered_starts": [
+     15,
+     14,
+     12,
+     17,
+     11,
+     14
+    ],
+    "sigma_median": 0.0122
+   },
+   "beta_W120_p05_p50_p95": [
+    -0.05,
+    0.63,
+    1.33
+   ],
+   "register_W120_z2.0": {
+    "s1_formula_in_s1_window": 232,
+    "raw_crossings": 2039,
+    "no_gates": {
+     "entries": 1029,
+     "lot_pair_exists": 962,
+     "min_loss_at_stop_usd_p5_p50": [
+      1.6,
+      7.7
+     ],
+     "fits_3pct_of_50": 45,
+     "fits_3pct_of_100": 159,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 7
+     },
+     "by_year": {
+      "2016": 25,
+      "2017": 97,
+      "2018": 110,
+      "2019": 98,
+      "2020": 104,
+      "2021": 111,
+      "2022": 96,
+      "2023": 101,
+      "2024": 89,
+      "2025": 104,
+      "2026": 94
+     }
+    },
+    "B1": {
+     "entries": 72
+    },
+    "B2a": {
+     "entries": 674
+    },
+    "B2b": {
+     "entries": 863
+    },
+    "B3": {
+     "entries": 1016
+    },
+    "all_gates": {
+     "entries": 42,
+     "lot_pair_exists": 42,
+     "min_loss_at_stop_usd_p5_p50": [
+      0.86,
+      3.02
+     ],
+     "fits_3pct_of_50": 5,
+     "fits_3pct_of_100": 21,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 0
+     },
+     "by_year": {
+      "2016": 2,
+      "2017": 4,
+      "2018": 4,
+      "2019": 2,
+      "2020": 1,
+      "2021": 2,
+      "2022": 3,
+      "2023": 10,
+      "2024": 10,
+      "2025": 2,
+      "2026": 2
+     }
+    }
+   },
+   "register_W120_z2.5": {
+    "s1_formula_in_s1_window": 153,
+    "raw_crossings": 1146,
+    "no_gates": {
+     "entries": 806,
+     "lot_pair_exists": 753,
+     "min_loss_at_stop_usd_p5_p50": [
+      0.69,
+      4.52
+     ],
+     "fits_3pct_of_50": 103,
+     "fits_3pct_of_100": 253,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 1
+     },
+     "by_year": {
+      "2016": 19,
+      "2017": 69,
+      "2018": 88,
+      "2019": 74,
+      "2020": 80,
+      "2021": 88,
+      "2022": 87,
+      "2023": 69,
+      "2024": 85,
+      "2025": 76,
+      "2026": 71
+     }
+    },
+    "B1": {
+     "entries": 40
+    },
+    "B2a": {
+     "entries": 496
+    },
+    "B2b": {
+     "entries": 605
+    },
+    "B3": {
+     "entries": 738
+    },
+    "all_gates": {
+     "entries": 22,
+     "lot_pair_exists": 22,
+     "min_loss_at_stop_usd_p5_p50": [
+      0.52,
+      2.07
+     ],
+     "fits_3pct_of_50": 7,
+     "fits_3pct_of_100": 15,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 0
+     },
+     "by_year": {
+      "2017": 2,
+      "2018": 1,
+      "2019": 1,
+      "2020": 1,
+      "2021": 2,
+      "2022": 2,
+      "2023": 4,
+      "2024": 7,
+      "2025": 1,
+      "2026": 1
+     }
+    }
+   },
+   "beta_W480_p05_p50_p95": [
+    0.04,
+    0.65,
+    1.24
+   ],
+   "register_W480_z2.0": {
+    "s1_formula_in_s1_window": 95,
+    "raw_crossings": 954,
+    "no_gates": {
+     "entries": 320,
+     "lot_pair_exists": 306,
+     "min_loss_at_stop_usd_p5_p50": [
+      5.83,
+      17.95
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 5,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 1
+     },
+     "by_year": {
+      "2016": 6,
+      "2017": 28,
+      "2018": 33,
+      "2019": 27,
+      "2020": 31,
+      "2021": 31,
+      "2022": 38,
+      "2023": 34,
+      "2024": 30,
+      "2025": 33,
+      "2026": 29
+     }
+    },
+    "B1": {
+     "entries": 16
+    },
+    "B2a": {
+     "entries": 218
+    },
+    "B2b": {
+     "entries": 301
+    },
+    "B3": {
+     "entries": 309
+    },
+    "all_gates": {
+     "entries": 8,
+     "lot_pair_exists": 8,
+     "min_loss_at_stop_usd_p5_p50": [
+      4.21,
+      16.29
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 0,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 0
+     },
+     "by_year": {
+      "2021": 1,
+      "2022": 2,
+      "2023": 1,
+      "2024": 3,
+      "2025": 1
+     }
+    }
+   },
+   "register_W480_z2.5": {
+    "s1_formula_in_s1_window": 41,
+    "raw_crossings": 537,
+    "no_gates": {
+     "entries": 262,
+     "lot_pair_exists": 252,
+     "min_loss_at_stop_usd_p5_p50": [
+      3.51,
+      11.4
+     ],
+     "fits_3pct_of_50": 3,
+     "fits_3pct_of_100": 9,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 0
+     },
+     "by_year": {
+      "2016": 7,
+      "2017": 24,
+      "2018": 21,
+      "2019": 29,
+      "2020": 32,
+      "2021": 18,
+      "2022": 27,
+      "2023": 28,
+      "2024": 19,
+      "2025": 31,
+      "2026": 26
+     }
+    },
+    "B1": {
+     "entries": 5
+    },
+    "B2a": {
+     "entries": 160
+    },
+    "B2b": {
+     "entries": 247
+    },
+    "B3": {
+     "entries": 239
+    },
+    "all_gates": {
+     "entries": 1,
+     "lot_pair_exists": 1,
+     "min_loss_at_stop_usd_p5_p50": [
+      6.76,
+      6.76
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 0,
+     "fits_and_cost_within_15pct_of_risk": {
+      "50": 0,
+      "100": 0
+     },
+     "by_year": {
+      "2022": 1
+     }
+    }
+   }
+  },
+  "EURUSD/XAUUSD": {
+   "h1_bars": 59516,
+   "days": 2602,
+   "days_per_week_check": 4.95,
+   "source_continued": {
+    "entries": 19,
+    "six_staggered_starts": [
+     19,
+     19,
+     16,
+     17,
+     19,
+     19
+    ],
+    "sigma_median": 0.0355
+   },
+   "source_renormalised": {
+    "entries": 9,
+    "six_staggered_starts": [
+     9,
+     9,
+     9,
+     13,
+     7,
+     8
+    ],
+    "sigma_median": 0.0323
+   },
+   "beta_W120_p05_p50_p95": [
+    -0.3,
+    0.23,
+    0.83
+   ],
+   "register_W120_z2.0": {
+    "s1_formula_in_s1_window": 225,
+    "raw_crossings": 1841,
+    "no_gates": {
+     "entries": 971,
+     "lot_pair_exists": 685,
+     "min_loss_at_stop_usd_p5_p50": [
+      3.49,
+      14.99
+     ],
+     "fits_3pct_of_50": 13,
+     "fits_3pct_of_100": 26,
+     "by_year": {
+      "2016": 25,
+      "2017": 101,
+      "2018": 83,
+      "2019": 87,
+      "2020": 110,
+      "2021": 104,
+      "2022": 104,
+      "2023": 87,
+      "2024": 97,
+      "2025": 92,
+      "2026": 81
+     }
+    },
+    "B1": {
+     "entries": 63
+    },
+    "B2a": {
+     "entries": 198
+    },
+    "B2b": {
+     "entries": 867
+    },
+    "B3": {
+     "entries": 948
+    },
+    "all_gates": {
+     "entries": 11,
+     "lot_pair_exists": 11,
+     "min_loss_at_stop_usd_p5_p50": [
+      2.86,
+      6.07
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 2,
+     "by_year": {
+      "2016": 3,
+      "2017": 2,
+      "2018": 1,
+      "2023": 1,
+      "2024": 3,
+      "2025": 1
+     }
+    }
+   },
+   "register_W120_z2.5": {
+    "s1_formula_in_s1_window": 165,
+    "raw_crossings": 1069,
+    "no_gates": {
+     "entries": 722,
+     "lot_pair_exists": 496,
+     "min_loss_at_stop_usd_p5_p50": [
+      1.5,
+      8.48
+     ],
+     "fits_3pct_of_50": 25,
+     "fits_3pct_of_100": 66,
+     "by_year": {
+      "2016": 19,
+      "2017": 66,
+      "2018": 62,
+      "2019": 71,
+      "2020": 86,
+      "2021": 74,
+      "2022": 68,
+      "2023": 64,
+      "2024": 71,
+      "2025": 76,
+      "2026": 65
+     }
+    },
+    "B1": {
+     "entries": 25
+    },
+    "B2a": {
+     "entries": 137
+    },
+    "B2b": {
+     "entries": 632
+    },
+    "B3": {
+     "entries": 656
+    },
+    "all_gates": {
+     "entries": 1,
+     "lot_pair_exists": 1,
+     "min_loss_at_stop_usd_p5_p50": [
+      2.82,
+      2.82
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 1,
+     "by_year": {
+      "2024": 1
+     }
+    }
+   },
+   "beta_W480_p05_p50_p95": [
+    -0.3,
+    0.22,
+    0.75
+   ],
+   "register_W480_z2.0": {
+    "s1_formula_in_s1_window": 57,
+    "raw_crossings": 971,
+    "no_gates": {
+     "entries": 315,
+     "lot_pair_exists": 227,
+     "min_loss_at_stop_usd_p5_p50": [
+      10.05,
+      29.49
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 0,
+     "by_year": {
+      "2016": 9,
+      "2017": 31,
+      "2018": 35,
+      "2019": 30,
+      "2020": 30,
+      "2021": 35,
+      "2022": 28,
+      "2023": 36,
+      "2024": 30,
+      "2025": 23,
+      "2026": 28
+     }
+    },
+    "B1": {
+     "entries": 27
+    },
+    "B2a": {
+     "entries": 62
+    },
+    "B2b": {
+     "entries": 310
+    },
+    "B3": {
+     "entries": 307
+    },
+    "all_gates": {
+     "entries": 6,
+     "lot_pair_exists": 6,
+     "min_loss_at_stop_usd_p5_p50": [
+      19.22,
+      29.11
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 0,
+     "by_year": {
+      "2018": 3,
+      "2022": 2,
+      "2025": 1
+     }
+    }
+   },
+   "register_W480_z2.5": {
+    "s1_formula_in_s1_window": 41,
+    "raw_crossings": 572,
+    "no_gates": {
+     "entries": 266,
+     "lot_pair_exists": 182,
+     "min_loss_at_stop_usd_p5_p50": [
+      6.08,
+      19.96
+     ],
+     "fits_3pct_of_50": 1,
+     "fits_3pct_of_100": 1,
+     "by_year": {
+      "2016": 3,
+      "2017": 26,
+      "2018": 30,
+      "2019": 19,
+      "2020": 24,
+      "2021": 23,
+      "2022": 30,
+      "2023": 28,
+      "2024": 35,
+      "2025": 24,
+      "2026": 24
+     }
+    },
+    "B1": {
+     "entries": 9
+    },
+    "B2a": {
+     "entries": 40
+    },
+    "B2b": {
+     "entries": 258
+    },
+    "B3": {
+     "entries": 244
+    },
+    "all_gates": {
+     "entries": 0,
+     "lot_pair_exists": 0,
+     "min_loss_at_stop_usd_p5_p50": null,
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 0,
+     "by_year": {}
+    }
+   }
+  },
+  "GBPUSD/XAUUSD": {
+   "h1_bars": 59518,
+   "days": 2602,
+   "days_per_week_check": 4.95,
+   "source_continued": {
+    "entries": 18,
+    "six_staggered_starts": [
+     18,
+     18,
+     17,
+     18,
+     17,
+     18
+    ],
+    "sigma_median": 0.046
+   },
+   "source_renormalised": {
+    "entries": 11,
+    "six_staggered_starts": [
+     11,
+     11,
+     10,
+     12,
+     7,
+     8
+    ],
+    "sigma_median": 0.0352
+   },
+   "beta_W120_p05_p50_p95": [
+    -0.45,
+    0.2,
+    0.9
+   ],
+   "register_W120_z2.0": {
+    "s1_formula_in_s1_window": 234,
+    "raw_crossings": 1808,
+    "no_gates": {
+     "entries": 977,
+     "lot_pair_exists": 680,
+     "min_loss_at_stop_usd_p5_p50": [
+      3.94,
+      18.46
+     ],
+     "fits_3pct_of_50": 12,
+     "fits_3pct_of_100": 24,
+     "by_year": {
+      "2016": 21,
+      "2017": 102,
+      "2018": 102,
+      "2019": 88,
+      "2020": 112,
+      "2021": 91,
+      "2022": 100,
+      "2023": 93,
+      "2024": 97,
+      "2025": 91,
+      "2026": 80
+     }
+    },
+    "B1": {
+     "entries": 66
+    },
+    "B2a": {
+     "entries": 236
+    },
+    "B2b": {
+     "entries": 786
+    },
+    "B3": {
+     "entries": 957
+    },
+    "all_gates": {
+     "entries": 13,
+     "lot_pair_exists": 13,
+     "min_loss_at_stop_usd_p5_p50": [
+      2.1,
+      9.54
+     ],
+     "fits_3pct_of_50": 1,
+     "fits_3pct_of_100": 2,
+     "by_year": {
+      "2018": 3,
+      "2019": 1,
+      "2020": 4,
+      "2022": 2,
+      "2023": 2,
+      "2024": 1
+     }
+    }
+   },
+   "register_W120_z2.5": {
+    "s1_formula_in_s1_window": 151,
+    "raw_crossings": 1048,
+    "no_gates": {
+     "entries": 730,
+     "lot_pair_exists": 497,
+     "min_loss_at_stop_usd_p5_p50": [
+      2.14,
+      11.68
+     ],
+     "fits_3pct_of_50": 19,
+     "fits_3pct_of_100": 44,
+     "by_year": {
+      "2016": 13,
+      "2017": 81,
+      "2018": 76,
+      "2019": 78,
+      "2020": 62,
+      "2021": 64,
+      "2022": 70,
+      "2023": 70,
+      "2024": 68,
+      "2025": 78,
+      "2026": 70
+     }
+    },
+    "B1": {
+     "entries": 26
+    },
+    "B2a": {
+     "entries": 170
+    },
+    "B2b": {
+     "entries": 568
+    },
+    "B3": {
+     "entries": 657
+    },
+    "all_gates": {
+     "entries": 5,
+     "lot_pair_exists": 5,
+     "min_loss_at_stop_usd_p5_p50": [
+      1.35,
+      3.43
+     ],
+     "fits_3pct_of_50": 1,
+     "fits_3pct_of_100": 1,
+     "by_year": {
+      "2018": 1,
+      "2019": 1,
+      "2020": 1,
+      "2022": 1,
+      "2023": 1
+     }
+    }
+   },
+   "beta_W480_p05_p50_p95": [
+    -0.41,
+    0.19,
+    0.87
+   ],
+   "register_W480_z2.0": {
+    "s1_formula_in_s1_window": 56,
+    "raw_crossings": 896,
+    "no_gates": {
+     "entries": 317,
+     "lot_pair_exists": 218,
+     "min_loss_at_stop_usd_p5_p50": [
+      14.89,
+      42.71
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 2,
+     "by_year": {
+      "2016": 6,
+      "2017": 30,
+      "2018": 30,
+      "2019": 32,
+      "2020": 35,
+      "2021": 32,
+      "2022": 33,
+      "2023": 35,
+      "2024": 34,
+      "2025": 30,
+      "2026": 20
+     }
+    },
+    "B1": {
+     "entries": 26
+    },
+    "B2a": {
+     "entries": 60
+    },
+    "B2b": {
+     "entries": 301
+    },
+    "B3": {
+     "entries": 315
+    },
+    "all_gates": {
+     "entries": 2,
+     "lot_pair_exists": 2,
+     "min_loss_at_stop_usd_p5_p50": [
+      31.05,
+      34.24
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 0,
+     "by_year": {
+      "2020": 1,
+      "2023": 1
+     }
+    }
+   },
+   "register_W480_z2.5": {
+    "s1_formula_in_s1_window": 39,
+    "raw_crossings": 513,
+    "no_gates": {
+     "entries": 260,
+     "lot_pair_exists": 170,
+     "min_loss_at_stop_usd_p5_p50": [
+      7.75,
+      25.01
+     ],
+     "fits_3pct_of_50": 1,
+     "fits_3pct_of_100": 4,
+     "by_year": {
+      "2016": 7,
+      "2017": 26,
+      "2018": 25,
+      "2019": 26,
+      "2020": 30,
+      "2021": 26,
+      "2022": 27,
+      "2023": 26,
+      "2024": 26,
+      "2025": 23,
+      "2026": 18
+     }
+    },
+    "B1": {
+     "entries": 11
+    },
+    "B2a": {
+     "entries": 49
+    },
+    "B2b": {
+     "entries": 245
+    },
+    "B3": {
+     "entries": 239
+    },
+    "all_gates": {
+     "entries": 1,
+     "lot_pair_exists": 1,
+     "min_loss_at_stop_usd_p5_p50": [
+      29.93,
+      29.93
+     ],
+     "fits_3pct_of_50": 0,
+     "fits_3pct_of_100": 0,
+     "by_year": {
+      "2020": 1
+     }
+    }
+   }
+  }
+ }
+}

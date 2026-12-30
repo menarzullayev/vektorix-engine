@@ -1,0 +1,1353 @@
+{
+ "window": [
+  "2016-10",
+  "2026-10"
+ ],
+ "yield_days": 2519,
+ "assumption": "equity = starting capital",
+ "cleaning": {
+  "XAUUSD": {
+   "saturday": 0,
+   "sunday_early_kept": 0,
+   "sunday_other": 0
+  },
+  "EURUSD": {
+   "saturday": 3,
+   "sunday_early_kept": 17325,
+   "sunday_other": 0
+  },
+  "GBPUSD": {
+   "saturday": 7,
+   "sunday_early_kept": 17645,
+   "sunday_other": 0
+  }
+ },
+ "instruments": {
+  "XAUUSD": {
+   "d1_bars": 2602,
+   "weekly": {
+    "decision_points": 521,
+    "values_merged": 0,
+    "unchanged": 25,
+    "every_change": {
+     "entries": 496,
+     "by_year": {
+      "2016": 8,
+      "2017": 51,
+      "2018": 50,
+      "2019": 50,
+      "2020": 48,
+      "2021": 46,
+      "2022": 51,
+      "2023": 49,
+      "2024": 50,
+      "2025": 50,
+      "2026": 43
+     },
+     "atr20_usd_min_p50_max": [
+      9.15,
+      23.92,
+      238.26
+     ],
+     "spread_usd_p50": 0.153,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0131,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0065,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0033,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.116,
+      "spread_share_of_the_3pct_limit_p50": 0.102,
+      "entries_with_spread_within_15pct_of_the_limit": 393,
+      "notional_to_equity_p50": 36.3
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.232,
+      "spread_share_of_the_3pct_limit_p50": 0.051,
+      "entries_with_spread_within_15pct_of_the_limit": 468,
+      "notional_to_equity_p50": 18.1
+     }
+    },
+    "sign_flip": {
+     "entries": 249,
+     "by_year": {
+      "2016": 3,
+      "2017": 31,
+      "2018": 29,
+      "2019": 25,
+      "2020": 19,
+      "2021": 28,
+      "2022": 23,
+      "2023": 24,
+      "2024": 24,
+      "2025": 21,
+      "2026": 22
+     },
+     "atr20_usd_min_p50_max": [
+      9.15,
+      23.16,
+      237.8
+     ],
+     "spread_usd_p50": 0.156,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0132,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0066,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0033,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.071,
+      "spread_share_of_the_3pct_limit_p50": 0.104,
+      "entries_with_spread_within_15pct_of_the_limit": 200,
+      "notional_to_equity_p50": 35.7
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.141,
+      "spread_share_of_the_3pct_limit_p50": 0.052,
+      "entries_with_spread_within_15pct_of_the_limit": 236,
+      "notional_to_equity_p50": 17.8
+     }
+    },
+    "usd_agrees": {
+     "entries": 282,
+     "by_year": {
+      "2016": 5,
+      "2017": 32,
+      "2018": 26,
+      "2019": 22,
+      "2020": 29,
+      "2021": 24,
+      "2022": 31,
+      "2023": 31,
+      "2024": 31,
+      "2025": 24,
+      "2026": 27
+     },
+     "atr20_usd_min_p50_max": [
+      9.15,
+      23.92,
+      238.26
+     ],
+     "spread_usd_p50": 0.161,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0126,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0063,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0032,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.074,
+      "spread_share_of_the_3pct_limit_p50": 0.107,
+      "entries_with_spread_within_15pct_of_the_limit": 217,
+      "notional_to_equity_p50": 36.4
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.148,
+      "spread_share_of_the_3pct_limit_p50": 0.054,
+      "entries_with_spread_within_15pct_of_the_limit": 268,
+      "notional_to_equity_p50": 18.2
+     }
+    },
+    "usd_agrees_sign_flip": {
+     "entries": 127,
+     "by_year": {
+      "2016": 2,
+      "2017": 15,
+      "2018": 12,
+      "2019": 13,
+      "2020": 11,
+      "2021": 11,
+      "2022": 12,
+      "2023": 11,
+      "2024": 15,
+      "2025": 9,
+      "2026": 16
+     },
+     "atr20_usd_min_p50_max": [
+      9.15,
+      23.92,
+      237.8
+     ],
+     "spread_usd_p50": 0.16,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0122,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0061,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0031,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.034,
+      "spread_share_of_the_3pct_limit_p50": 0.107,
+      "entries_with_spread_within_15pct_of_the_limit": 103,
+      "notional_to_equity_p50": 35.7
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.068,
+      "spread_share_of_the_3pct_limit_p50": 0.053,
+      "entries_with_spread_within_15pct_of_the_limit": 121,
+      "notional_to_equity_p50": 17.8
+     }
+    },
+    "change_ge_10bp": {
+     "entries": 145,
+     "by_year": {
+      "2016": 4,
+      "2017": 8,
+      "2018": 6,
+      "2019": 12,
+      "2020": 15,
+      "2021": 10,
+      "2022": 31,
+      "2023": 23,
+      "2024": 18,
+      "2025": 8,
+      "2026": 10
+     },
+     "atr20_usd_min_p50_max": [
+      9.15,
+      24.44,
+      238.26
+     ],
+     "spread_usd_p50": 0.125,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0111,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0056,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0028,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.053,
+      "spread_share_of_the_3pct_limit_p50": 0.083,
+      "entries_with_spread_within_15pct_of_the_limit": 113,
+      "notional_to_equity_p50": 36.4
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.105,
+      "spread_share_of_the_3pct_limit_p50": 0.042,
+      "entries_with_spread_within_15pct_of_the_limit": 134,
+      "notional_to_equity_p50": 18.2
+     }
+    }
+   },
+   "daily": {
+    "decision_points": 2495,
+    "values_merged": 4,
+    "unchanged": 250,
+    "every_change": {
+     "entries": 2245,
+     "by_year": {
+      "2016": 36,
+      "2017": 215,
+      "2018": 215,
+      "2019": 223,
+      "2020": 224,
+      "2021": 222,
+      "2022": 241,
+      "2023": 232,
+      "2024": 229,
+      "2025": 224,
+      "2026": 184
+     },
+     "atr20_usd_min_p50_max": [
+      9.15,
+      23.91,
+      241.32
+     ],
+     "spread_usd_p50": 0.136,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0118,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0059,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.003,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.139,
+      "spread_share_of_the_3pct_limit_p50": 0.091,
+      "entries_with_spread_within_15pct_of_the_limit": 2045,
+      "notional_to_equity_p50": 36.3
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.278,
+      "spread_share_of_the_3pct_limit_p50": 0.045,
+      "entries_with_spread_within_15pct_of_the_limit": 2166,
+      "notional_to_equity_p50": 18.2
+     }
+    },
+    "sign_flip": {
+     "entries": 1113,
+     "by_year": {
+      "2016": 13,
+      "2017": 102,
+      "2018": 114,
+      "2019": 118,
+      "2020": 98,
+      "2021": 108,
+      "2022": 118,
+      "2023": 121,
+      "2024": 115,
+      "2025": 112,
+      "2026": 94
+     },
+     "atr20_usd_min_p50_max": [
+      9.15,
+      23.79,
+      240.1
+     ],
+     "spread_usd_p50": 0.135,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0116,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0058,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0029,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.128,
+      "spread_share_of_the_3pct_limit_p50": 0.09,
+      "entries_with_spread_within_15pct_of_the_limit": 1034,
+      "notional_to_equity_p50": 36.5
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.255,
+      "spread_share_of_the_3pct_limit_p50": 0.045,
+      "entries_with_spread_within_15pct_of_the_limit": 1080,
+      "notional_to_equity_p50": 18.2
+     }
+    },
+    "usd_agrees": {
+     "entries": 1281,
+     "by_year": {
+      "2016": 21,
+      "2017": 126,
+      "2018": 112,
+      "2019": 118,
+      "2020": 116,
+      "2021": 116,
+      "2022": 136,
+      "2023": 140,
+      "2024": 146,
+      "2025": 125,
+      "2026": 125
+     },
+     "atr20_usd_min_p50_max": [
+      9.23,
+      24.45,
+      241.32
+     ],
+     "spread_usd_p50": 0.135,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0112,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0056,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0028,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.127,
+      "spread_share_of_the_3pct_limit_p50": 0.09,
+      "entries_with_spread_within_15pct_of_the_limit": 1170,
+      "notional_to_equity_p50": 36.8
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.255,
+      "spread_share_of_the_3pct_limit_p50": 0.045,
+      "entries_with_spread_within_15pct_of_the_limit": 1243,
+      "notional_to_equity_p50": 18.4
+     }
+    },
+    "usd_agrees_sign_flip": {
+     "entries": 645,
+     "by_year": {
+      "2016": 7,
+      "2017": 58,
+      "2018": 60,
+      "2019": 62,
+      "2020": 48,
+      "2021": 65,
+      "2022": 63,
+      "2023": 75,
+      "2024": 73,
+      "2025": 68,
+      "2026": 66
+     },
+     "atr20_usd_min_p50_max": [
+      9.41,
+      24.4,
+      240.1
+     ],
+     "spread_usd_p50": 0.125,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0109,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0055,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0027,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.117,
+      "spread_share_of_the_3pct_limit_p50": 0.083,
+      "entries_with_spread_within_15pct_of_the_limit": 606,
+      "notional_to_equity_p50": 36.8
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.235,
+      "spread_share_of_the_3pct_limit_p50": 0.042,
+      "entries_with_spread_within_15pct_of_the_limit": 629,
+      "notional_to_equity_p50": 18.4
+     }
+    },
+    "change_ge_10bp": {
+     "entries": 127,
+     "by_year": {
+      "2016": 3,
+      "2017": 1,
+      "2018": 1,
+      "2020": 13,
+      "2021": 9,
+      "2022": 45,
+      "2023": 36,
+      "2024": 9,
+      "2025": 6,
+      "2026": 4
+     },
+     "atr20_usd_min_p50_max": [
+      10.99,
+      26.0,
+      154.2
+     ],
+     "spread_usd_p50": 0.125,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0099,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0049,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0025,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.045,
+      "spread_share_of_the_3pct_limit_p50": 0.083,
+      "entries_with_spread_within_15pct_of_the_limit": 118,
+      "notional_to_equity_p50": 37.3
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.09,
+      "spread_share_of_the_3pct_limit_p50": 0.042,
+      "entries_with_spread_within_15pct_of_the_limit": 121,
+      "notional_to_equity_p50": 18.6
+     }
+    }
+   }
+  },
+  "EURUSD": {
+   "d1_bars": 2614,
+   "weekly": {
+    "decision_points": 521,
+    "values_merged": 0,
+    "unchanged": 25,
+    "every_change": {
+     "entries": 496,
+     "by_year": {
+      "2016": 8,
+      "2017": 51,
+      "2018": 50,
+      "2019": 50,
+      "2020": 48,
+      "2021": 46,
+      "2022": 51,
+      "2023": 49,
+      "2024": 50,
+      "2025": 50,
+      "2026": 43
+     },
+     "atr20_usd_min_p50_max": [
+      3.84,
+      7.44,
+      18.03
+     ],
+     "spread_usd_p50": 0.34,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0874,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0437,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0218,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.261,
+      "spread_share_of_the_3pct_limit_p50": 0.227,
+      "entries_with_spread_within_15pct_of_the_limit": 81,
+      "notional_to_equity_p50": 22.5
+     },
+     "$100": {
+      "stop_0.5atr": 118,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.523,
+      "spread_share_of_the_3pct_limit_p50": 0.113,
+      "entries_with_spread_within_15pct_of_the_limit": 404,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "sign_flip": {
+     "entries": 249,
+     "by_year": {
+      "2016": 3,
+      "2017": 31,
+      "2018": 29,
+      "2019": 25,
+      "2020": 19,
+      "2021": 28,
+      "2022": 23,
+      "2023": 24,
+      "2024": 24,
+      "2025": 21,
+      "2026": 22
+     },
+     "atr20_usd_min_p50_max": [
+      3.84,
+      7.22,
+      18.03
+     ],
+     "spread_usd_p50": 0.32,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0851,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0425,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0213,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.221,
+      "spread_share_of_the_3pct_limit_p50": 0.213,
+      "entries_with_spread_within_15pct_of_the_limit": 49,
+      "notional_to_equity_p50": 22.5
+     },
+     "$100": {
+      "stop_0.5atr": 64,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.441,
+      "spread_share_of_the_3pct_limit_p50": 0.107,
+      "entries_with_spread_within_15pct_of_the_limit": 209,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "usd_agrees": {
+     "entries": 282,
+     "by_year": {
+      "2016": 5,
+      "2017": 32,
+      "2018": 26,
+      "2019": 22,
+      "2020": 29,
+      "2021": 24,
+      "2022": 31,
+      "2023": 31,
+      "2024": 31,
+      "2025": 24,
+      "2026": 27
+     },
+     "atr20_usd_min_p50_max": [
+      3.92,
+      7.63,
+      18.03
+     ],
+     "spread_usd_p50": 0.34,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0874,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0437,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0218,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.221,
+      "spread_share_of_the_3pct_limit_p50": 0.227,
+      "entries_with_spread_within_15pct_of_the_limit": 47,
+      "notional_to_equity_p50": 22.4
+     },
+     "$100": {
+      "stop_0.5atr": 65,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.441,
+      "spread_share_of_the_3pct_limit_p50": 0.113,
+      "entries_with_spread_within_15pct_of_the_limit": 230,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "usd_agrees_sign_flip": {
+     "entries": 127,
+     "by_year": {
+      "2016": 2,
+      "2017": 15,
+      "2018": 12,
+      "2019": 13,
+      "2020": 11,
+      "2021": 11,
+      "2022": 12,
+      "2023": 11,
+      "2024": 15,
+      "2025": 9,
+      "2026": 16
+     },
+     "atr20_usd_min_p50_max": [
+      4.3,
+      7.28,
+      18.03
+     ],
+     "spread_usd_p50": 0.31,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0857,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0428,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0214,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.175,
+      "spread_share_of_the_3pct_limit_p50": 0.207,
+      "entries_with_spread_within_15pct_of_the_limit": 28,
+      "notional_to_equity_p50": 22.5
+     },
+     "$100": {
+      "stop_0.5atr": 36,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.349,
+      "spread_share_of_the_3pct_limit_p50": 0.103,
+      "entries_with_spread_within_15pct_of_the_limit": 104,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "change_ge_10bp": {
+     "entries": 145,
+     "by_year": {
+      "2016": 4,
+      "2017": 8,
+      "2018": 6,
+      "2019": 12,
+      "2020": 15,
+      "2021": 10,
+      "2022": 31,
+      "2023": 23,
+      "2024": 18,
+      "2025": 8,
+      "2026": 10
+     },
+     "atr20_usd_min_p50_max": [
+      4.33,
+      7.77,
+      18.03
+     ],
+     "spread_usd_p50": 0.31,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0766,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0383,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0192,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.16,
+      "spread_share_of_the_3pct_limit_p50": 0.207,
+      "entries_with_spread_within_15pct_of_the_limit": 28,
+      "notional_to_equity_p50": 21.8
+     },
+     "$100": {
+      "stop_0.5atr": 27,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.319,
+      "spread_share_of_the_3pct_limit_p50": 0.103,
+      "entries_with_spread_within_15pct_of_the_limit": 122,
+      "notional_to_equity_p50": 10.9
+     }
+    }
+   },
+   "daily": {
+    "decision_points": 2498,
+    "values_merged": 1,
+    "unchanged": 250,
+    "every_change": {
+     "entries": 2248,
+     "by_year": {
+      "2016": 36,
+      "2017": 215,
+      "2018": 215,
+      "2019": 223,
+      "2020": 224,
+      "2021": 223,
+      "2022": 241,
+      "2023": 233,
+      "2024": 229,
+      "2025": 224,
+      "2026": 185
+     },
+     "atr20_usd_min_p50_max": [
+      3.76,
+      7.41,
+      18.23
+     ],
+     "spread_usd_p50": 0.06,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0178,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0089,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0044,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.322,
+      "spread_share_of_the_3pct_limit_p50": 0.04,
+      "entries_with_spread_within_15pct_of_the_limit": 2243,
+      "notional_to_equity_p50": 22.4
+     },
+     "$100": {
+      "stop_0.5atr": 507,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.643,
+      "spread_share_of_the_3pct_limit_p50": 0.02,
+      "entries_with_spread_within_15pct_of_the_limit": 2245,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "sign_flip": {
+     "entries": 1115,
+     "by_year": {
+      "2016": 13,
+      "2017": 102,
+      "2018": 114,
+      "2019": 118,
+      "2020": 98,
+      "2021": 108,
+      "2022": 118,
+      "2023": 121,
+      "2024": 115,
+      "2025": 112,
+      "2026": 96
+     },
+     "atr20_usd_min_p50_max": [
+      3.77,
+      7.32,
+      18.14
+     ],
+     "spread_usd_p50": 0.06,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0178,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0089,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0044,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.297,
+      "spread_share_of_the_3pct_limit_p50": 0.04,
+      "entries_with_spread_within_15pct_of_the_limit": 1113,
+      "notional_to_equity_p50": 22.5
+     },
+     "$100": {
+      "stop_0.5atr": 249,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.593,
+      "spread_share_of_the_3pct_limit_p50": 0.02,
+      "entries_with_spread_within_15pct_of_the_limit": 1114,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "usd_agrees": {
+     "entries": 1283,
+     "by_year": {
+      "2016": 21,
+      "2017": 126,
+      "2018": 112,
+      "2019": 118,
+      "2020": 116,
+      "2021": 117,
+      "2022": 136,
+      "2023": 140,
+      "2024": 146,
+      "2025": 125,
+      "2026": 126
+     },
+     "atr20_usd_min_p50_max": [
+      3.77,
+      7.38,
+      17.92
+     ],
+     "spread_usd_p50": 0.06,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0178,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0089,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0045,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.301,
+      "spread_share_of_the_3pct_limit_p50": 0.04,
+      "entries_with_spread_within_15pct_of_the_limit": 1281,
+      "notional_to_equity_p50": 22.4
+     },
+     "$100": {
+      "stop_0.5atr": 288,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.601,
+      "spread_share_of_the_3pct_limit_p50": 0.02,
+      "entries_with_spread_within_15pct_of_the_limit": 1282,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "usd_agrees_sign_flip": {
+     "entries": 649,
+     "by_year": {
+      "2016": 7,
+      "2017": 58,
+      "2018": 60,
+      "2019": 62,
+      "2020": 48,
+      "2021": 67,
+      "2022": 63,
+      "2023": 75,
+      "2024": 73,
+      "2025": 68,
+      "2026": 68
+     },
+     "atr20_usd_min_p50_max": [
+      3.91,
+      7.29,
+      17.92
+     ],
+     "spread_usd_p50": 0.06,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0178,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0089,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0045,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.275,
+      "spread_share_of_the_3pct_limit_p50": 0.04,
+      "entries_with_spread_within_15pct_of_the_limit": 648,
+      "notional_to_equity_p50": 22.4
+     },
+     "$100": {
+      "stop_0.5atr": 153,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.551,
+      "spread_share_of_the_3pct_limit_p50": 0.02,
+      "entries_with_spread_within_15pct_of_the_limit": 649,
+      "notional_to_equity_p50": 11.2
+     }
+    },
+    "change_ge_10bp": {
+     "entries": 127,
+     "by_year": {
+      "2016": 3,
+      "2017": 1,
+      "2018": 1,
+      "2020": 13,
+      "2021": 9,
+      "2022": 45,
+      "2023": 36,
+      "2024": 9,
+      "2025": 6,
+      "2026": 4
+     },
+     "atr20_usd_min_p50_max": [
+      4.82,
+      8.94,
+      18.23
+     ],
+     "spread_usd_p50": 0.06,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0136,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0068,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0034,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.133,
+      "spread_share_of_the_3pct_limit_p50": 0.04,
+      "entries_with_spread_within_15pct_of_the_limit": 127,
+      "notional_to_equity_p50": 21.6
+     },
+     "$100": {
+      "stop_0.5atr": 8,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.266,
+      "spread_share_of_the_3pct_limit_p50": 0.02,
+      "entries_with_spread_within_15pct_of_the_limit": 127,
+      "notional_to_equity_p50": 10.8
+     }
+    }
+   }
+  },
+  "GBPUSD": {
+   "d1_bars": 2614,
+   "weekly": {
+    "decision_points": 521,
+    "values_merged": 0,
+    "unchanged": 25,
+    "every_change": {
+     "entries": 496,
+     "by_year": {
+      "2016": 8,
+      "2017": 51,
+      "2018": 50,
+      "2019": 50,
+      "2020": 48,
+      "2021": 46,
+      "2022": 51,
+      "2023": 49,
+      "2024": 50,
+      "2025": 50,
+      "2026": 43
+     },
+     "atr20_usd_min_p50_max": [
+      5.33,
+      9.67,
+      29.08
+     ],
+     "spread_usd_p50": 0.713,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.1298,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0649,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0324,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.183,
+      "spread_share_of_the_3pct_limit_p50": 0.475,
+      "entries_with_spread_within_15pct_of_the_limit": 24,
+      "notional_to_equity_p50": 25.9
+     },
+     "$100": {
+      "stop_0.5atr": 4,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.365,
+      "spread_share_of_the_3pct_limit_p50": 0.238,
+      "entries_with_spread_within_15pct_of_the_limit": 137,
+      "notional_to_equity_p50": 13.0
+     }
+    },
+    "sign_flip": {
+     "entries": 249,
+     "by_year": {
+      "2016": 3,
+      "2017": 31,
+      "2018": 29,
+      "2019": 25,
+      "2020": 19,
+      "2021": 28,
+      "2022": 23,
+      "2023": 24,
+      "2024": 24,
+      "2025": 21,
+      "2026": 22
+     },
+     "atr20_usd_min_p50_max": [
+      5.35,
+      9.44,
+      27.64
+     ],
+     "spread_usd_p50": 0.63,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.1256,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0628,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0314,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.167,
+      "spread_share_of_the_3pct_limit_p50": 0.42,
+      "entries_with_spread_within_15pct_of_the_limit": 14,
+      "notional_to_equity_p50": 26.0
+     },
+     "$100": {
+      "stop_0.5atr": 1,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.333,
+      "spread_share_of_the_3pct_limit_p50": 0.21,
+      "entries_with_spread_within_15pct_of_the_limit": 74,
+      "notional_to_equity_p50": 13.0
+     }
+    },
+    "usd_agrees": {
+     "entries": 282,
+     "by_year": {
+      "2016": 5,
+      "2017": 32,
+      "2018": 26,
+      "2019": 22,
+      "2020": 29,
+      "2021": 24,
+      "2022": 31,
+      "2023": 31,
+      "2024": 31,
+      "2025": 24,
+      "2026": 27
+     },
+     "atr20_usd_min_p50_max": [
+      5.34,
+      9.77,
+      27.64
+     ],
+     "spread_usd_p50": 0.73,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.1326,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0663,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0332,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.165,
+      "spread_share_of_the_3pct_limit_p50": 0.487,
+      "entries_with_spread_within_15pct_of_the_limit": 11,
+      "notional_to_equity_p50": 25.9
+     },
+     "$100": {
+      "stop_0.5atr": 3,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.331,
+      "spread_share_of_the_3pct_limit_p50": 0.243,
+      "entries_with_spread_within_15pct_of_the_limit": 72,
+      "notional_to_equity_p50": 12.9
+     }
+    },
+    "usd_agrees_sign_flip": {
+     "entries": 127,
+     "by_year": {
+      "2016": 2,
+      "2017": 15,
+      "2018": 12,
+      "2019": 13,
+      "2020": 11,
+      "2021": 11,
+      "2022": 12,
+      "2023": 11,
+      "2024": 15,
+      "2025": 9,
+      "2026": 16
+     },
+     "atr20_usd_min_p50_max": [
+      5.35,
+      9.43,
+      27.64
+     ],
+     "spread_usd_p50": 0.72,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.1309,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0655,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0327,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.129,
+      "spread_share_of_the_3pct_limit_p50": 0.48,
+      "entries_with_spread_within_15pct_of_the_limit": 9,
+      "notional_to_equity_p50": 25.8
+     },
+     "$100": {
+      "stop_0.5atr": 1,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.257,
+      "spread_share_of_the_3pct_limit_p50": 0.24,
+      "entries_with_spread_within_15pct_of_the_limit": 33,
+      "notional_to_equity_p50": 12.9
+     }
+    },
+    "change_ge_10bp": {
+     "entries": 145,
+     "by_year": {
+      "2016": 4,
+      "2017": 8,
+      "2018": 6,
+      "2019": 12,
+      "2020": 15,
+      "2021": 10,
+      "2022": 31,
+      "2023": 23,
+      "2024": 18,
+      "2025": 8,
+      "2026": 10
+     },
+     "atr20_usd_min_p50_max": [
+      5.34,
+      10.14,
+      29.08
+     ],
+     "spread_usd_p50": 0.73,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.1258,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0629,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0315,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.126,
+      "spread_share_of_the_3pct_limit_p50": 0.487,
+      "entries_with_spread_within_15pct_of_the_limit": 7,
+      "notional_to_equity_p50": 25.3
+     },
+     "$100": {
+      "stop_0.5atr": 1,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.253,
+      "spread_share_of_the_3pct_limit_p50": 0.243,
+      "entries_with_spread_within_15pct_of_the_limit": 35,
+      "notional_to_equity_p50": 12.6
+     }
+    }
+   },
+   "daily": {
+    "decision_points": 2498,
+    "values_merged": 1,
+    "unchanged": 250,
+    "every_change": {
+     "entries": 2248,
+     "by_year": {
+      "2016": 36,
+      "2017": 215,
+      "2018": 215,
+      "2019": 223,
+      "2020": 224,
+      "2021": 223,
+      "2022": 241,
+      "2023": 233,
+      "2024": 229,
+      "2025": 224,
+      "2026": 185
+     },
+     "atr20_usd_min_p50_max": [
+      5.09,
+      9.65,
+      29.08
+     ],
+     "spread_usd_p50": 0.08,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0163,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0081,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0041,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.219,
+      "spread_share_of_the_3pct_limit_p50": 0.053,
+      "entries_with_spread_within_15pct_of_the_limit": 2239,
+      "notional_to_equity_p50": 25.9
+     },
+     "$100": {
+      "stop_0.5atr": 15,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.437,
+      "spread_share_of_the_3pct_limit_p50": 0.027,
+      "entries_with_spread_within_15pct_of_the_limit": 2243,
+      "notional_to_equity_p50": 13.0
+     }
+    },
+    "sign_flip": {
+     "entries": 1115,
+     "by_year": {
+      "2016": 13,
+      "2017": 102,
+      "2018": 114,
+      "2019": 118,
+      "2020": 98,
+      "2021": 108,
+      "2022": 118,
+      "2023": 121,
+      "2024": 115,
+      "2025": 112,
+      "2026": 96
+     },
+     "atr20_usd_min_p50_max": [
+      5.33,
+      9.58,
+      28.74
+     ],
+     "spread_usd_p50": 0.08,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0163,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0082,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0041,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.202,
+      "spread_share_of_the_3pct_limit_p50": 0.053,
+      "entries_with_spread_within_15pct_of_the_limit": 1111,
+      "notional_to_equity_p50": 26.0
+     },
+     "$100": {
+      "stop_0.5atr": 6,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.403,
+      "spread_share_of_the_3pct_limit_p50": 0.027,
+      "entries_with_spread_within_15pct_of_the_limit": 1113,
+      "notional_to_equity_p50": 13.0
+     }
+    },
+    "usd_agrees": {
+     "entries": 1283,
+     "by_year": {
+      "2016": 21,
+      "2017": 126,
+      "2018": 112,
+      "2019": 118,
+      "2020": 116,
+      "2021": 117,
+      "2022": 136,
+      "2023": 140,
+      "2024": 146,
+      "2025": 125,
+      "2026": 126
+     },
+     "atr20_usd_min_p50_max": [
+      5.19,
+      9.56,
+      28.47
+     ],
+     "spread_usd_p50": 0.07,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0163,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0081,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0041,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.206,
+      "spread_share_of_the_3pct_limit_p50": 0.047,
+      "entries_with_spread_within_15pct_of_the_limit": 1279,
+      "notional_to_equity_p50": 25.9
+     },
+     "$100": {
+      "stop_0.5atr": 9,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.412,
+      "spread_share_of_the_3pct_limit_p50": 0.023,
+      "entries_with_spread_within_15pct_of_the_limit": 1281,
+      "notional_to_equity_p50": 13.0
+     }
+    },
+    "usd_agrees_sign_flip": {
+     "entries": 649,
+     "by_year": {
+      "2016": 7,
+      "2017": 58,
+      "2018": 60,
+      "2019": 62,
+      "2020": 48,
+      "2021": 67,
+      "2022": 63,
+      "2023": 75,
+      "2024": 73,
+      "2025": 68,
+      "2026": 68
+     },
+     "atr20_usd_min_p50_max": [
+      5.33,
+      9.53,
+      28.47
+     ],
+     "spread_usd_p50": 0.07,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0162,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0081,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0041,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.193,
+      "spread_share_of_the_3pct_limit_p50": 0.047,
+      "entries_with_spread_within_15pct_of_the_limit": 648,
+      "notional_to_equity_p50": 25.9
+     },
+     "$100": {
+      "stop_0.5atr": 2,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.385,
+      "spread_share_of_the_3pct_limit_p50": 0.023,
+      "entries_with_spread_within_15pct_of_the_limit": 649,
+      "notional_to_equity_p50": 13.0
+     }
+    },
+    "change_ge_10bp": {
+     "entries": 127,
+     "by_year": {
+      "2016": 3,
+      "2017": 1,
+      "2018": 1,
+      "2020": 13,
+      "2021": 9,
+      "2022": 45,
+      "2023": 36,
+      "2024": 9,
+      "2025": 6,
+      "2026": 4
+     },
+     "atr20_usd_min_p50_max": [
+      6.05,
+      10.86,
+      28.6
+     ],
+     "spread_usd_p50": 0.07,
+     "spread_share_of_risk_p50_stop_0.5atr": 0.0135,
+     "spread_share_of_risk_p50_stop_1.0atr": 0.0067,
+     "spread_share_of_risk_p50_stop_2.0atr": 0.0034,
+     "$50": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.114,
+      "spread_share_of_the_3pct_limit_p50": 0.047,
+      "entries_with_spread_within_15pct_of_the_limit": 127,
+      "notional_to_equity_p50": 24.9
+     },
+     "$100": {
+      "stop_0.5atr": 0,
+      "stop_1.0atr": 0,
+      "stop_2.0atr": 0,
+      "stop_multiple_at_which_100_fit": 0.228,
+      "spread_share_of_the_3pct_limit_p50": 0.023,
+      "entries_with_spread_within_15pct_of_the_limit": 127,
+      "notional_to_equity_p50": 12.5
+     }
+    }
+   }
+  }
+ }
+}

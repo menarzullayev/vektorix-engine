@@ -1,0 +1,1218 @@
+{
+ "summary": {
+  "counts": {
+   "MATCH": 130,
+   "CONVENTION": 3,
+   "DATA": 0,
+   "UNEXPLAINED": 0,
+   "MISSING": 0
+  },
+  "checks": 133,
+  "gate": "PASS"
+ },
+ "checks": [
+  {
+   "fixture": "GT-01-fx5",
+   "name": "ticks stored (read-back)",
+   "expected": "357db4f9d132",
+   "nautilus": "357db4f9d132",
+   "mt5": "357db4f9d132",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-01-fx5",
+   "name": "ticks delivered to the EA",
+   "expected": "357db4f9d132",
+   "nautilus": "357db4f9d132",
+   "mt5": "357db4f9d132",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-01-gold3",
+   "name": "ticks stored (read-back)",
+   "expected": "9ed42e6a07a3",
+   "nautilus": "9ed42e6a07a3",
+   "mt5": "9ed42e6a07a3",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-01-gold3",
+   "name": "ticks delivered to the EA",
+   "expected": "9ed42e6a07a3",
+   "nautilus": "9ed42e6a07a3",
+   "mt5": "9ed42e6a07a3",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-02",
+   "name": "ticks stored (read-back)",
+   "expected": "5abdfa77d0af",
+   "nautilus": "5abdfa77d0af",
+   "mt5": "5abdfa77d0af",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-02",
+   "name": "ticks delivered to the EA",
+   "expected": "5abdfa77d0af",
+   "nautilus": "5abdfa77d0af",
+   "mt5": "5abdfa77d0af",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-03",
+   "name": "ticks stored (read-back)",
+   "expected": "fb648d546294",
+   "nautilus": "fb648d546294",
+   "mt5": "fb648d546294",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-03",
+   "name": "ticks delivered to the EA",
+   "expected": "fb648d546294",
+   "nautilus": "fb648d546294",
+   "mt5": "fb648d546294",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-04",
+   "name": "ticks stored (read-back)",
+   "expected": "6fdcb22ecbf3",
+   "nautilus": "6fdcb22ecbf3",
+   "mt5": "6fdcb22ecbf3",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-04",
+   "name": "ticks delivered to the EA",
+   "expected": "6fdcb22ecbf3",
+   "nautilus": "6fdcb22ecbf3",
+   "mt5": "6fdcb22ecbf3",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-04",
+   "name": "open position at end of test",
+   "expected": "left open",
+   "nautilus": "left open",
+   "mt5": "closed at 110000 on the last tick",
+   "verdict": "CONVENTION",
+   "note": "MT5 tester force-closes at the end of the test"
+  },
+  {
+   "fixture": "GT-04",
+   "name": "fill count",
+   "expected": 1,
+   "nautilus": 1,
+   "mt5": 1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-04",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-04",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600750,
+   "nautilus": 1707213600750,
+   "mt5": 1707213600750,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-04",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110300,
+   "nautilus": 110300,
+   "mt5": 110300,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-04",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "ticks stored (read-back)",
+   "expected": "e5a5810d8635",
+   "nautilus": "e5a5810d8635",
+   "mt5": "e5a5810d8635",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "ticks delivered to the EA",
+   "expected": "e5a5810d8635",
+   "nautilus": "e5a5810d8635",
+   "mt5": "e5a5810d8635",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600250,
+   "nautilus": 1707213600250,
+   "mt5": 1707213600250,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110015,
+   "nautilus": 110015,
+   "mt5": 110015,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 1 (SL) reason",
+   "expected": "SL",
+   "nautilus": "SL",
+   "mt5": "SL",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 1 (SL) time",
+   "expected": 1707224400000,
+   "nautilus": 1707224400000,
+   "mt5": 1707224400000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 1 (SL) price",
+   "expected": [
+    109700,
+    109900
+   ],
+   "nautilus": 109700,
+   "mt5": 109700,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-05",
+   "name": "fill 1 (SL) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "ticks stored (read-back)",
+   "expected": "10ad47640db7",
+   "nautilus": "10ad47640db7",
+   "mt5": "10ad47640db7",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "ticks delivered to the EA",
+   "expected": "10ad47640db7",
+   "nautilus": "10ad47640db7",
+   "mt5": "10ad47640db7",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 1 (SL) reason",
+   "expected": "SL",
+   "nautilus": "SL",
+   "mt5": "SL",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 1 (SL) time",
+   "expected": 1707213600750,
+   "nautilus": 1707213600750,
+   "mt5": 1707213600750,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 1 (SL) price",
+   "expected": 109950,
+   "nautilus": 109950,
+   "mt5": 109950,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-A",
+   "name": "fill 1 (SL) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "ticks stored (read-back)",
+   "expected": "7174f0a78a43",
+   "nautilus": "7174f0a78a43",
+   "mt5": "7174f0a78a43",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "ticks delivered to the EA",
+   "expected": "7174f0a78a43",
+   "nautilus": "7174f0a78a43",
+   "mt5": "7174f0a78a43",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 1 (TP) reason",
+   "expected": "TP",
+   "nautilus": "TP",
+   "mt5": "TP",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 1 (TP) time",
+   "expected": 1707213600500,
+   "nautilus": 1707213600500,
+   "mt5": 1707213600500,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 1 (TP) price",
+   "expected": 110100,
+   "nautilus": 110100,
+   "mt5": 110100,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-B",
+   "name": "fill 1 (TP) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "ticks stored (read-back)",
+   "expected": "0e9ae603f455",
+   "nautilus": "0e9ae603f455",
+   "mt5": "0e9ae603f455",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "ticks delivered to the EA",
+   "expected": "0e9ae603f455",
+   "nautilus": "0e9ae603f455",
+   "mt5": "0e9ae603f455",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110000,
+   "nautilus": 110000,
+   "mt5": 110000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 1 (SL) reason",
+   "expected": "SL",
+   "nautilus": "SL",
+   "mt5": "SL",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 1 (SL) time",
+   "expected": 1707213600500,
+   "nautilus": 1707213600500,
+   "mt5": 1707213600500,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 1 (SL) price",
+   "expected": 110050,
+   "nautilus": 110050,
+   "mt5": 110050,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-C",
+   "name": "fill 1 (SL) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "ticks stored (read-back)",
+   "expected": "7bc7f9989c90",
+   "nautilus": "7bc7f9989c90",
+   "mt5": "7bc7f9989c90",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "ticks delivered to the EA",
+   "expected": "7bc7f9989c90",
+   "nautilus": "7bc7f9989c90",
+   "mt5": "7bc7f9989c90",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 1 (TP) reason",
+   "expected": "TP",
+   "nautilus": "TP",
+   "mt5": "TP",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 1 (TP) time",
+   "expected": 1707213601000,
+   "nautilus": 1707213601000,
+   "mt5": 1707213601000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 1 (TP) price",
+   "expected": 110100,
+   "nautilus": 110100,
+   "mt5": 110100,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-D",
+   "name": "fill 1 (TP) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "ticks stored (read-back)",
+   "expected": "9c3075a662cd",
+   "nautilus": "9c3075a662cd",
+   "mt5": "9c3075a662cd",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "ticks delivered to the EA",
+   "expected": "9c3075a662cd",
+   "nautilus": "9c3075a662cd",
+   "mt5": "9c3075a662cd",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 1 (SL) reason",
+   "expected": "SL",
+   "nautilus": "SL",
+   "mt5": "SL",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 1 (SL) time",
+   "expected": 1707213601000,
+   "nautilus": 1707213601000,
+   "mt5": 1707213601000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 1 (SL) price",
+   "expected": 109900,
+   "nautilus": 109900,
+   "mt5": 109900,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-06-E",
+   "name": "fill 1 (SL) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-07",
+   "name": "ticks stored (read-back)",
+   "expected": "791b3a211717",
+   "nautilus": "791b3a211717",
+   "mt5": "791b3a211717",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-07",
+   "name": "ticks delivered to the EA",
+   "expected": "791b3a211717",
+   "nautilus": "791b3a211717",
+   "mt5": "791b3a211717",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-07",
+   "name": "open position at end of test",
+   "expected": "left open",
+   "nautilus": "left open",
+   "mt5": "closed at 110030 on the last tick",
+   "verdict": "CONVENTION",
+   "note": "MT5 tester force-closes at the end of the test"
+  },
+  {
+   "fixture": "GT-07",
+   "name": "fill count",
+   "expected": 1,
+   "nautilus": 1,
+   "mt5": 1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-07",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-07",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-07",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-07",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "ticks stored (read-back)",
+   "expected": "7174f0a78a43",
+   "nautilus": "7174f0a78a43",
+   "mt5": "7174f0a78a43",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "ticks delivered to the EA",
+   "expected": "7174f0a78a43",
+   "nautilus": "7174f0a78a43",
+   "mt5": "7174f0a78a43",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 1.0,
+   "nautilus": 1.0,
+   "mt5": 1.0,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill 1 (exit) time",
+   "expected": null,
+   "nautilus": 1707213600500,
+   "mt5": 1707213600500,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill 1 (exit) price",
+   "expected": 110100,
+   "nautilus": 110100,
+   "mt5": 110100,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-08",
+   "name": "fill 1 (exit) lots",
+   "expected": 1.0,
+   "nautilus": 1.0,
+   "mt5": 1.0,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-09",
+   "name": "ticks stored (read-back)",
+   "expected": "c0917d1647e0",
+   "nautilus": "c0917d1647e0",
+   "mt5": "c0917d1647e0",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-09",
+   "name": "ticks delivered to the EA",
+   "expected": "c0917d1647e0",
+   "nautilus": "c0917d1647e0",
+   "mt5": "c0917d1647e0",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "ticks stored (read-back)",
+   "expected": "7ffcdec722d7",
+   "nautilus": "7ffcdec722d7",
+   "mt5": "7ffcdec722d7",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "ticks delivered to the EA",
+   "expected": "7ffcdec722d7",
+   "nautilus": "7ffcdec722d7",
+   "mt5": "7ffcdec722d7",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.5,
+   "nautilus": 0.5,
+   "mt5": 0.5,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 1 (SL) reason",
+   "expected": "SL",
+   "nautilus": "SL",
+   "mt5": "SL",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 1 (SL) time",
+   "expected": null,
+   "nautilus": 1707213600500,
+   "mt5": 1707213600500,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 1 (SL) price",
+   "expected": 109810,
+   "nautilus": 109810,
+   "mt5": 109810,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-10",
+   "name": "fill 1 (SL) lots",
+   "expected": 0.5,
+   "nautilus": 0.5,
+   "mt5": 0.5,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-11",
+   "name": "ticks stored (read-back)",
+   "expected": "3dbe44a3482b",
+   "nautilus": "3dbe44a3482b",
+   "mt5": "3dbe44a3482b",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-11",
+   "name": "ticks delivered to the EA",
+   "expected": "3dbe44a3482b",
+   "nautilus": "3dbe44a3482b",
+   "mt5": "3dbe44a3482b",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-11",
+   "name": "M1 bid bars",
+   "expected": 5,
+   "nautilus": "own builder",
+   "mt5": 5,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-12",
+   "name": "ticks stored (read-back)",
+   "expected": "4d6dcd751c72",
+   "nautilus": "4d6dcd751c72",
+   "mt5": "4d6dcd751c72",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-12",
+   "name": "ticks delivered to the EA",
+   "expected": "4d6dcd751c72",
+   "nautilus": "4d6dcd751c72",
+   "mt5": "4d6dcd751c72",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-12-server",
+   "name": "ticks stored (read-back)",
+   "expected": "6590bc577a9f",
+   "nautilus": "6590bc577a9f",
+   "mt5": "6590bc577a9f",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-12-server",
+   "name": "ticks delivered to the EA",
+   "expected": "6590bc577a9f",
+   "nautilus": "6590bc577a9f",
+   "mt5": "6590bc577a9f",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-12-server",
+   "name": "H4 bid bars",
+   "expected": 7,
+   "nautilus": "own builder",
+   "mt5": 7,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-12-server",
+   "name": "D1 bid bars",
+   "expected": 5,
+   "nautilus": "own builder",
+   "mt5": 5,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "ticks stored (read-back)",
+   "expected": "c7eb354a9ed0",
+   "nautilus": "c7eb354a9ed0",
+   "mt5": "c7eb354a9ed0",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "ticks delivered to the EA",
+   "expected": "c7eb354a9ed0",
+   "nautilus": "c7eb354a9ed0",
+   "mt5": "c7eb354a9ed0",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill count",
+   "expected": 2,
+   "nautilus": 2,
+   "mt5": 2,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 0 (ENTRY) reason",
+   "expected": "ENTRY",
+   "nautilus": "ENTRY",
+   "mt5": "ENTRY",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 0 (ENTRY) time",
+   "expected": 1707213600000,
+   "nautilus": 1707213600000,
+   "mt5": 1707213600000,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 0 (ENTRY) price",
+   "expected": 110010,
+   "nautilus": 110010,
+   "mt5": 110010,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 0 (ENTRY) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 1 (TP) reason",
+   "expected": "TP",
+   "nautilus": "TP",
+   "mt5": "TP",
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 1 (TP) time",
+   "expected": 1707213600500,
+   "nautilus": 1707213600500,
+   "mt5": 1707213600500,
+   "verdict": "MATCH",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 1 (TP) price",
+   "expected": [
+    110100,
+    110130
+   ],
+   "nautilus": 110100,
+   "mt5": 110130,
+   "verdict": "CONVENTION",
+   "note": ""
+  },
+  {
+   "fixture": "GT-13",
+   "name": "fill 1 (TP) lots",
+   "expected": 0.1,
+   "nautilus": 0.1,
+   "mt5": 0.1,
+   "verdict": "MATCH",
+   "note": ""
+  }
+ ]
+}

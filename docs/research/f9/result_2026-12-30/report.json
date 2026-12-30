@@ -1,0 +1,2123 @@
+{
+ "n_trials": 141,
+ "n_sharpes": 3,
+ "gate": {
+  "pf_min": 1.1,
+  "trades_min": 100,
+  "dsr_min": 0.9,
+  "cost_mult": 1.25,
+  "max_dd": 0.2
+ },
+ "decision_view": "b",
+ "signals": {
+  "F9-EURUSD-T5": {
+   "WARMUP": 24,
+   "SKIPPED_SPREAD": 8,
+   "NO_MOVE": 148,
+   "ENTRY": 134
+  },
+  "F9-GBPUSD-T5": {
+   "WARMUP": 24,
+   "SKIPPED_SPREAD": 14,
+   "NO_MOVE": 150,
+   "ENTRY": 132
+  },
+  "F9-XAUUSD-T5": {
+   "WARMUP": 18,
+   "ENTRY": 119,
+   "NO_MOVE": 95,
+   "SKIPPED_SPREAD": 6,
+   "NO_QUOTE": 3
+  }
+ },
+ "runs": {
+  "50-a": {
+   "trial_sharpes": {
+    "F9-EURUSD-T5": -0.08641945731688733,
+    "F9-GBPUSD-T5": -0.07824702195904917,
+    "F9-XAUUSD-T5": -0.07776143702628042
+   },
+   "trials": {
+    "F9-EURUSD-T5": {
+     "table": {
+      "capital": 50.0,
+      "net_profit_usd": -9.7353,
+      "net_profit_pct": -19.4706,
+      "daily_return_mean_pct": -0.008188391151589581,
+      "weekly_return_mean_pct": -0.04093129978986951,
+      "monthly_return_mean_pct": -0.1777816176708848,
+      "win_rate_pct": 34.84848484848485,
+      "profit_factor": 0.3062813980831582,
+      "max_dd_mtm_pct": 19.941800000000054,
+      "sharpe_annual": -1.3718663549858705,
+      "recovery_factor": -0.9910719739387117,
+      "expectancy_usd": -0.07375227272727274,
+      "expectancy_R": -0.2581056507299594,
+      "trades": 132,
+      "avg_duration_h": 0.6167076725589226,
+      "trades_per_day": 0.050190114068441066,
+      "commission_usd": 0.0,
+      "slippage_usd": 4.7899,
+      "cost_share_of_gross_profit_pct": 111.43967242101344,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": false
+     },
+     "dsr": 5.952583588433544e-18,
+     "net_cost_x1.25": -10.0949,
+     "max_dd_closed_pct": 19.64600000000005,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": true,
+       "not_halted": true,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 3,
+       "net_usd": -1.2112,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -0.9127000000000002,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 4,
+       "net_usd": -0.5414,
+       "pf": 0.22767475035663337
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 6,
+       "net_usd": -0.0556,
+       "pf": 0.9062394603709948
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 6,
+       "net_usd": 0.6532,
+       "pf": 5.918674698795181
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -2.3459000000000003,
+       "pf": 0.0
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 5,
+       "net_usd": -0.7456,
+       "pf": 0.0779124412564927
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 7,
+       "net_usd": -0.6406000000000001,
+       "pf": 0.2958892064189932
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 13,
+       "net_usd": -1.0645,
+       "pf": 0.23582196697774588
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 8,
+       "net_usd": -0.7495,
+       "pf": 0.13432663432663433
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -0.7824,
+       "pf": 0.24906420961704578
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 10,
+       "net_usd": 0.0853,
+       "pf": 1.3593091828138166
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 8,
+       "net_usd": -0.14090000000000003,
+       "pf": 0.6525277435265104
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 5,
+       "net_usd": -0.11960000000000003,
+       "pf": 0.5877283695277491
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 7,
+       "net_usd": -0.07320000000000002,
+       "pf": 0.6465475615644616
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 7,
+       "net_usd": -0.47190000000000004,
+       "pf": 0.1042141230068337
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 8,
+       "net_usd": -0.16640000000000005,
+       "pf": 0.7305263157894736
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 6,
+       "net_usd": -0.4908,
+       "pf": 0.14924596983879354
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 9,
+       "net_usd": 0.038400000000000004,
+       "pf": 1.1497076023391812
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-EURUSD-T5-50-a.jsonl",
+     "journal_rows": 132
+    },
+    "F9-GBPUSD-T5": {
+     "table": {
+      "capital": 50.0,
+      "net_profit_usd": -8.870000000000001,
+      "net_profit_pct": -17.740000000000002,
+      "daily_return_mean_pct": -0.007380418526415028,
+      "weekly_return_mean_pct": -0.036904921745660915,
+      "monthly_return_mean_pct": -0.1604088057298303,
+      "win_rate_pct": 36.15384615384615,
+      "profit_factor": 0.3145709693372898,
+      "max_dd_mtm_pct": 17.98229310310373,
+      "sharpe_annual": -1.242132965610325,
+      "recovery_factor": -0.9914380882122806,
+      "expectancy_usd": -0.06823076923076923,
+      "expectancy_R": -0.23217947412362847,
+      "trades": 130,
+      "avg_duration_h": 0.6565004594017093,
+      "trades_per_day": 0.049429657794676805,
+      "commission_usd": 0.0,
+      "slippage_usd": 4.5514,
+      "cost_share_of_gross_profit_pct": 111.80603321214502,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": false
+     },
+     "dsr": 3.823596352438811e-14,
+     "net_cost_x1.25": -9.996,
+     "max_dd_closed_pct": 17.882756470221395,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": true,
+       "not_halted": true,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 2,
+       "net_usd": 0.02920000000000003,
+       "pf": 1.2744360902255643
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -1.3251000000000002,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -1.3696000000000002,
+       "pf": 0.08179136497720568
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 5,
+       "net_usd": -0.5822,
+       "pf": 0.146209121572078
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 7,
+       "net_usd": 0.1768,
+       "pf": 1.2804123711340205
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -1.746,
+       "pf": 0.06204673650282031
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 6,
+       "net_usd": -0.7288,
+       "pf": 0.05632526220380682
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 5,
+       "net_usd": -0.35350000000000004,
+       "pf": 0.2951146560319043
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -0.6653,
+       "pf": 0.20769322377039418
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 9,
+       "net_usd": -0.39830000000000004,
+       "pf": 0.30910667823070254
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -0.5653,
+       "pf": 0.44740957966764416
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 9,
+       "net_usd": -0.33260000000000006,
+       "pf": 0.4174111052723769
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 7,
+       "net_usd": -0.0771,
+       "pf": 0.8204471355379599
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 7,
+       "net_usd": 0.018900000000000014,
+       "pf": 1.0696389093588798
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 8,
+       "net_usd": -0.30150000000000005,
+       "pf": 0.2553716967152383
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 6,
+       "net_usd": -0.1519,
+       "pf": 0.3381263616557734
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 7,
+       "net_usd": 0.15800000000000003,
+       "pf": 1.5249169435215948
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 7,
+       "net_usd": -0.6471,
+       "pf": 0.04147533698711302
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 9,
+       "net_usd": -0.0086,
+       "pf": 0.9654062751407885
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-GBPUSD-T5-50-a.jsonl",
+     "journal_rows": 130
+    },
+    "F9-XAUUSD-T5": {
+     "table": {
+      "capital": 50.0,
+      "net_profit_usd": -9.97652,
+      "net_profit_pct": -19.95304,
+      "daily_return_mean_pct": -0.008403200859431323,
+      "weekly_return_mean_pct": -0.041974669474982663,
+      "monthly_return_mean_pct": -0.18256252976007803,
+      "win_rate_pct": 30.476190476190474,
+      "profit_factor": 0.283107483720576,
+      "max_dd_mtm_pct": 20.12362000000003,
+      "sharpe_annual": -1.2344245437752883,
+      "recovery_factor": -0.9999999999999993,
+      "expectancy_usd": -0.09501447619047619,
+      "expectancy_R": -0.36783694797259747,
+      "trades": 105,
+      "avg_duration_h": 0.603011925925926,
+      "trades_per_day": 0.039923954372623575,
+      "commission_usd": 0.0,
+      "slippage_usd": 5.316070000000001,
+      "cost_share_of_gross_profit_pct": 134.93179891467122,
+      "min_lot_trades_pct": 6.666666666666667,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": true
+     },
+     "dsr": 4.08700105313286e-17,
+     "net_cost_x1.25": -10.010610000000002,
+     "max_dd_closed_pct": 19.953040000000033,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": false,
+       "not_halted": false,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 4,
+       "net_usd": -2.5152300000000003,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 4,
+       "net_usd": -0.8648300000000001,
+       "pf": 0.0585244777321765
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -1.5927600000000002,
+       "pf": 0.05563856278904305
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 4,
+       "net_usd": -0.32970000000000005,
+       "pf": 0.021226065014101233
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 10,
+       "net_usd": -0.71987,
+       "pf": 0.35185385266418173
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -0.5749000000000001,
+       "pf": 0.04622071803039352
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 2,
+       "net_usd": -0.32935000000000003,
+       "pf": 0.027088502894954507
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 6,
+       "net_usd": -0.8311800000000001,
+       "pf": 0.3509043201199513
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -0.6342800000000001,
+       "pf": 0.38605389499767695
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 6,
+       "net_usd": -0.57364,
+       "pf": 0.1865800743030544
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 7,
+       "net_usd": -0.35535000000000005,
+       "pf": 0.34213936611374407
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 8,
+       "net_usd": -0.20372000000000004,
+       "pf": 0.6106194690265487
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 4,
+       "net_usd": 0.63312,
+       "pf": 100.23510971786834
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 8,
+       "net_usd": -0.34082,
+       "pf": 0.45328841835097844
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 5,
+       "net_usd": -0.36479000000000006,
+       "pf": 0.23155189484106087
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 5,
+       "net_usd": -0.27205,
+       "pf": 0.1211435955419157
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 4,
+       "net_usd": 0.68857,
+       "pf": 13.65521043925749
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 6,
+       "net_usd": -0.79574,
+       "pf": 0.07090732891986877
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-XAUUSD-T5-50-a.jsonl",
+     "journal_rows": 105
+    }
+   }
+  },
+  "50-b": {
+   "trial_sharpes": {
+    "F9-EURUSD-T5": -0.08641945731688733,
+    "F9-GBPUSD-T5": -0.07824702195904917,
+    "F9-XAUUSD-T5": -0.07776143702628042
+   },
+   "trials": {
+    "F9-EURUSD-T5": {
+     "table": {
+      "capital": 50.0,
+      "net_profit_usd": -9.7353,
+      "net_profit_pct": -19.4706,
+      "daily_return_mean_pct": -0.008188391151589581,
+      "weekly_return_mean_pct": -0.04093129978986951,
+      "monthly_return_mean_pct": -0.1777816176708848,
+      "win_rate_pct": 34.84848484848485,
+      "profit_factor": 0.3062813980831582,
+      "max_dd_mtm_pct": 19.941800000000054,
+      "sharpe_annual": -1.3718663549858705,
+      "recovery_factor": -0.9910719739387117,
+      "expectancy_usd": -0.07375227272727274,
+      "expectancy_R": -0.2581056507299594,
+      "trades": 132,
+      "avg_duration_h": 0.6167076725589226,
+      "trades_per_day": 0.050190114068441066,
+      "commission_usd": 0.0,
+      "slippage_usd": 4.7899,
+      "cost_share_of_gross_profit_pct": 111.43967242101344,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": false
+     },
+     "dsr": 5.952583588433544e-18,
+     "net_cost_x1.25": -10.0949,
+     "max_dd_closed_pct": 19.64600000000005,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": true,
+       "not_halted": true,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 3,
+       "net_usd": -1.2112,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -0.9127000000000002,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 4,
+       "net_usd": -0.5414,
+       "pf": 0.22767475035663337
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 6,
+       "net_usd": -0.0556,
+       "pf": 0.9062394603709948
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 6,
+       "net_usd": 0.6532,
+       "pf": 5.918674698795181
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -2.3459000000000003,
+       "pf": 0.0
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 5,
+       "net_usd": -0.7456,
+       "pf": 0.0779124412564927
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 7,
+       "net_usd": -0.6406000000000001,
+       "pf": 0.2958892064189932
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 13,
+       "net_usd": -1.0645,
+       "pf": 0.23582196697774588
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 8,
+       "net_usd": -0.7495,
+       "pf": 0.13432663432663433
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -0.7824,
+       "pf": 0.24906420961704578
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 10,
+       "net_usd": 0.0853,
+       "pf": 1.3593091828138166
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 8,
+       "net_usd": -0.14090000000000003,
+       "pf": 0.6525277435265104
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 5,
+       "net_usd": -0.11960000000000003,
+       "pf": 0.5877283695277491
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 7,
+       "net_usd": -0.07320000000000002,
+       "pf": 0.6465475615644616
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 7,
+       "net_usd": -0.47190000000000004,
+       "pf": 0.1042141230068337
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 8,
+       "net_usd": -0.16640000000000005,
+       "pf": 0.7305263157894736
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 6,
+       "net_usd": -0.4908,
+       "pf": 0.14924596983879354
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 9,
+       "net_usd": 0.038400000000000004,
+       "pf": 1.1497076023391812
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-EURUSD-T5-50-b.jsonl",
+     "journal_rows": 132
+    },
+    "F9-GBPUSD-T5": {
+     "table": {
+      "capital": 50.0,
+      "net_profit_usd": -8.870000000000001,
+      "net_profit_pct": -17.740000000000002,
+      "daily_return_mean_pct": -0.007380418526415028,
+      "weekly_return_mean_pct": -0.036904921745660915,
+      "monthly_return_mean_pct": -0.1604088057298303,
+      "win_rate_pct": 36.15384615384615,
+      "profit_factor": 0.3145709693372898,
+      "max_dd_mtm_pct": 17.98229310310373,
+      "sharpe_annual": -1.242132965610325,
+      "recovery_factor": -0.9914380882122806,
+      "expectancy_usd": -0.06823076923076923,
+      "expectancy_R": -0.23217947412362847,
+      "trades": 130,
+      "avg_duration_h": 0.6565004594017093,
+      "trades_per_day": 0.049429657794676805,
+      "commission_usd": 0.0,
+      "slippage_usd": 4.5514,
+      "cost_share_of_gross_profit_pct": 111.80603321214502,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": false
+     },
+     "dsr": 3.823596352438811e-14,
+     "net_cost_x1.25": -9.996,
+     "max_dd_closed_pct": 17.882756470221395,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": true,
+       "not_halted": true,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 2,
+       "net_usd": 0.02920000000000003,
+       "pf": 1.2744360902255643
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -1.3251000000000002,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -1.3696000000000002,
+       "pf": 0.08179136497720568
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 5,
+       "net_usd": -0.5822,
+       "pf": 0.146209121572078
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 7,
+       "net_usd": 0.1768,
+       "pf": 1.2804123711340205
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -1.746,
+       "pf": 0.06204673650282031
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 6,
+       "net_usd": -0.7288,
+       "pf": 0.05632526220380682
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 5,
+       "net_usd": -0.35350000000000004,
+       "pf": 0.2951146560319043
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -0.6653,
+       "pf": 0.20769322377039418
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 9,
+       "net_usd": -0.39830000000000004,
+       "pf": 0.30910667823070254
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -0.5653,
+       "pf": 0.44740957966764416
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 9,
+       "net_usd": -0.33260000000000006,
+       "pf": 0.4174111052723769
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 7,
+       "net_usd": -0.0771,
+       "pf": 0.8204471355379599
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 7,
+       "net_usd": 0.018900000000000014,
+       "pf": 1.0696389093588798
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 8,
+       "net_usd": -0.30150000000000005,
+       "pf": 0.2553716967152383
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 6,
+       "net_usd": -0.1519,
+       "pf": 0.3381263616557734
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 7,
+       "net_usd": 0.15800000000000003,
+       "pf": 1.5249169435215948
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 7,
+       "net_usd": -0.6471,
+       "pf": 0.04147533698711302
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 9,
+       "net_usd": -0.0086,
+       "pf": 0.9654062751407885
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-GBPUSD-T5-50-b.jsonl",
+     "journal_rows": 130
+    },
+    "F9-XAUUSD-T5": {
+     "table": {
+      "capital": 50.0,
+      "net_profit_usd": -9.97652,
+      "net_profit_pct": -19.95304,
+      "daily_return_mean_pct": -0.008403200859431323,
+      "weekly_return_mean_pct": -0.041974669474982663,
+      "monthly_return_mean_pct": -0.18256252976007803,
+      "win_rate_pct": 30.476190476190474,
+      "profit_factor": 0.283107483720576,
+      "max_dd_mtm_pct": 20.12362000000003,
+      "sharpe_annual": -1.2344245437752883,
+      "recovery_factor": -0.9999999999999993,
+      "expectancy_usd": -0.09501447619047619,
+      "expectancy_R": -0.36783694797259747,
+      "trades": 105,
+      "avg_duration_h": 0.603011925925926,
+      "trades_per_day": 0.039923954372623575,
+      "commission_usd": 0.0,
+      "slippage_usd": 5.316070000000001,
+      "cost_share_of_gross_profit_pct": 134.93179891467122,
+      "min_lot_trades_pct": 6.666666666666667,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": true
+     },
+     "dsr": 4.08700105313286e-17,
+     "net_cost_x1.25": -10.010610000000002,
+     "max_dd_closed_pct": 19.953040000000033,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": false,
+       "not_halted": false,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 4,
+       "net_usd": -2.5152300000000003,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 4,
+       "net_usd": -0.8648300000000001,
+       "pf": 0.0585244777321765
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -1.5927600000000002,
+       "pf": 0.05563856278904305
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 4,
+       "net_usd": -0.32970000000000005,
+       "pf": 0.021226065014101233
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 10,
+       "net_usd": -0.71987,
+       "pf": 0.35185385266418173
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -0.5749000000000001,
+       "pf": 0.04622071803039352
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 2,
+       "net_usd": -0.32935000000000003,
+       "pf": 0.027088502894954507
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 6,
+       "net_usd": -0.8311800000000001,
+       "pf": 0.3509043201199513
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -0.6342800000000001,
+       "pf": 0.38605389499767695
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 6,
+       "net_usd": -0.57364,
+       "pf": 0.1865800743030544
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 7,
+       "net_usd": -0.35535000000000005,
+       "pf": 0.34213936611374407
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 8,
+       "net_usd": -0.20372000000000004,
+       "pf": 0.6106194690265487
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 4,
+       "net_usd": 0.63312,
+       "pf": 100.23510971786834
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 8,
+       "net_usd": -0.34082,
+       "pf": 0.45328841835097844
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 5,
+       "net_usd": -0.36479000000000006,
+       "pf": 0.23155189484106087
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 5,
+       "net_usd": -0.27205,
+       "pf": 0.1211435955419157
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 4,
+       "net_usd": 0.68857,
+       "pf": 13.65521043925749
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 6,
+       "net_usd": -0.79574,
+       "pf": 0.07090732891986877
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-XAUUSD-T5-50-b.jsonl",
+     "journal_rows": 105
+    }
+   }
+  },
+  "100-a": {
+   "trial_sharpes": {
+    "F9-EURUSD-T5": -0.08745903401521817,
+    "F9-GBPUSD-T5": -0.07824909279927006,
+    "F9-XAUUSD-T5": -0.08208045597797994
+   },
+   "trials": {
+    "F9-EURUSD-T5": {
+     "table": {
+      "capital": 100.0,
+      "net_profit_usd": -19.8429,
+      "net_profit_pct": -19.8429,
+      "daily_return_mean_pct": -0.008363721790217571,
+      "weekly_return_mean_pct": -0.04180870887105516,
+      "monthly_return_mean_pct": -0.18157914498217764,
+      "win_rate_pct": 33.87096774193548,
+      "profit_factor": 0.2935855263157895,
+      "max_dd_mtm_pct": 20.13870000000001,
+      "sharpe_annual": -1.3883691234612365,
+      "recovery_factor": -1.0,
+      "expectancy_usd": -0.1600233870967742,
+      "expectancy_R": -0.27803675421219903,
+      "trades": 124,
+      "avg_duration_h": 0.614018082437276,
+      "trades_per_day": 0.04714828897338403,
+      "commission_usd": 0.0,
+      "slippage_usd": 9.365400000000001,
+      "cost_share_of_gross_profit_pct": 113.56542617046819,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": true
+     },
+     "dsr": 1.2286068432328343e-18,
+     "net_cost_x1.25": -20.041600000000003,
+     "max_dd_closed_pct": 19.842900000000018,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": false,
+       "not_halted": false,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 3,
+       "net_usd": -2.4947,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -1.8737,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 4,
+       "net_usd": -1.1267,
+       "pf": 0.22076215505913271
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 6,
+       "net_usd": -0.1167,
+       "pf": 0.9026932377220045
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 6,
+       "net_usd": 1.3355000000000001,
+       "pf": 6.028237951807229
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -4.774500000000001,
+       "pf": 0.0
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 5,
+       "net_usd": -1.2572,
+       "pf": 0.09247094492167762
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 7,
+       "net_usd": -1.2988,
+       "pf": 0.29305464837796646
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 13,
+       "net_usd": -2.2221,
+       "pf": 0.2291869016234217
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 8,
+       "net_usd": -1.5441,
+       "pf": 0.13091686835143804
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -1.6348000000000003,
+       "pf": 0.25266285714285713
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 10,
+       "net_usd": 0.18120000000000003,
+       "pf": 1.377814845704754
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 8,
+       "net_usd": -0.2566,
+       "pf": 0.6939043301920553
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 5,
+       "net_usd": -0.24390000000000003,
+       "pf": 0.5983863000164663
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 7,
+       "net_usd": -0.15040000000000003,
+       "pf": 0.6403634624581539
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 7,
+       "net_usd": -0.9408000000000001,
+       "pf": 0.11984282907662079
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 8,
+       "net_usd": -0.3151000000000001,
+       "pf": 0.7523577491354919
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 6,
+       "net_usd": -1.0109,
+       "pf": 0.14554982672639674
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 1,
+       "net_usd": -0.09860000000000001,
+       "pf": 0.0
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-EURUSD-T5-100-a.jsonl",
+     "journal_rows": 124
+    },
+    "F9-GBPUSD-T5": {
+     "table": {
+      "capital": 100.0,
+      "net_profit_usd": -18.098200000000002,
+      "net_profit_pct": -18.098200000000002,
+      "daily_return_mean_pct": -0.00754433589734061,
+      "weekly_return_mean_pct": -0.03772371978076525,
+      "monthly_return_mean_pct": -0.16398486041683505,
+      "win_rate_pct": 36.15384615384615,
+      "profit_factor": 0.3194041749869321,
+      "max_dd_mtm_pct": 18.40448333929272,
+      "sharpe_annual": -1.2421658391797015,
+      "recovery_factor": -0.9881249419896635,
+      "expectancy_usd": -0.1392169230769231,
+      "expectancy_R": -0.23217947412362847,
+      "trades": 130,
+      "avg_duration_h": 0.6565004594017093,
+      "trades_per_day": 0.049429657794676805,
+      "commission_usd": 0.0,
+      "slippage_usd": 9.2695,
+      "cost_share_of_gross_profit_pct": 109.13639842232294,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": false
+     },
+     "dsr": 4.0154822102767946e-14,
+     "net_cost_x1.25": -19.9422,
+     "max_dd_closed_pct": 18.296744572622757,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": true,
+       "not_halted": true,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 2,
+       "net_usd": 0.10360000000000003,
+       "pf": 1.486842105263158
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -2.7355,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -2.7757,
+       "pf": 0.08080272874788885
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 5,
+       "net_usd": -1.204,
+       "pf": 0.14409611146655293
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 7,
+       "net_usd": 0.31499999999999995,
+       "pf": 1.2418426103646831
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -3.5072,
+       "pf": 0.06179444652506554
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 6,
+       "net_usd": -1.3185,
+       "pf": 0.06189967982924227
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 5,
+       "net_usd": -0.7416,
+       "pf": 0.3011026293469042
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -1.3482,
+       "pf": 0.21369415607138692
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 9,
+       "net_usd": -0.7723000000000001,
+       "pf": 0.3179971741434122
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -1.2071,
+       "pf": 0.4312838633686691
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 9,
+       "net_usd": -0.6920000000000001,
+       "pf": 0.43059326915164975
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 7,
+       "net_usd": -0.18879999999999997,
+       "pf": 0.7900822770736047
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 7,
+       "net_usd": 0.06189999999999998,
+       "pf": 1.1083493786101872
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 8,
+       "net_usd": -0.65,
+       "pf": 0.2693345323741007
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 6,
+       "net_usd": -0.3632,
+       "pf": 0.31921274601686966
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 7,
+       "net_usd": 0.2770999999999999,
+       "pf": 1.3876066582738842
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 7,
+       "net_usd": -1.3456000000000001,
+       "pf": 0.03995433789954338
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 9,
+       "net_usd": -0.006099999999999969,
+       "pf": 0.9881461329187721
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-GBPUSD-T5-100-a.jsonl",
+     "journal_rows": 130
+    },
+    "F9-XAUUSD-T5": {
+     "table": {
+      "capital": 100.0,
+      "net_profit_usd": -20.01509,
+      "net_profit_pct": -20.01509,
+      "daily_return_mean_pct": -0.00843812759443899,
+      "weekly_return_mean_pct": -0.0421597558145591,
+      "monthly_return_mean_pct": -0.18329102837128486,
+      "win_rate_pct": 26.153846153846153,
+      "profit_factor": 0.1558408255725727,
+      "max_dd_mtm_pct": 20.04047000000001,
+      "sharpe_annual": -1.3029868440991192,
+      "recovery_factor": -0.9999999999999993,
+      "expectancy_usd": -0.30792446153846154,
+      "expectancy_R": -0.5454065182421544,
+      "trades": 65,
+      "avg_duration_h": 0.5803947393162393,
+      "trades_per_day": 0.024714828897338403,
+      "commission_usd": 0.0,
+      "slippage_usd": 9.78217,
+      "cost_share_of_gross_profit_pct": 264.7407307171854,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": true
+     },
+     "dsr": 1.808635630688075e-27,
+     "net_cost_x1.25": -20.30265,
+     "max_dd_closed_pct": 20.015090000000015,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": false,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": false,
+       "not_halted": false,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 4,
+       "net_usd": -5.39247,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 4,
+       "net_usd": -1.8109500000000003,
+       "pf": 0.056044660588906794
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -3.19442,
+       "pf": 0.05549214984772774
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 4,
+       "net_usd": -0.39311000000000007,
+       "pf": 0.05174160555769974
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 10,
+       "net_usd": -1.58393,
+       "pf": 0.3499051903170994
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -1.4233200000000001,
+       "pf": 0.05546486163647223
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 2,
+       "net_usd": -0.6678700000000001,
+       "pf": 0.013544251447477253
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 6,
+       "net_usd": -1.8658000000000003,
+       "pf": 0.3484516210138146
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -1.4734600000000002,
+       "pf": 0.31513165539519855
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 6,
+       "net_usd": -1.3262800000000001,
+       "pf": 0.167913069664726
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 7,
+       "net_usd": -0.8834800000000002,
+       "pf": 0.3565706295336033
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-XAUUSD-T5-100-a.jsonl",
+     "journal_rows": 65
+    }
+   }
+  },
+  "100-b": {
+   "trial_sharpes": {
+    "F9-EURUSD-T5": -0.08745903401521817,
+    "F9-GBPUSD-T5": -0.07824909279927006,
+    "F9-XAUUSD-T5": -0.08208045597797994
+   },
+   "trials": {
+    "F9-EURUSD-T5": {
+     "table": {
+      "capital": 100.0,
+      "net_profit_usd": -19.8429,
+      "net_profit_pct": -19.8429,
+      "daily_return_mean_pct": -0.008363721790217571,
+      "weekly_return_mean_pct": -0.04180870887105516,
+      "monthly_return_mean_pct": -0.18157914498217764,
+      "win_rate_pct": 33.87096774193548,
+      "profit_factor": 0.2935855263157895,
+      "max_dd_mtm_pct": 20.13870000000001,
+      "sharpe_annual": -1.3883691234612365,
+      "recovery_factor": -1.0,
+      "expectancy_usd": -0.1600233870967742,
+      "expectancy_R": -0.27803675421219903,
+      "trades": 124,
+      "avg_duration_h": 0.614018082437276,
+      "trades_per_day": 0.04714828897338403,
+      "commission_usd": 0.0,
+      "slippage_usd": 9.365400000000001,
+      "cost_share_of_gross_profit_pct": 113.56542617046819,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": true
+     },
+     "dsr": 1.2286068432328343e-18,
+     "net_cost_x1.25": -20.041600000000003,
+     "max_dd_closed_pct": 19.842900000000018,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": false,
+       "not_halted": false,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 3,
+       "net_usd": -2.4947,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -1.8737,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 4,
+       "net_usd": -1.1267,
+       "pf": 0.22076215505913271
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 6,
+       "net_usd": -0.1167,
+       "pf": 0.9026932377220045
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 6,
+       "net_usd": 1.3355000000000001,
+       "pf": 6.028237951807229
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -4.774500000000001,
+       "pf": 0.0
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 5,
+       "net_usd": -1.2572,
+       "pf": 0.09247094492167762
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 7,
+       "net_usd": -1.2988,
+       "pf": 0.29305464837796646
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 13,
+       "net_usd": -2.2221,
+       "pf": 0.2291869016234217
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 8,
+       "net_usd": -1.5441,
+       "pf": 0.13091686835143804
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -1.6348000000000003,
+       "pf": 0.25266285714285713
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 10,
+       "net_usd": 0.18120000000000003,
+       "pf": 1.377814845704754
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 8,
+       "net_usd": -0.2566,
+       "pf": 0.6939043301920553
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 5,
+       "net_usd": -0.24390000000000003,
+       "pf": 0.5983863000164663
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 7,
+       "net_usd": -0.15040000000000003,
+       "pf": 0.6403634624581539
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 7,
+       "net_usd": -0.9408000000000001,
+       "pf": 0.11984282907662079
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 8,
+       "net_usd": -0.3151000000000001,
+       "pf": 0.7523577491354919
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 6,
+       "net_usd": -1.0109,
+       "pf": 0.14554982672639674
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 1,
+       "net_usd": -0.09860000000000001,
+       "pf": 0.0
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-EURUSD-T5-100-b.jsonl",
+     "journal_rows": 124
+    },
+    "F9-GBPUSD-T5": {
+     "table": {
+      "capital": 100.0,
+      "net_profit_usd": -18.098200000000002,
+      "net_profit_pct": -18.098200000000002,
+      "daily_return_mean_pct": -0.00754433589734061,
+      "weekly_return_mean_pct": -0.03772371978076525,
+      "monthly_return_mean_pct": -0.16398486041683505,
+      "win_rate_pct": 36.15384615384615,
+      "profit_factor": 0.3194041749869321,
+      "max_dd_mtm_pct": 18.40448333929272,
+      "sharpe_annual": -1.2421658391797015,
+      "recovery_factor": -0.9881249419896635,
+      "expectancy_usd": -0.1392169230769231,
+      "expectancy_R": -0.23217947412362847,
+      "trades": 130,
+      "avg_duration_h": 0.6565004594017093,
+      "trades_per_day": 0.049429657794676805,
+      "commission_usd": 0.0,
+      "slippage_usd": 9.2695,
+      "cost_share_of_gross_profit_pct": 109.13639842232294,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": false
+     },
+     "dsr": 4.0154822102767946e-14,
+     "net_cost_x1.25": -19.9422,
+     "max_dd_closed_pct": 18.296744572622757,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": true,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": true,
+       "not_halted": true,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 2,
+       "net_usd": 0.10360000000000003,
+       "pf": 1.486842105263158
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 3,
+       "net_usd": -2.7355,
+       "pf": 0.0
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -2.7757,
+       "pf": 0.08080272874788885
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 5,
+       "net_usd": -1.204,
+       "pf": 0.14409611146655293
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 7,
+       "net_usd": 0.31499999999999995,
+       "pf": 1.2418426103646831
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -3.5072,
+       "pf": 0.06179444652506554
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 6,
+       "net_usd": -1.3185,
+       "pf": 0.06189967982924227
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 5,
+       "net_usd": -0.7416,
+       "pf": 0.3011026293469042
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -1.3482,
+       "pf": 0.21369415607138692
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 9,
+       "net_usd": -0.7723000000000001,
+       "pf": 0.3179971741434122
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 11,
+       "net_usd": -1.2071,
+       "pf": 0.4312838633686691
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 9,
+       "net_usd": -0.6920000000000001,
+       "pf": 0.43059326915164975
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 7,
+       "net_usd": -0.18879999999999997,
+       "pf": 0.7900822770736047
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 7,
+       "net_usd": 0.06189999999999998,
+       "pf": 1.1083493786101872
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 8,
+       "net_usd": -0.65,
+       "pf": 0.2693345323741007
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 6,
+       "net_usd": -0.3632,
+       "pf": 0.31921274601686966
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 7,
+       "net_usd": 0.2770999999999999,
+       "pf": 1.3876066582738842
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 7,
+       "net_usd": -1.3456000000000001,
+       "pf": 0.03995433789954338
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 9,
+       "net_usd": -0.006099999999999969,
+       "pf": 0.9881461329187721
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-GBPUSD-T5-100-b.jsonl",
+     "journal_rows": 130
+    },
+    "F9-XAUUSD-T5": {
+     "table": {
+      "capital": 100.0,
+      "net_profit_usd": -20.01509,
+      "net_profit_pct": -20.01509,
+      "daily_return_mean_pct": -0.00843812759443899,
+      "weekly_return_mean_pct": -0.0421597558145591,
+      "monthly_return_mean_pct": -0.18329102837128486,
+      "win_rate_pct": 26.153846153846153,
+      "profit_factor": 0.1558408255725727,
+      "max_dd_mtm_pct": 20.04047000000001,
+      "sharpe_annual": -1.3029868440991192,
+      "recovery_factor": -0.9999999999999993,
+      "expectancy_usd": -0.30792446153846154,
+      "expectancy_R": -0.5454065182421544,
+      "trades": 65,
+      "avg_duration_h": 0.5803947393162393,
+      "trades_per_day": 0.024714828897338403,
+      "commission_usd": 0.0,
+      "slippage_usd": 9.78217,
+      "cost_share_of_gross_profit_pct": 264.7407307171854,
+      "min_lot_trades_pct": 0.0,
+      "risk_over_3pct_trades_pct": 0.0,
+      "halted_20pct": true
+     },
+     "dsr": 1.808635630688075e-27,
+     "net_cost_x1.25": -20.30265,
+     "max_dd_closed_pct": 20.015090000000015,
+     "gate": {
+      "ok": false,
+      "checks": {
+       "profit_factor": false,
+       "trades": false,
+       "dsr": false,
+       "cost_x1.25_profitable": false,
+       "max_dd": false,
+       "not_halted": false,
+       "cost_x1.25_not_halted": false
+      }
+     },
+     "by_half_year": [
+      {
+       "label": "2016-10..2017-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2017-04..2017-09",
+       "trades": 4,
+       "net_usd": -5.39247,
+       "pf": 0.0
+      },
+      {
+       "label": "2017-10..2018-03",
+       "trades": 4,
+       "net_usd": -1.8109500000000003,
+       "pf": 0.056044660588906794
+      },
+      {
+       "label": "2018-04..2018-09",
+       "trades": 6,
+       "net_usd": -3.19442,
+       "pf": 0.05549214984772774
+      },
+      {
+       "label": "2018-10..2019-03",
+       "trades": 4,
+       "net_usd": -0.39311000000000007,
+       "pf": 0.05174160555769974
+      },
+      {
+       "label": "2019-04..2019-09",
+       "trades": 10,
+       "net_usd": -1.58393,
+       "pf": 0.3499051903170994
+      },
+      {
+       "label": "2019-10..2020-03",
+       "trades": 6,
+       "net_usd": -1.4233200000000001,
+       "pf": 0.05546486163647223
+      },
+      {
+       "label": "2020-04..2020-09",
+       "trades": 2,
+       "net_usd": -0.6678700000000001,
+       "pf": 0.013544251447477253
+      },
+      {
+       "label": "2020-10..2021-03",
+       "trades": 6,
+       "net_usd": -1.8658000000000003,
+       "pf": 0.3484516210138146
+      },
+      {
+       "label": "2021-04..2021-09",
+       "trades": 10,
+       "net_usd": -1.4734600000000002,
+       "pf": 0.31513165539519855
+      },
+      {
+       "label": "2021-10..2022-03",
+       "trades": 6,
+       "net_usd": -1.3262800000000001,
+       "pf": 0.167913069664726
+      },
+      {
+       "label": "2022-04..2022-09",
+       "trades": 7,
+       "net_usd": -0.8834800000000002,
+       "pf": 0.3565706295336033
+      },
+      {
+       "label": "2022-10..2023-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2023-04..2023-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2023-10..2024-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2024-04..2024-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2024-10..2025-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2025-04..2025-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2025-10..2026-03",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2026-04..2026-09",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      },
+      {
+       "label": "2026-10..2026-10",
+       "trades": 0,
+       "net_usd": 0.0,
+       "pf": null
+      }
+     ],
+     "journal": "journal-F9-XAUUSD-T5-100-b.jsonl",
+     "journal_rows": 65
+    }
+   }
+  }
+ }
+}

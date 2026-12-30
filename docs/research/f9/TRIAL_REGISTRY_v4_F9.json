@@ -1,0 +1,89 @@
+{
+ "registry_version": "4-F9-fragment",
+ "status": "DRAFT",
+ "created": "2026-12-30",
+ "rules": [
+  "DRAFT: not frozen, no tag. Nothing here is a result.",
+  "Chosen by the signal count only (view (b), >= 100, tier 1 releases); no outcome was computed.",
+  "A new parameter value, instrument or rule variant is a NEW trial."
+ ],
+ "window": "2016-10..2026-10, one continuous account per trial and deposit",
+ "dsr_n": 141,
+ "n_sharpes": 3,
+ "f9_budget": 9,
+ "gate": {
+  "view": "b",
+  "pf_min": 1.1,
+  "trades_min": 100,
+  "dsr_min": 0.9,
+  "cost_mult": 1.25,
+  "max_dd_mtm": 0.2,
+  "halt_fails": true
+ },
+ "history": [
+  "2026-12-30, owner decision: 0 trials registered, N = 141 unchanged",
+  "2026-12-30, owner decision: reopened in the Standard Cent research model",
+  "2026-12-30, owner decision: run the 3 trials in the Cent model, after freeze and audit"
+ ],
+ "account_model": {
+  "type": "Exness Standard Cent",
+  "status": "ASSUMPTION",
+  "lot_vs_standard": 0.01,
+  "spread_vs_pro_ticks": 2.0,
+  "commission": 0
+ },
+ "standard_account_history": {
+  "stopped_on_count": [
+   "XAUUSD (all variants)",
+   "$50 deposit (all variants)"
+  ],
+  "not_registered": [
+   "F9-EURUSD-T1 (tiers 1+2)",
+   "F9-EURUSD-T5 (tiers 1+2)",
+   "F9-GBPUSD-T1 (tiers 1+2)",
+   "F9-GBPUSD-T5 (tiers 1+2)"
+  ]
+ },
+ "trials": [
+  {
+   "id": "F9-EURUSD-T5",
+   "strategy": "F9",
+   "instrument": "EURUSD",
+   "tiers": [
+    1
+   ],
+   "entry_delay_min": 5,
+   "k": 1.0,
+   "status": "DRAFT",
+   "signals_view_b": 134,
+   "runs": []
+  },
+  {
+   "id": "F9-GBPUSD-T5",
+   "strategy": "F9",
+   "instrument": "GBPUSD",
+   "tiers": [
+    1
+   ],
+   "entry_delay_min": 5,
+   "k": 1.0,
+   "status": "DRAFT",
+   "signals_view_b": 132,
+   "runs": []
+  },
+  {
+   "id": "F9-XAUUSD-T5",
+   "strategy": "F9",
+   "instrument": "XAUUSD",
+   "tiers": [
+    1
+   ],
+   "entry_delay_min": 5,
+   "k": 1.0,
+   "status": "DRAFT",
+   "signals_view_b": 119,
+   "runs": []
+  }
+ ],
+ "cost_view": "S2-CENT: tick spread x2 (Cent) x1.5 (S2); slippage per execution FX 1 pip + 0.5 x widened spread, gold 1.5 x widened spread"
+}

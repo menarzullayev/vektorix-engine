@@ -1,0 +1,45 @@
+enabled: true
+sources:
+  forexfactory:
+    enabled: true
+    url: https://nfs.faireconomy.media/ff_calendar_thisweek.json
+    refresh_minutes: 30
+  investing:
+    enabled: false
+    url: https://www.investing.com/economic-calendar/
+    refresh_minutes: 60
+
+blocked_currencies: [USD]
+blocked_impact_levels: [high]
+gold_specific_events:
+  - "Fed Interest Rate Decision"
+  - "FOMC Statement"
+  - "FOMC Press Conference"
+  - "FOMC Meeting Minutes"
+  - "FOMC Economic Projections"
+  - "Non-Farm Payrolls"
+  - "NFP"
+  - "Unemployment Rate"
+  - "CPI"
+  - "Core CPI"
+  - "PPI"
+  - "Core PPI"
+  - "GDP"
+  - "Retail Sales"
+  - "Powell Speech"
+  - "Powell Testimony"
+  - "PCE Price Index"
+  - "Core PCE"
+  - "ISM Manufacturing PMI"
+  - "ISM Services PMI"
+
+pause_minutes_before: 30
+pause_minutes_after: 30
+
+cpi_nfp_full_session_skip: true
+
+llm_sentiment:
+  enabled: true
+  use_ollama: true
+  inject_into_confluence: true
+  confluence_layer_points: 2

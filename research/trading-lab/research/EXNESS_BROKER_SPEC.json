@@ -1,0 +1,353 @@
+{
+ "version": "0.3-draft",
+ "status": "DRAFT - official help-center values only; MT5 symbol specification of an Exness demo account not yet exported",
+ "retrieved_utc": "2026-11-15T10:36Z",
+ "retrieval_method": "Internet Archive copies of get.exness.help read in a browser (the live site is not reachable from this network)",
+ "sources": {
+  "S1": {
+   "title": "Trading account types",
+   "url": "https://web.archive.org/web/20260831224104/https://get.exness.help/hc/en-us/articles/360013782240-Trading-account-types",
+   "archive_capture_date": "2026-08-31",
+   "page_says": "Updated 1 month ago"
+  },
+  "S2": {
+   "title": "Forex",
+   "url": "https://web.archive.org/web/20261003235041/https://get.exness.help/hc/en-us/articles/17854278192284-Forex",
+   "archive_capture_date": "2026-10-03",
+   "page_says": "Updated 16 days ago"
+  },
+  "S3": {
+   "title": "Commodities",
+   "url": "https://web.archive.org/web/20261005093747/https://get.exness.help/hc/en-us/articles/17854173039388-Commodities",
+   "archive_capture_date": "2026-10-05",
+   "page_says": "Updated 2 days ago"
+  },
+  "S4": {
+   "title": "About swap",
+   "url": "https://web.archive.org/web/20261004035314/https://get.exness.help/hc/en-us/articles/360014709151-About-swap",
+   "archive_capture_date": "2026-10-04",
+   "page_says": "Updated 16 days ago"
+  },
+  "S5": {
+   "title": "Instrument trading hours",
+   "url": "https://web.archive.org/web/20260309172439/https://get.exness.help/hc/en-us/articles/4405235684498-Instrument-trading-hours",
+   "archive_capture_date": "2026-03-09",
+   "page_says": "Updated 3 days ago"
+  },
+  "S6": {
+   "title": "Are trading accounts charged a commission fee?",
+   "url": "https://web.archive.org/web/20250919213416/https://get.exness.help/hc/en-us/articles/360012007919-Are-trading-accounts-charged-a-commission-fee",
+   "archive_capture_date": "2025-09-19",
+   "page_says": "Updated 8 months ago"
+  },
+  "S7": {
+   "title": "Margin call and stop out levels by account type",
+   "url": "https://web.archive.org/web/20250717125239/https://get.exness.help/hc/en-us/articles/360014693340-Margin-call-and-stop-out-levels-by-account-type",
+   "archive_capture_date": "2025-07-17",
+   "page_says": "Updated 3 months ago"
+  },
+  "S8": {
+   "title": "Account type suffixes",
+   "url": "https://web.archive.org/web/20261003143521/https://get.exness.help/hc/en-us/articles/360014560220-Account-type-suffixes",
+   "archive_capture_date": "2026-10-03",
+   "page_says": "Updated 7 days ago"
+  }
+ },
+ "account_configuration": {
+  "broker": "Exness",
+  "platform": "MT5",
+  "account_type": "Pro (demo)",
+  "account_type_note": "decision D-045; to be confirmed by comparing the Pro demo spread with the dataset (no suffix alone is not proof)",
+  "account_currency": "USD",
+  "base_capital_usd": 10000,
+  "second_capital_usd": 1000,
+  "leverage_baseline": "1:100",
+  "server_timezone": "UTC+0 (S5)",
+  "execution": "market",
+  "demo_deposit_usd": 10000
+ },
+ "dataset_feed": {
+  "mirror_variants_seen": [
+   "EURUSD",
+   "EURUSDm",
+   "EURUSDc",
+   "EURUSD_Raw_Spread",
+   "EURUSD_Zero_Spread",
+   "EURUSD_Standart_Plus"
+  ],
+  "dataset_variant": "no suffix",
+  "official_suffix_table": "Standard = -m, Standard Cent = -c, Pro = no suffix, Raw Spread = no suffix or -r, Zero = no suffix or -z (S8)",
+  "conclusion": "INFERENCE: the dataset is the Pro-account feed, not the Standard feed as written earlier"
+ },
+ "instruments": {
+  "EURUSD": {
+   "contract_size": 100000,
+   "contract_unit": "EUR",
+   "pip_size": 0.0001,
+   "digits_dataset": 5,
+   "volume_min": 0.01,
+   "volume_max_day": 200,
+   "volume_max_night": 200,
+   "volume_step": null,
+   "stops_level": null,
+   "freeze_level": null,
+   "triple_swap_day": "Wednesday",
+   "swap_long": null,
+   "swap_short": null,
+   "max_leverage": "1:2000, 1:Unlimited if eligible",
+   "hmr_leverage": "1:200 (0.5%)",
+   "hedged_margin_pct": 0,
+   "commission_usd_per_lot_per_side": {
+    "Standard": 0,
+    "Pro": 0,
+    "Raw Spread": "from 3.5",
+    "Zero": "from 0.05"
+   },
+   "source": "S2, S6"
+  },
+  "GBPUSD": {
+   "contract_size": 100000,
+   "contract_unit": "GBP",
+   "pip_size": 0.0001,
+   "digits_dataset": 5,
+   "volume_min": 0.01,
+   "volume_max_day": 200,
+   "volume_max_night": 200,
+   "volume_step": null,
+   "stops_level": null,
+   "freeze_level": null,
+   "triple_swap_day": "Wednesday",
+   "swap_long": null,
+   "swap_short": null,
+   "max_leverage": "1:2000, 1:Unlimited if eligible",
+   "hmr_leverage": "1:200 (0.5%)",
+   "hedged_margin_pct": 0,
+   "commission_usd_per_lot_per_side": {
+    "Standard": 0,
+    "Pro": 0,
+    "Raw Spread": "from 3.5",
+    "Zero": "from 0.05"
+   },
+   "source": "S2, S6"
+  },
+  "XAUUSD": {
+   "contract_size": 100,
+   "contract_unit": "troy ounce",
+   "pip_size": 0.01,
+   "digits_dataset": 3,
+   "volume_min": 0.01,
+   "volume_max_day": 200,
+   "volume_max_night": 200,
+   "volume_step": null,
+   "stops_level": null,
+   "freeze_level": null,
+   "triple_swap_day": "Wednesday",
+   "swap_long": null,
+   "swap_short": null,
+   "max_leverage": "1:Unlimited if eligible",
+   "hmr_leverage": "1:200 - 1:1000 (0.1%-0.5%)",
+   "hedged_margin_pct": 0,
+   "commission_usd_per_lot_per_side": {
+    "Standard": 0,
+    "Pro": 0,
+    "Raw Spread": 3.5,
+    "Zero": 5.5
+   },
+   "source": "S3, S6"
+  }
+ },
+ "account_types": {
+  "Standard": {
+   "suffix": "m",
+   "spread_from_pips": 0.2,
+   "commission": "none",
+   "execution": "market",
+   "margin_call_pct": 60,
+   "stop_out_pct": 0
+  },
+  "Pro": {
+   "suffix": "",
+   "spread_from_pips": 0.1,
+   "commission": "none",
+   "execution": "instant (market as an option for USD and some other account currencies)",
+   "margin_call_pct": 30,
+   "stop_out_pct": 0
+  },
+  "Raw Spread": {
+   "suffix": "' or r",
+   "spread_from_pips": 0.0,
+   "commission": "up to 3.50 USD each side per lot",
+   "execution": "market",
+   "margin_call_pct": 30,
+   "stop_out_pct": 0
+  },
+  "Zero": {
+   "suffix": "' or z",
+   "spread_from_pips": 0.0,
+   "commission": "from 0.02 USD each side per lot (S1); from 0.05 (S2)",
+   "execution": "market",
+   "margin_call_pct": 30,
+   "stop_out_pct": 0
+  }
+ },
+ "trading_hours_utc": {
+  "dst_rule": "US DST (2026: 08.03 - 01.11)",
+  "forex": {
+   "summer": {
+    "close_fri": "20:59",
+    "open_sun": "21:05"
+   },
+   "winter": {
+    "close_fri": "21:59",
+    "open_sun": "22:05"
+   }
+  },
+  "XAUUSD": {
+   "summer": {
+    "close_fri": "20:58",
+    "open_sun": "22:05",
+    "daily_break_mon_fri": "20:58-22:02",
+    "close_only": "Sun 22:01:30-22:05, Mon-Thu 22:00:30-22:02"
+   },
+   "winter": {
+    "close_fri": "21:58",
+    "open_sun": "23:05",
+    "daily_break_mon_fri": "21:58-23:02",
+    "close_only": "Sun 23:01:30-23:05, Mon-Thu 23:00:30-23:02"
+   }
+  },
+  "day_night": {
+   "summer": {
+    "day": "07:00-20:59",
+    "night": "21:00-06:50"
+   },
+   "winter": {
+    "day": "08:00-21:59",
+    "night": "22:00-07:59"
+   }
+  }
+ },
+ "swap": {
+  "applied_utc": {
+   "summer": "21:00",
+   "winter": "22:00"
+  },
+  "days": "Mon-Fri, triple on Wednesday, none on Sat-Sun",
+  "formula": "swap long/short x number of days x pip value; pip value = lots x contract size x pip size",
+  "units": "Exness quotes swap rates in pips, MetaTrader in points",
+  "rates": null,
+  "rates_note": "numeric rates are not on the page (trading platform / calculator); current rates are not historical rates"
+ },
+ "pending_from_mt5": [
+  "symbol names/suffix on the server",
+  "digits, point, tick size, tick value",
+  "volume step",
+  "stops level, freeze level",
+  "execution and filling modes",
+  "swap long/short and swap mode",
+  "margin rates and margin for 1 lot at 1:100",
+  "quote and trade sessions",
+  "margin call / stop out as reported by the account"
+ ],
+ "cost_scenarios": {
+  "base": {
+   "spread": "tick",
+   "commission_usd_per_lot_rt": 0,
+   "slippage_pips_per_execution": 0
+  },
+  "SS-06A": {
+   "spread": "x1.5 around mid",
+   "commission_usd_per_lot_rt": 0,
+   "slippage_pips_per_execution": 1,
+   "role": "primary acceptance"
+  },
+  "SS-06B": {
+   "spread": "x1.5 around mid",
+   "commission_usd_per_lot_rt": 7,
+   "slippage_pips_per_execution": 1,
+   "role": "robustness: net expectancy > 0"
+  },
+  "swap_views": [
+   "0",
+   "current rate held constant (not historical)",
+   "current rate x2"
+  ]
+ },
+ "mt5_demo": {
+  "retrieved_utc": "2026-11-15T11:32:24Z",
+  "server": "Exness-MT5Trial15",
+  "raw_file": "data/broker_spec/Exness-MT5Trial15_20261115_113224.csv",
+  "account": {
+   "trade_mode": "DEMO",
+   "currency": "USD",
+   "leverage": 100,
+   "margin_mode": "RETAIL_HEDGING",
+   "hedge_allowed": true,
+   "fifo_close": false,
+   "margin_call_level_pct": 30.0,
+   "stop_out_level_pct": 0.0,
+   "server_minus_gmt_s": 0
+  },
+  "symbols": {
+   "EURUSD": {
+    "path": "Pro\\Forex\\EURUSD",
+    "digits": 5,
+    "point": 1e-05,
+    "contract_size": 100000,
+    "volume_min": 0.01,
+    "volume_max": 200,
+    "volume_step": 0.01,
+    "stops_level": 0,
+    "freeze_level": 0,
+    "execution": "MARKET",
+    "swap_mode": "POINTS",
+    "swap_long": -5.6,
+    "swap_short": 0.0,
+    "swap_triple_day": "WEDNESDAY",
+    "tick_value_usd": 1.0,
+    "margin_1_lot_usd_at_export": 1102.27
+   },
+   "GBPUSD": {
+    "path": "Pro\\Forex\\GBPUSD",
+    "digits": 5,
+    "point": 1e-05,
+    "contract_size": 100000,
+    "volume_min": 0.01,
+    "volume_max": 200,
+    "volume_step": 0.01,
+    "stops_level": 0,
+    "freeze_level": 0,
+    "execution": "MARKET",
+    "swap_mode": "POINTS",
+    "swap_long": -1.3,
+    "swap_short": -1.4,
+    "swap_triple_day": "WEDNESDAY",
+    "tick_value_usd": 1.0,
+    "margin_1_lot_usd_at_export": 1321.23
+   },
+   "XAUUSD": {
+    "path": "Pro\\Forex\\XAUUSD",
+    "digits": 3,
+    "point": 0.001,
+    "contract_size": 100,
+    "volume_min": 0.01,
+    "volume_max": 200,
+    "volume_step": 0.01,
+    "stops_level": 0,
+    "freeze_level": 0,
+    "execution": "MARKET",
+    "swap_mode": "POINTS",
+    "swap_long": -471.7,
+    "swap_short": 0.0,
+    "swap_triple_day": "WEDNESDAY",
+    "tick_value_usd": 0.1,
+    "margin_1_lot_usd_at_export": 3883.03
+   }
+  },
+  "unknown": [
+   "whether swap is actually charged on this account (swap-free status)",
+   "commission (only visible in deal history)",
+   "historical values before 2026-11-15"
+  ]
+ }
+}

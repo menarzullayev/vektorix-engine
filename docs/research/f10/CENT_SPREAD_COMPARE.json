@@ -1,0 +1,758 @@
+{
+ "EURUSD 2017-03": {
+  "ticks_cent": 1234707,
+  "ticks_pro": 1327918,
+  "minutes_common": 33005,
+  "spread_cent_p50_p90_p99": [
+   0.00011,
+   0.00016,
+   0.0002
+  ],
+  "spread_pro_p50_p90_p99": [
+   9e-05,
+   0.00011,
+   0.00019
+  ],
+  "ratio_of_means": 1.239,
+  "ratio_p50_p90_p99": [
+   1.2,
+   1.5,
+   2.25
+  ],
+  "ratio_of_means_opening_hour": 0.996,
+  "cent_narrower_share": 0.0354,
+  "mid_gap_p50_p90_p99": [
+   5e-06,
+   1e-05,
+   3e-05
+  ]
+ },
+ "EURUSD 2018-03": {
+  "ticks_cent": 1605877,
+  "ticks_pro": 1391945,
+  "minutes_common": 31610,
+  "spread_cent_p50_p90_p99": [
+   0.00012,
+   0.0002,
+   0.00039
+  ],
+  "spread_pro_p50_p90_p99": [
+   7e-05,
+   0.00013,
+   0.00024
+  ],
+  "ratio_of_means": 1.604,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.714286,
+   1.857143
+  ],
+  "ratio_of_means_opening_hour": 1.594,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   5e-06,
+   5e-06
+  ]
+ },
+ "EURUSD 2020-03": {
+  "ticks_cent": 1986781,
+  "ticks_pro": 2168183,
+  "minutes_common": 31706,
+  "spread_cent_p50_p90_p99": [
+   0.0001,
+   0.0001,
+   0.00085
+  ],
+  "spread_pro_p50_p90_p99": [
+   6e-05,
+   7e-05,
+   0.00068
+  ],
+  "ratio_of_means": 1.551,
+  "ratio_p50_p90_p99": [
+   1.666667,
+   1.666667,
+   1.666667
+  ],
+  "ratio_of_means_opening_hour": 1.326,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   5e-06,
+   5e-06
+  ]
+ },
+ "EURUSD 2022-09": {
+  "ticks_cent": 1941042,
+  "ticks_pro": 1941160,
+  "minutes_common": 30957,
+  "spread_cent_p50_p90_p99": [
+   0.0001,
+   0.0001,
+   0.0008
+  ],
+  "spread_pro_p50_p90_p99": [
+   6e-05,
+   7e-05,
+   0.0005
+  ],
+  "ratio_of_means": 1.575,
+  "ratio_p50_p90_p99": [
+   1.666667,
+   1.666667,
+   1.666667
+  ],
+  "ratio_of_means_opening_hour": 1.399,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   5e-06,
+   5e-06
+  ]
+ },
+ "EURUSD 2024-06": {
+  "ticks_cent": 738120,
+  "ticks_pro": 883241,
+  "minutes_common": 28653,
+  "spread_cent_p50_p90_p99": [
+   0.0001,
+   0.0001,
+   0.00058
+  ],
+  "spread_pro_p50_p90_p99": [
+   6e-05,
+   7e-05,
+   0.00036
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.666667,
+   1.666667,
+   1.666667
+  ],
+  "ratio_of_means_opening_hour": 1.601,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   5e-06,
+   5e-06
+  ]
+ },
+ "EURUSD 2025-10": {
+  "ticks_cent": 1211484,
+  "ticks_pro": 1212030,
+  "minutes_common": 32798,
+  "spread_cent_p50_p90_p99": [
+   8e-05,
+   8e-05,
+   0.00049
+  ],
+  "spread_pro_p50_p90_p99": [
+   6e-05,
+   6e-05,
+   0.00034
+  ],
+  "ratio_of_means": 1.349,
+  "ratio_p50_p90_p99": [
+   1.333333,
+   1.333333,
+   1.428571
+  ],
+  "ratio_of_means_opening_hour": 1.415,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   1e-05,
+   1e-05
+  ]
+ },
+ "EURUSD 2026-10": {
+  "ticks_cent": 1038972,
+  "ticks_pro": 1039321,
+  "minutes_common": 31237,
+  "spread_cent_p50_p90_p99": [
+   8e-05,
+   8e-05,
+   0.00058
+  ],
+  "spread_pro_p50_p90_p99": [
+   6e-05,
+   6e-05,
+   0.0004
+  ],
+  "ratio_of_means": 1.35,
+  "ratio_p50_p90_p99": [
+   1.333333,
+   1.333333,
+   1.44
+  ],
+  "ratio_of_means_opening_hour": 1.421,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   1e-05,
+   1e-05
+  ]
+ },
+ "GBPUSD 2017-03": {
+  "ticks_cent": 1235275,
+  "ticks_pro": 1490751,
+  "minutes_common": 33000,
+  "spread_cent_p50_p90_p99": [
+   0.0001,
+   0.00013,
+   0.00033
+  ],
+  "spread_pro_p50_p90_p99": [
+   8e-05,
+   0.00011,
+   0.00031
+  ],
+  "ratio_of_means": 1.198,
+  "ratio_p50_p90_p99": [
+   1.222222,
+   1.428571,
+   1.75
+  ],
+  "ratio_of_means_opening_hour": 0.931,
+  "cent_narrower_share": 0.028,
+  "mid_gap_p50_p90_p99": [
+   5e-06,
+   1.5e-05,
+   3.5e-05
+  ]
+ },
+ "GBPUSD 2018-03": {
+  "ticks_cent": 1772482,
+  "ticks_pro": 1609467,
+  "minutes_common": 31597,
+  "spread_cent_p50_p90_p99": [
+   0.00013,
+   0.00023,
+   0.00057
+  ],
+  "spread_pro_p50_p90_p99": [
+   8e-05,
+   0.00014,
+   0.00035
+  ],
+  "ratio_of_means": 1.602,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.75,
+   1.857143
+  ],
+  "ratio_of_means_opening_hour": 1.593,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   5e-06,
+   5e-06
+  ]
+ },
+ "GBPUSD 2020-03": {
+  "ticks_cent": 1692837,
+  "ticks_pro": 1843189,
+  "minutes_common": 31614,
+  "spread_cent_p50_p90_p99": [
+   0.00015,
+   0.00023,
+   0.00118
+  ],
+  "spread_pro_p50_p90_p99": [
+   9e-05,
+   0.00015,
+   0.00074
+  ],
+  "ratio_of_means": 1.601,
+  "ratio_p50_p90_p99": [
+   1.666667,
+   1.666667,
+   1.666667
+  ],
+  "ratio_of_means_opening_hour": 1.6,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   5e-06,
+   5e-06
+  ]
+ },
+ "GBPUSD 2022-09": {
+  "ticks_cent": 2792734,
+  "ticks_pro": 2792782,
+  "minutes_common": 31150,
+  "spread_cent_p50_p90_p99": [
+   0.00012,
+   0.00012,
+   0.00152
+  ],
+  "spread_pro_p50_p90_p99": [
+   7e-05,
+   8e-05,
+   0.00095
+  ],
+  "ratio_of_means": 1.58,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.714286,
+   1.714286
+  ],
+  "ratio_of_means_opening_hour": 1.377,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   5e-06,
+   5e-06,
+   5e-06
+  ]
+ },
+ "GBPUSD 2024-06": {
+  "ticks_cent": 884226,
+  "ticks_pro": 1065240,
+  "minutes_common": 28799,
+  "spread_cent_p50_p90_p99": [
+   0.00012,
+   0.00012,
+   0.00089
+  ],
+  "spread_pro_p50_p90_p99": [
+   8e-05,
+   8e-05,
+   0.00056
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.714286,
+   1.714286
+  ],
+  "ratio_of_means_opening_hour": 1.601,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   5e-06,
+   5e-06,
+   5e-06
+  ]
+ },
+ "GBPUSD 2025-10": {
+  "ticks_cent": 1431810,
+  "ticks_pro": 1432349,
+  "minutes_common": 32799,
+  "spread_cent_p50_p90_p99": [
+   0.0001,
+   0.0001,
+   0.00099
+  ],
+  "spread_pro_p50_p90_p99": [
+   7e-05,
+   7e-05,
+   0.00069
+  ],
+  "ratio_of_means": 1.428,
+  "ratio_p50_p90_p99": [
+   1.428571,
+   1.428571,
+   1.434783
+  ],
+  "ratio_of_means_opening_hour": 1.429,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   5e-06,
+   5e-06,
+   5e-06
+  ]
+ },
+ "GBPUSD 2026-10": {
+  "ticks_cent": 1279479,
+  "ticks_pro": 1280116,
+  "minutes_common": 31239,
+  "spread_cent_p50_p90_p99": [
+   0.0001,
+   0.0001,
+   0.00101
+  ],
+  "spread_pro_p50_p90_p99": [
+   7e-05,
+   7e-05,
+   0.00071
+  ],
+  "ratio_of_means": 1.428,
+  "ratio_p50_p90_p99": [
+   1.428571,
+   1.428571,
+   1.434783
+  ],
+  "ratio_of_means_opening_hour": 1.428,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   5e-06,
+   5e-06,
+   5e-06
+  ]
+ },
+ "XAUUSD 2016-10": {
+  "ticks_cent": 1264433,
+  "ticks_pro": 1430720,
+  "minutes_common": 29060,
+  "spread_cent_p50_p90_p99": [
+   0.492,
+   0.547,
+   0.637
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.459,
+   0.512,
+   0.616
+  ],
+  "ratio_of_means": 1.072,
+  "ratio_p50_p90_p99": [
+   1.074534,
+   1.0925,
+   1.120713
+  ],
+  "ratio_of_means_opening_hour": 1.058,
+  "cent_narrower_share": 0.0072,
+  "mid_gap_p50_p90_p99": [
+   0.0035,
+   0.0215,
+   0.069705
+  ]
+ },
+ "XAUUSD 2017-03": {
+  "ticks_cent": 1770820,
+  "ticks_pro": 1940858,
+  "minutes_common": 31696,
+  "spread_cent_p50_p90_p99": [
+   0.256,
+   0.297,
+   0.4101
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.21,
+   0.255,
+   0.369
+  ],
+  "ratio_of_means": 1.2,
+  "ratio_p50_p90_p99": [
+   1.212389,
+   1.269939,
+   1.371274
+  ],
+  "ratio_of_means_opening_hour": 1.141,
+  "cent_narrower_share": 0.0049,
+  "mid_gap_p50_p90_p99": [
+   0.0045,
+   0.0235,
+   0.065
+  ]
+ },
+ "XAUUSD 2018-03": {
+  "ticks_cent": 1806055,
+  "ticks_pro": 1801656,
+  "minutes_common": 28704,
+  "spread_cent_p50_p90_p99": [
+   0.23,
+   0.253,
+   0.31897
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.144,
+   0.158,
+   0.199
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.606897,
+   1.613139
+  ],
+  "ratio_of_means_opening_hour": 1.6,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   0.0005,
+   0.0005
+  ]
+ },
+ "XAUUSD 2019-06": {
+  "ticks_cent": 1310761,
+  "ticks_pro": 1313464,
+  "minutes_common": 27657,
+  "spread_cent_p50_p90_p99": [
+   0.248,
+   0.265,
+   0.432
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.155,
+   0.166,
+   0.27
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.606061,
+   1.61039
+  ],
+  "ratio_of_means_opening_hour": 1.6,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   0.0005,
+   0.0005
+  ]
+ },
+ "XAUUSD 2020-03": {
+  "ticks_cent": 2545588,
+  "ticks_pro": 2661777,
+  "minutes_common": 30408,
+  "spread_cent_p50_p90_p99": [
+   0.26,
+   3.5843,
+   8.0
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.163,
+   2.031,
+   5.0
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.604938,
+   2.400913
+  ],
+  "ratio_of_means_opening_hour": 1.614,
+  "cent_narrower_share": 0.01,
+  "mid_gap_p50_p90_p99": [
+   0.0005,
+   0.066,
+   0.501965
+  ]
+ },
+ "XAUUSD 2021-06": {
+  "ticks_cent": 1470207,
+  "ticks_pro": 1542665,
+  "minutes_common": 30299,
+  "spread_cent_p50_p90_p99": [
+   0.3,
+   0.3,
+   0.4
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.187,
+   0.188,
+   0.25
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.604278,
+   1.604278
+  ],
+  "ratio_of_means_opening_hour": 1.599,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0005,
+   0.0005,
+   0.10101
+  ]
+ },
+ "XAUUSD 2022-09": {
+  "ticks_cent": 2377329,
+  "ticks_pro": 2377366,
+  "minutes_common": 29879,
+  "spread_cent_p50_p90_p99": [
+   0.2,
+   0.2,
+   0.4
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.125,
+   0.125,
+   0.25
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.6,
+   1.6
+  ],
+  "ratio_of_means_opening_hour": 1.6,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0005,
+   0.0005,
+   0.0005
+  ]
+ },
+ "XAUUSD 2023-06": {
+  "ticks_cent": 2095255,
+  "ticks_pro": 2096063,
+  "minutes_common": 29913,
+  "spread_cent_p50_p90_p99": [
+   0.2,
+   0.2,
+   0.4
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.125,
+   0.125,
+   0.25
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.6,
+   1.6
+  ],
+  "ratio_of_means_opening_hour": 1.6,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0005,
+   0.0005,
+   0.0005
+  ]
+ },
+ "XAUUSD 2024-06": {
+  "ticks_cent": 2647468,
+  "ticks_pro": 2647735,
+  "minutes_common": 27412,
+  "spread_cent_p50_p90_p99": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.125,
+   0.125,
+   0.125
+  ],
+  "ratio_of_means": 1.6,
+  "ratio_p50_p90_p99": [
+   1.6,
+   1.6,
+   1.6
+  ],
+  "ratio_of_means_opening_hour": 1.6,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0005,
+   0.0005,
+   0.0005
+  ]
+ },
+ "XAUUSD 2025-04": {
+  "ticks_cent": 7867201,
+  "ticks_pro": 7867193,
+  "minutes_common": 28847,
+  "spread_cent_p50_p90_p99": [
+   0.16,
+   0.16,
+   0.161
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.112,
+   0.112,
+   0.113
+  ],
+  "ratio_of_means": 1.429,
+  "ratio_p50_p90_p99": [
+   1.428571,
+   1.428571,
+   1.428571
+  ],
+  "ratio_of_means_opening_hour": 1.429,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "XAUUSD 2025-10": {
+  "ticks_cent": 12491167,
+  "ticks_pro": 12491167,
+  "minutes_common": 31518,
+  "spread_cent_p50_p90_p99": [
+   0.16,
+   0.16,
+   0.16
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.112,
+   0.112,
+   0.112
+  ],
+  "ratio_of_means": 1.429,
+  "ratio_p50_p90_p99": [
+   1.428571,
+   1.428571,
+   1.428571
+  ],
+  "ratio_of_means_opening_hour": 1.429,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "XAUUSD 2026-03": {
+  "ticks_cent": 11386865,
+  "ticks_pro": 12360577,
+  "minutes_common": 27650,
+  "spread_cent_p50_p90_p99": [
+   0.36,
+   0.364,
+   0.5
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.252,
+   0.255,
+   0.35
+  ],
+  "ratio_of_means": 1.428,
+  "ratio_p50_p90_p99": [
+   1.428571,
+   1.428571,
+   1.428571
+  ],
+  "ratio_of_means_opening_hour": 1.428,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   0.0,
+   0.0005
+  ]
+ },
+ "XAUUSD 2026-10": {
+  "ticks_cent": 5914197,
+  "ticks_pro": 5914198,
+  "minutes_common": 30192,
+  "spread_cent_p50_p90_p99": [
+   0.24,
+   0.24,
+   0.26
+  ],
+  "spread_pro_p50_p90_p99": [
+   0.168,
+   0.168,
+   0.182
+  ],
+  "ratio_of_means": 1.429,
+  "ratio_p50_p90_p99": [
+   1.428571,
+   1.428571,
+   1.428571
+  ],
+  "ratio_of_means_opening_hour": 1.429,
+  "cent_narrower_share": 0.0,
+  "mid_gap_p50_p90_p99": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

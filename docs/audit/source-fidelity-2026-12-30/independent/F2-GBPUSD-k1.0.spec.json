@@ -1,0 +1,17 @@
+{
+ "trial": "F2-GBPUSD-k1.0",
+ "reading": "spec",
+ "view": "spread x1.5",
+ "trades": 176,
+ "pf": 1.683,
+ "net": 11747.26,
+ "exits": {
+  "SL": 99,
+  "TIME": 77
+ },
+ "skips": {
+  "THIN": 8,
+  "WARMUP_DATA": 21
+ },
+ "stale_fills": 0
+}
