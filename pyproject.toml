@@ -1,0 +1,103 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vektorix"
+version = "0.1.0"
+description = "VektoriX — broker-agnostic, AI-optional Trading Operating System (modular monolith, ADR-001..008)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "All rights reserved" }
+authors = [{ name = "menarzullayev" }]
+# P1 Core Contracts use the standard library only (dataclasses, enum, decimal, typing, abc).
+# Broker/persistence/telegram dependencies are introduced in their own phases (P2/P7/P9).
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "mypy>=1.11",
+    "ruff>=0.6",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "loguru>=0.7",
+    "numpy>=1.26",  # <2.0 pin (6ed0752, legacy-trade) dropped: no cp313 wheel for 1.26; MetaTrader5 needs only >=1.7
+    "pandas>=2.2",
+    "pyarrow>=15.0",
+    "pytz>=2024.1",
+    "requests>=2.31",
+]
+# D-003/D-006: NautilusTrader is the backtest engine; pinned to the stable 1.x line until 2.0 GA.
+nautilus = [
+    "nautilus_trader==1.231.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["vektorix"]
+
+# ─────────────────────────── ruff ───────────────────────────
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["vektorix", "tests"]
+
+[tool.ruff.lint]
+# Conservative, contract-grade rule set. No auto-magic that would hide intent.
+select = [
+    "E", "F", "W",   # pyflakes + pycodestyle
+    "I",             # isort (import order = part of seam discipline)
+    "B",             # bugbear
+    "UP",            # pyupgrade
+    "C4",            # comprehensions
+    "SIM",           # simplify
+    "RUF",           # ruff-specific
+    "TID",           # tidy-imports (used by arch-fitness intent)
+]
+ignore = [
+    "E501",  # line length handled by formatter, not a hard error
+]
+
+[tool.ruff.lint.per-file-ignores]
+# sys.path injection required before scalp imports (no pip wheel on Linux)
+"vektorix/backtest/ict_adapter.py" = ["E402"]
+"tests/unit/test_ict_adapter.py" = ["E402"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["vektorix"]
+
+# ─────────────────────────── mypy ───────────────────────────
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+disallow_any_generics = true
+no_implicit_reexport = true
+# Contracts are the seam: types ARE the spec (VEK-7 §1.2).
+files = ["vektorix", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["vektorix.backtest.ict_adapter"]
+ignore_errors = true
+
+# pandas/pyarrow ship inline hints without a py.typed marker; treat them as untyped (Any).
+[[tool.mypy.overrides]]
+module = ["pandas", "pandas.*", "pyarrow", "pyarrow.*", "nautilus_trader", "nautilus_trader.*"]
+ignore_missing_imports = true
+
+# ─────────────────────────── pytest ───────────────────────────
+[tool.pytest.ini_options]
+minversion = "8.0"
+pythonpath = ["."]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers --strict-config"
+markers = [
+    "unit: pure domain/contract unit tests (no I/O)",
+    "arch_fitness: structural ADR-enforcement tests (Track C Architectural AC)",
+    "failure_path: failure-mode tests (legacy gaps must not return)",
+    "integration: cross-module integration (SimBroker-driven, offline)",
+]

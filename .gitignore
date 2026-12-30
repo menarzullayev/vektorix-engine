@@ -1,0 +1,70 @@
+# === Secrets — NEVER commit ===
+.env
+*.env
+!*.env.example
+.env.*
+secrets*.json
+accounts.json
+azure.json
+*.session
+*.session-journal
+*.key
+*.pem
+credentials*.json
+
+# === Local agent/editor config ===
+.claude/
+
+# === Trading state / data — runtime, not source ===
+data/
+*.sqlite
+*.sqlite-journal
+*.db
+risk_state.json
+kill_switch.flag
+
+# === Logs ===
+logs/
+*.log
+*.jsonl
+
+# === ML model artifacts ===
+models/
+*.pkl
+*.joblib
+*.onnx
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# === HF / caches ===
+.hf/
+.cache/
+
+# === Node ===
+node_modules/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Tashqi tool symlinklari (repo tashqarisiga ishora qiladi) ===
+kurigram-mcp
+
+# === Credentials kept outside the repo; never commit copies ===
+*creds*
+*password*
+*passwd*
+*.kdbx
+
+# A source package named "data" is code, not runtime data
+!legacy-trade/src/scalp/data/

@@ -1,0 +1,3 @@
+#!/bin/sh
+# enable once: git config core.hooksPath .githooks
+exec python ci/secret_scan.py $(git diff --cached --name-only --diff-filter=ACM)

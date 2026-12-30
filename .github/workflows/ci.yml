@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install
+        run: python -m pip install -e ".[dev,nautilus]"
+      - name: Secret scan
+        run: python ci/secret_scan.py
+      - name: Tests
+        run: python -m pytest -q
+      # Lint and types are enforced on the files listed in ci/strict-files.txt (new, clean code).
+      # Older modules still carry known ruff/mypy findings; they are tracked as technical debt and
+      # move into the list as they are cleaned up. A file never leaves the list.
+      - name: Ruff (strict file list)
+        run: python -m ruff check $(grep -v '^#' ci/strict-files.txt | tr '\n' ' ')
+      - name: Mypy (strict file list)
+        run: python -m mypy $(grep -v '^#' ci/strict-files.txt | tr '\n' ' ')

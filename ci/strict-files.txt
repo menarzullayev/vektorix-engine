@@ -1,0 +1,22 @@
+# Files that must pass `ruff check` and `mypy` (strict) in CI. Add files here; never remove one.
+vektorix/backtest/tick_bars.py
+vektorix/backtest/mt5_ticks.py
+vektorix/backtest/mt5_journal.py
+tests/unit/test_mt5_journal.py
+vektorix/backtest/data_policy.py
+tests/unit/test_data_policy.py
+vektorix/backtest/report_guard.py
+tests/unit/test_report_guard.py
+vektorix/backtest/costs.py
+vektorix/backtest/metrics.py
+vektorix/backtest/selection_stats.py
+vektorix/backtest/evaluation.py
+vektorix/backtest/nautilus_feed.py
+tests/unit/test_costs.py
+tests/unit/test_costs_stress_blocks.py
+tests/unit/test_data_policy_block_codes.py
+tests/unit/test_selection_stats.py
+vektorix/backtest/risk_guard.py
+vektorix/backtest/walk_forward.py
+tests/unit/test_risk_guard.py
+tests/unit/test_bt1_fills.py
